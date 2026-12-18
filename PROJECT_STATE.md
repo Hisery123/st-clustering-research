@@ -1,3 +1,12 @@
+# 2026-12-19 收工续研检查点（最高优先级，原毕业论文历史结果保留）
+
+用户已同意存档并停止本轮实验。项目继续使用官方SACCELERATOR数据/方法/ARI和Nextflow，Windows CellCharter 0.3.2/scVI0.20.3适配环境已跑通；正式Docker镜像未部署验证。osmFISH为开发数据（非独立测试），seed2023、有效域K=11、有效细胞4839/4839（原全表6471含Excluded 1632）。原版适配基线ARI 0.451627；历史K12 0.509766保留且不作择优。原始聚类1的477个细胞三个邻域块全零且与重构图孤立完全对应；476个共享精确坐标，1个无同坐标有效锚点。单纯连通性拆分假设不成立；自适应ridge虽降低条件数但未达预设精度门槛，停止搜索。
+- 冻结特征的相同sklearn GMM匹配对照：原始零补全ARI 0.481379/孤立ARI 0/正常ARI 0.570912；自身回退0.512501/0/0.604486；同坐标共享0.504364/0.584997/0.498319。三组收敛与覆盖已真实报告，同坐标共享恢复孤立子群却使正常子群下降；总体ARI仍未超过简单回退。单次数据仅开发性证据，不声称独立泛化或方法原创性已成立。
+- 完整已实测结果与边界：[实验说明](experiments/cellcharter_saccelerator/README.md)、[上下文实验结果](experiments/cellcharter_saccelerator/context_pilot_results_20261219.tsv)、[ridge实验结果](experiments/cellcharter_saccelerator/gmm_ridge_pilot_results_20261218.tsv)、[原始基线](experiments/cellcharter_saccelerator/baseline_osmfish_20261218.tsv)。最终分组结果commit 9ad1405e56e5d1c6e28517d93534399157b27559，最终README commit 80602a92b5b6b006e07e733b759768d52aa845fa。所有预测与完整日志在用户D盘；远端归档是用户终端报告的汇总，不宣称完整原始文件已上传。
+- **下次唯一优先事项：** 先冻结并实现两阶段缺失感知GMM候选小试：只用4362正常上下文细胞拟合固定K11 GMM，固定模型与正常细胞标签，再对477孤立细胞进行不同特征补偿/同坐标标签转移（简单对照），官方全体及预先定义的分组ARI评价。避免正常群体被补偿扰动；随后决定独立真实数据验证和相关方法对照。该候选尚未编写或运行，不重跑今日已完成任务。旧毕业论文与PR-NNLS不变；用户本地继续一次一个操作。
+
+---
+
 # 2026-12-18 基线ARI已实测（最新续研检查点）
 
 用户反馈原版SACCELERATOR方法的Windows版本适配CellCharter 0.3.2已用Nextflow完整训练/预测成功（cellcharter_02，8f/a081dc，1/1，工作流2m31s）；官方ARI评价eval_02成功（02/54c4ec）：ARI **0.509766**，匹配4839/6471参考细胞，全部预测均有参考，1632未预测，交集参考11类、预测12类。仅开发单样本，不是独立验证；K=12沿用元数据，不能因交集11类而事后重设以抬高分数。上游原代码保留；预测接口仅加进程内兼容别名，参考Region列只作表头适配。已记录[结果表](experiments/cellcharter_saccelerator/baseline_osmfish_20261218.tsv)与[过程及边界](experiments/cellcharter_saccelerator/README.md)，原失败日志在用户本地，未读取完整预测。下一步核对QC与各区域预测覆盖，确认基线误差后再设计少量增量候选。旧毕业论文实验和PR-NNLS不变。
