@@ -23,6 +23,30 @@ PATH_FLAGS = {
     "--dim_red", "--image", "--config",
 }
 
+# Windows-only, process-local compatibility alias for the diagnosed version pair.
+# PL 1.9.5 IndexBatchSamplerWrapper.__init__ stores the original BatchSampler
+# in self._sampler; TorchGMM 0.1.2 DataLoader reads self._batch_sampler.
+# The property exposes the same object; neither installed source nor algorithm
+# is edited. Do not silently apply this to another version pair.
+WINDOWS_ENTRYPOINT = r"""
+import sys
+import runpy
+from pathlib import Path
+from importlib.metadata import version
+
+expected = {"pytorch-lightning": "1.9.5", "torchgmm": "0.1.2"}
+actual = {name: version(name) for name in expected}
+if actual != expected:
+    raise RuntimeError(f"Compatibility alias requires {expected}; got {actual}")
+from torchgmm.base.data.loader import IndexBatchSamplerWrapper
+if not hasattr(IndexBatchSamplerWrapper, "_batch_sampler"):
+    IndexBatchSamplerWrapper._batch_sampler = property(lambda self: self._sampler)
+    print("SACC_WIN032: process-local sampler attribute alias applied", flush=True)
+sys.argv = sys.argv[1:]
+sys.path.insert(0, str(Path(sys.argv[0]).parent))
+runpy.run_path(sys.argv[0], run_name="__main__")
+"""
+
 def windows_path(path):
     return subprocess.check_output(
         ["wslpath", "-w", os.path.abspath(path)], text=True
@@ -57,7 +81,7 @@ def main():
         i += 1
     print("SACC_WIN032: official source, Windows interpreter, version-adapted baseline",
           flush=True)
-    return subprocess.call([str(PYTHON), windows_path(str(SOURCE)), *converted])
+    return subprocess.call([str(PYTHON), "-c", WINDOWS_ENTRYPOINT, windows_path(str(SOURCE)), *converted])
 
 if __name__ == "__main__":
     sys.exit(main())
