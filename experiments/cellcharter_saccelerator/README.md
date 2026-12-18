@@ -19,3 +19,6 @@
 
 ## 2026-12-18：官方ARI首次评价失败及格式适配
 用户eval_01 task 86/5196e6 exit 1，仅因官方ARI.py读取真实标签列label失败；用户Get-Content实际确认labels.tsv首行为Region，样例为Layer 6、Internal Capsule Caudoputamen、Layer 4。该列为明确的解剖区域标注而非按得分挑选。新增prepare_ari_labels.py及evaluate.nf更新（7ce83c7d5c0df95ef9934f6cc9a8365959803a34），在工作目录生成独立labels_ari.tsv，仅从Region表头映射为label，保留原ID和标注，记录pred/truth/common及类别数，官方ARI公式和源码不变。原数据、预测及失败日志不修改。尚未重跑评价，无ARI数值。下一步同步并在eval_02评价既有预测，若失败只依据实际日志处理。
+
+## 2026-12-18：开发基线ARI首次成功
+用户回报eval_02/angry_tuckerman，Nextflow task 02/54c4ec，1 of 1成功；Official ARI=5.09766e-01（0.509766）。匹配覆盖：n_truth=6471，n_pred=n_common=4839，n_truth_not_predicted=1632，n_pred_without_truth=0，truth_classes_common=11，pred_classes_common=12。覆盖率4839/6471≈74.78%，所有预测均匹配参考；未独立读到用户本地完整输出，已按终端记录归档至baseline_osmfish_20261218.tsv（e8194d85f1ed5ef92f54d96472e1592f5af2bc69）。官方交集协议保留，不把未评价细胞视为正确；1632未预测的原因待对照QC observations，K=12是开发阶段来自样本元数据的Oracle-K，交集实际上有11个参考类别，后续比较统一K/数据，不事后改基线以抬高ARI。下一步仅核对QC与各参考区域覆盖，再定向分析基线错误，冻结候选和独立验证计划。非独立测试，非新算法成果。Windows版本适配及临时兼容别名见上文。
