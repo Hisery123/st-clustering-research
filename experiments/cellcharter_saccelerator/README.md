@@ -13,3 +13,6 @@
 
 ## 2026-12-18：首次Nextflow冒烟与最小兼容修复
 用户真实运行cellcharter_01，Nextflow hash ec/0232c1，GPU RTX 4070 Laptop used: True。scVI/聚合/GMM fit已到达后续标签predict调用（末尾GMM epoch 109）；预测抛出 AttributeError: 'IndexBatchSamplerWrapper' object has no attribute '_batch_sampler'，任务exit 1；没有可用于评价的成功预测，不记为COMPLETED。原失败work dir保留。用户只读诊断实际确认 CellCharter 0.3.2、TorchGMM 0.1.2、pytorch-lightning 1.9.5、torch 2.1.2+cu121；TorchGMM DataLoader读取wrapper._batch_sampler，已安装PL类实际持有wrapper._sampler。适配器更新commit 49eedf642cc2d789e200d8b2e888ed6eccde535b：仅为确切版本对，在Windows子进程内把缺失属性映射到同一_sampler对象，再runpy执行原官方源码；不改site-packages、上游源码或参数。补丁尚未实测，不能声明修复成功。下一步同步再以新运行目录cellcharter_02复跑原单样本，保留失败trace和旧work目录；成功后进行官方评价。
+
+## 2026-12-18 21:57：基线首个Nextflow任务成功
+用户回报cellcharter_02/adoring_mclean，task hash 8f/a081dc，1 of 1成功，Completed at 18-Dec-2026 21:57:30，workflow Duration 2m31s，CPU hours 0.2，Succeeded 1。版本适配的模型流程达到声明的两个输出；未独立读到本地domains.tsv/embedding.tsv内容，未取得ARI，不能声称精度改善、官方原版复现或新方法成立。2m31s为工作流总时长，非纯训练耗时。新增evaluation-only evaluate.nf（commit b763716bd9d28758a862ab811b1faa0d6917b30c），复用固定版本官方metric/ARI/ARI.py及labels.tsv和现有预测，不触发训练；沿用Windows解释器而非官方ARI conda版本，输出至预测目录ARI/results.txt。下一步同步新脚本并运行官方ARI，核对预测和真值覆盖；冻结开发协议后才开展候选改进。该评价脚本尚未运行。
