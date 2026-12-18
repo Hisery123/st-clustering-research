@@ -1,0 +1,12 @@
+Region	0	1	2	3	4	5	6	7	8	9	10
+Hippocampus	0	28	0	0	15	210	0	66	0	3	0
+Internal Capsule Caudoputamen	106	0	0	0	0	0	0	0	0	0	0
+Layer 2-3 lateral	0	21	0	35	16	0	182	0	0	0	0
+Layer 2-3 medial	0	68	0	446	32	3	0	0	0	0	0
+Layer 3-4	0	12	3	39	0	2	75	0	0	0	0
+Layer 4	0	80	367	78	33	309	54	1	80	0	0
+Layer 5	0	34	3	0	27	1	0	3	227	0	0
+Layer 6	0	89	0	0	63	3	0	47	29	19	765
+Pia Layer 1	0	13	0	1	117	0	3	25	0	0	0
+Ventricle	120	7	0	0	0	0	0	0	0	2	0
+White matter	329	125	0	0	17	0	0	2	0	389	15
