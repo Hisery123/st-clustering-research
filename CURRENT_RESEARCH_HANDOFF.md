@@ -1,3 +1,9 @@
+# 2026-12-18 新续研检查点（与旧稿并行，旧结果不重跑）
+
+用户决定按第四篇的Nextflow+Docker工作方式重新探索CellCharter方法论文。官方SACCELERATOR下载/QC已由用户报告成功；Windows CellCharter 0.3.2/scVI 0.20.3导入与CUDA可用已报告，未训练模型。用户Git快进至fffc0f8，前三份适配文件已同步；新增Nextflow pilot.nf提交ec06d6e，README更新5f1bcd7，尚未同步或执行。详见[独立开发实验目录](experiments/cellcharter_saccelerator/README.md)。下一步同步新提交，跑单样本官方方法适配基线，再用官方评价。Docker统一环境待基线跑通后处理；旧毕业论文及其全部结果不变。osmfish_Ssp只作开发，后续冻结独立验证。
+
+---
+
 # CURRENT_RESEARCH_HANDOFF — 2026-11-23 CellCharter论文继续写作
 
 > **本文件是新对话直接接手的精简入口。** 当前状态优先依据 [PROJECT_STATE.md](PROJECT_STATE.md)。完整旧交接历史已归档至 [ARCHIVED_HANDOFF_BEFORE_20261123_CHECKPOINT.md](RESEARCH_JOURNAL/ARCHIVED_HANDOFF_BEFORE_20261123_CHECKPOINT.md)。不要依据早期段落中“E3/E4/E5未做”的历史描述重新启动实验。
