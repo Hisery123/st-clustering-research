@@ -1,0 +1,20 @@
+# Local WSL pilot, original SACCELERATOR Snakefiles retained.
+GIT_DIR: /mnt/d/paper/SACCELERATOR
+DATASET_DIR: /mnt/d/paper/SACCELERATOR_data/pilot_v1
+SEED: 2023
+datasets_selected:
+  - osmfish_Ssp
+methods_selected:
+  - CellCharter
+metrics_selected:
+  - ARI
+n_clusters:
+  osmfish_Ssp: [12]
+methods:
+  CellCharter:
+    env: method/CellCharter/CellCharter.yml
+    script: /mnt/d/paper/st-clustering-research/experiments/cellcharter_saccelerator/run_cellcharter_windows.py
+    optargs: method/CellCharter/CellCharter_optargs.json
+config_files:
+  CellCharter:
+    config_default_win032: config/config_default.json
