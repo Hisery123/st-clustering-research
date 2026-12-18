@@ -1,4 +1,4 @@
-variant	ARI	status	n_truth	n_pred	n_common	n_truth_not_predicted	n_pred_without_truth	truth_classes_common	pred_classes_common	stage
-fixed_1e-6	0.481379	COMPLETED	6471	4839	4839	1632	0	11	11	development
-fixed_1e-3	0.478636	COMPLETED	NA	NA	NA	NA	NA	NA	NA	development
-adaptive_cap1000	0.483294	COMPLETED	NA	NA	NA	NA	NA	NA	NA	development
+variant	ARI	status	n_truth	n_pred	n_common	n_truth_not_predicted	n_pred_without_truth	truth_classes_common	pred_classes_common	stage	converged	n_iter	max_condition	fit_predict_seconds	sklearn
+fixed_1e-6	0.481379	COMPLETED	6471	4839	4839	1632	0	11	11	development	True	44	1222617.182720382	2.1987980000048992	1.7.2
+fixed_1e-3	0.478636	COMPLETED	6471	4839	4839	1632	0	11	11	development	True	24	1223.616182720382	1.3552008000042406	1.7.2
+adaptive_cap1000	0.483294	COMPLETED	6471	4839	4839	1632	0	11	11	development	True	53	1000.0000000000016	2.8491748999949777	1.7.2
