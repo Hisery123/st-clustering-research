@@ -22,3 +22,6 @@
 
 ## 2026-12-18：开发基线ARI首次成功
 用户回报eval_02/angry_tuckerman，Nextflow task 02/54c4ec，1 of 1成功；Official ARI=5.09766e-01（0.509766）。匹配覆盖：n_truth=6471，n_pred=n_common=4839，n_truth_not_predicted=1632，n_pred_without_truth=0，truth_classes_common=11，pred_classes_common=12。覆盖率4839/6471≈74.78%，所有预测均匹配参考；未独立读到用户本地完整输出，已按终端记录归档至baseline_osmfish_20261218.tsv（e8194d85f1ed5ef92f54d96472e1592f5af2bc69）。官方交集协议保留，不把未评价细胞视为正确；1632未预测的原因待对照QC observations，K=12是开发阶段来自样本元数据的Oracle-K，交集实际上有11个参考类别，后续比较统一K/数据，不事后改基线以抬高ARI。下一步仅核对QC与各参考区域覆盖，再定向分析基线错误，冻结候选和独立验证计划。非独立测试，非新算法成果。Windows版本适配及临时兼容别名见上文。
+
+## 2026-12-18：覆盖核对与K=11开发协议
+用户实际核对QC 6430行，4839预测ID全部在QC。6471参考中1632为Excluded且预测0，其余11个解剖区域逐类覆盖100%（4839/4839）；详见osmfish_coverage_by_region_20261218.tsv，commit 960e535c7f15085bd8f0ef2bf2a0192a617fbbfb。此前74.78%是以含Excluded的全表计算，不是有效注释细胞覆盖不足。不能仅据此判定每项QC过滤的具体内部机制。原K=12适配结果ARI 0.509766保留为冒烟记录；有效域数为11，拟从现在固定K=11（Oracle-K，依据非Excluded参考类数而非ARI成绩）作为本数据开发对照，所有候选相同K、细胞及官方评价；原K=12结果不删除，不选择较优分数充当基线。下一步用现有pilot.nf的--k 11及独立输出cluster_11运行原方法，再评价并诊断；未运行新的K=11实验。其他数据和独立验证协议另行冻结。
