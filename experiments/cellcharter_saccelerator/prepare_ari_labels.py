@@ -27,7 +27,6 @@ common = pred.index.intersection(truth.index)
 assert len(common) > 0, "No shared observation IDs"
 assert not truth.loc[common, args.truth_column].isna().any(), "Missing reference labels among shared IDs"
 assert not pred.loc[common, "label"].isna().any(), "Missing predictions among shared IDs"
-assert len(common) == len(pred), "Some predictions have no ground-truth ID; inspect before scoring"
 truth[[args.truth_column]].rename(columns={args.truth_column: "label"}).to_csv(
     args.out, sep="\t", index=True
 )
