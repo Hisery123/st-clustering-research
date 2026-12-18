@@ -1,0 +1,4 @@
+variant	ARI	status	n_truth	n_pred	n_common	n_truth_not_predicted	n_pred_without_truth	truth_classes_common	pred_classes_common	context_missing_before	partial_context_missing	missing_with_colocated_donor	context_shared	self_fallback	context_missing_after	converged	iterations	max_condition	fit_predict_seconds	sklearn	stage
+zero_control	0.481379	COMPLETED	6471	4839	4839	1632	0	11	11	477	0	476	0	0	477	True	44	1222617.182720382	2.5348266000000876	1.7.2	development
+self_fallback	0.512501	COMPLETED	6471	4839	4839	1632	0	11	11	477	0	476	0	477	0	True	30	4890465.733910839	1.7481448000035016	1.7.2	development
+coordinate_share	0.504364	COMPLETED	6471	4839	4839	1632	0	11	11	477	0	476	476	1	0	True	37	745.5418440487356	1.5938641000029747	1.7.2	development
