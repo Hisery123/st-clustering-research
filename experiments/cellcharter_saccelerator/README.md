@@ -10,3 +10,6 @@
 
 ## 2026-12-18：Nextflow迁移（尚无训练结果）
 用户已回传 git pull --ff-only 快进至 fffc0f8，前三个文件已到Windows。用户明确要求沿用第四篇Nextflow+Docker体系；保留SACCELERATOR官方数据、方法、配置、评价。新增 pilot.nf，按官方03_methods.smk与CellCharter_optargs.json传入QC counts/features/coordinates/observations，从experiment.json取technology，官方seed 2023、Oracle-K=12、同一config_default.json，独立发布目录 config_default_win032_nf/cluster_12。osmfish_Ssp属于官方可下载数据，但在excute_config.yaml列为Not used in this project，故仅作开发冒烟，不声称原论文正式基准复现。原下载和QC不重跑；先复用Windows环境，基线与官方评价跑通后再冻结统一容器环境。Nextflow迁移脚本已提交 ec06d6e1542434843f3953d2f0f2403c4b201a0c，尚未在用户电脑执行或同步。工作目录应落在/mnt/d，以便Windows进程访问。原Snakemake适配文件和旧稿均保留。下一步同步新提交，再以Nextflow 24.10.9执行一个样本，输出trace/report/timeline；失败按实际日志修复。
+
+## 2026-12-18：首次Nextflow冒烟与最小兼容修复
+用户真实运行cellcharter_01，Nextflow hash ec/0232c1，GPU RTX 4070 Laptop used: True。scVI/聚合/GMM fit已到达后续标签predict调用（末尾GMM epoch 109）；预测抛出 AttributeError: 'IndexBatchSamplerWrapper' object has no attribute '_batch_sampler'，任务exit 1；没有可用于评价的成功预测，不记为COMPLETED。原失败work dir保留。用户只读诊断实际确认 CellCharter 0.3.2、TorchGMM 0.1.2、pytorch-lightning 1.9.5、torch 2.1.2+cu121；TorchGMM DataLoader读取wrapper._batch_sampler，已安装PL类实际持有wrapper._sampler。适配器更新commit 49eedf642cc2d789e200d8b2e888ed6eccde535b：仅为确切版本对，在Windows子进程内把缺失属性映射到同一_sampler对象，再runpy执行原官方源码；不改site-packages、上游源码或参数。补丁尚未实测，不能声明修复成功。下一步同步再以新运行目录cellcharter_02复跑原单样本，保留失败trace和旧work目录；成功后进行官方评价。
