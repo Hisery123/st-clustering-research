@@ -16,3 +16,6 @@
 
 ## 2026-12-18 21:57：基线首个Nextflow任务成功
 用户回报cellcharter_02/adoring_mclean，task hash 8f/a081dc，1 of 1成功，Completed at 18-Dec-2026 21:57:30，workflow Duration 2m31s，CPU hours 0.2，Succeeded 1。版本适配的模型流程达到声明的两个输出；未独立读到本地domains.tsv/embedding.tsv内容，未取得ARI，不能声称精度改善、官方原版复现或新方法成立。2m31s为工作流总时长，非纯训练耗时。新增evaluation-only evaluate.nf（commit b763716bd9d28758a862ab811b1faa0d6917b30c），复用固定版本官方metric/ARI/ARI.py及labels.tsv和现有预测，不触发训练；沿用Windows解释器而非官方ARI conda版本，输出至预测目录ARI/results.txt。下一步同步新脚本并运行官方ARI，核对预测和真值覆盖；冻结开发协议后才开展候选改进。该评价脚本尚未运行。
+
+## 2026-12-18：官方ARI首次评价失败及格式适配
+用户eval_01 task 86/5196e6 exit 1，仅因官方ARI.py读取真实标签列label失败；用户Get-Content实际确认labels.tsv首行为Region，样例为Layer 6、Internal Capsule Caudoputamen、Layer 4。该列为明确的解剖区域标注而非按得分挑选。新增prepare_ari_labels.py及evaluate.nf更新（7ce83c7d5c0df95ef9934f6cc9a8365959803a34），在工作目录生成独立labels_ari.tsv，仅从Region表头映射为label，保留原ID和标注，记录pred/truth/common及类别数，官方ARI公式和源码不变。原数据、预测及失败日志不修改。尚未重跑评价，无ARI数值。下一步同步并在eval_02评价既有预测，若失败只依据实际日志处理。
