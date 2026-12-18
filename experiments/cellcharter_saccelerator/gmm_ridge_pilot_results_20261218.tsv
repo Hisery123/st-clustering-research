@@ -1,0 +1,4 @@
+variant	ARI	status	n_truth	n_pred	n_common	n_truth_not_predicted	n_pred_without_truth	truth_classes_common	pred_classes_common	stage
+fixed_1e-6	0.481379	COMPLETED	6471	4839	4839	1632	0	11	11	development
+fixed_1e-3	0.478636	COMPLETED	NA	NA	NA	NA	NA	NA	NA	development
+adaptive_cap1000	0.483294	COMPLETED	NA	NA	NA	NA	NA	NA	NA	development
