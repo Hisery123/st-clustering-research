@@ -7,3 +7,6 @@
 - **尚未实际运行适配器或新模型。** 当前实验仅为基线冒烟，不是改进结果。旧DLPFC和Wu队列均已见；osmFISH先作开发样本，正式验证另选未见数据。
 - 下一步：从Windows同步本仓库；在WSL使适配脚本可执行，并使用原官方03_methods.smk、显式单目标、`--configfile`选择本目录的pilot_config.yaml，不开启 --use-conda（已有Windows环境）。随后用官方04_metrics.smk和独立ARI环境进行评价。若原脚本API与0.3.2有实际冲突，再根据真实错误最小兼容，不盲目增模块。
 - 数据、基线、模型候选和统一评价保留在SACCELERATOR流程；旧毕业论文与PR-NNLS不变。
+
+## 2026-12-18：Nextflow迁移（尚无训练结果）
+用户已回传 git pull --ff-only 快进至 fffc0f8，前三个文件已到Windows。用户明确要求沿用第四篇Nextflow+Docker体系；保留SACCELERATOR官方数据、方法、配置、评价。新增 pilot.nf，按官方03_methods.smk与CellCharter_optargs.json传入QC counts/features/coordinates/observations，从experiment.json取technology，官方seed 2023、Oracle-K=12、同一config_default.json，独立发布目录 config_default_win032_nf/cluster_12。osmfish_Ssp属于官方可下载数据，但在excute_config.yaml列为Not used in this project，故仅作开发冒烟，不声称原论文正式基准复现。原下载和QC不重跑；先复用Windows环境，基线与官方评价跑通后再冻结统一容器环境。Nextflow迁移脚本已提交 ec06d6e1542434843f3953d2f0f2403c4b201a0c，尚未在用户电脑执行或同步。工作目录应落在/mnt/d，以便Windows进程访问。原Snakemake适配文件和旧稿均保留。下一步同步新提交，再以Nextflow 24.10.9执行一个样本，输出trace/report/timeline；失败按实际日志修复。
