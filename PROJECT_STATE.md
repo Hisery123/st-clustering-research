@@ -1,3 +1,18 @@
+# 2026-12-19 最新检查点：两阶段候选结案，转向文献驱动创新
+
+**此检查点优先于以下历史待办。** 用户已完成两阶段Nextflow pilot（fitTwoStage 1/1、scoreTwoStage 1/1），开发数据osmFISH、K11 Oracle-K、seed2023、4839有效细胞。四组全体/孤立/正常ARI：
+- zero_predict 0.429122 / 0.120158 / 0.500713；
+- self_predict 0.446421 / 0.101616 / 0.500713；
+- coordinate_predict 0.508069 / 0.599642 / 0.500713；
+- anchor_transfer 0.508069 / 0.599642 / 0.500713。
+同坐标补全与更简单的标签迁移指标一致；正常ARI低于预设护栏0.560912，总体低于旧self_fallback 0.512501。两阶段主目标FAIL，孤立分组SIGNAL，停止该分支。新诊断476组同坐标两两QC计数完全相同（476/476；不同表达0），疑为重复记录，原始数据来源未核实。不能把重复记录修复称为已成立的新方法。用户已向CellCharter作者发出请教邮件，尚无回复。
+
+**最新证据：** [详细结案与创新路线转向](experiments/cellcharter_saccelerator/RESEARCH_PIVOT_20261219.md)（commit 1d9824d21e954b5499dbcfb5354be55bacae8f80）；[四组真实指标](experiments/cellcharter_saccelerator/two_stage_context_results_20261219.tsv)（commit 3f28eac01f9701436e1226ed07b823b219e98b66）。仓库仅保存用户回传日志汇总，完整原始预测、矩阵和日志仍在D盘。独立数据测试尚无。
+
+**唯一优先事项：** 用户先存档，再委托Claude独立调查创新方向。阅读仓库科研Skill、最新检查点、历史实验/论文；参考CellCharter、BANKSY、MENDER、NicheCompass、CASTLE及最近邻前作的论文与官方代码，提出少量有真实问题支撑、可独立实现的候选机制，推荐最小公平对照实验。允许重新选择成熟空间聚类母体，保留SACCELERATOR + Nextflow；不重做已完成实验、不继续搜索ridge或重复坐标补全、不修改历史毕业论文/PR-NNLS结果。正式Docker标准化尚未验证。具体候选机制及实验尚未确定或运行。
+
+---
+
 # 2026-12-19 收工续研检查点（最高优先级，原毕业论文历史结果保留）
 
 用户已同意存档并停止本轮实验。项目继续使用官方SACCELERATOR数据/方法/ARI和Nextflow，Windows CellCharter 0.3.2/scVI0.20.3适配环境已跑通；正式Docker镜像未部署验证。osmFISH为开发数据（非独立测试），seed2023、有效域K=11、有效细胞4839/4839（原全表6471含Excluded 1632）。原版适配基线ARI 0.451627；历史K12 0.509766保留且不作择优。原始聚类1的477个细胞三个邻域块全零且与重构图孤立完全对应；476个共享精确坐标，1个无同坐标有效锚点。单纯连通性拆分假设不成立；自适应ridge虽降低条件数但未达预设精度门槛，停止搜索。
