@@ -63,3 +63,7 @@ zero_control ARI0.481379、条件数1222617.182720382、44迭代，剩余477全�
 
 ## 2026-12-19 最新：两阶段候选已实测结案，重复坐标分支停止
 见 [RESEARCH_PIVOT_20261219.md](RESEARCH_PIVOT_20261219.md) 与 [two_stage_context_results_20261219.tsv](two_stage_context_results_20261219.tsv)。fit/score各1/1成功，4组完整覆盖4839有效细胞；正常组ARI均0.500713，未达预设0.560912，简单标签迁移与复杂补全全体/孤立ARI完全相同（0.508069/0.599642），因此STOP该候选。用户后续QC诊断476组同坐标计数全部两两相同，提示重复记录，来源尚待核对。用户已发信请教CellCharter作者，尚无回复。下一步由Claude结合已有实验、论文与公开源码提出新的候选机制；不重复已完成实验。旧段落的“尚未运行”仅为历史准备记录，由此更新。
+
+
+## 2026-12-20：Claude创新调研与EAA-1方案（尚未运行）
+详见 [INNOVATION_PROPOSAL_20261220.md](INNOVATION_PROPOSAL_20261220.md)。新增 edge_aware_aggregation_pilot.py、score_edge_aware_pilot.py、edge_aware_pilot.nf；仅合成数据代码检查，无用户数据结果。

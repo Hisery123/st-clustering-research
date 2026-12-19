@@ -1,3 +1,13 @@
+# 2026-12-20 最新检查点：Claude创新调研完成，推荐“保边多尺度邻域聚合（EAA）”
+
+**此检查点优先于以下历史待办。** Claude按用户委托读取最新存档与负结果，核对CellCharter官方聚合源码（`gr/_aggr.py`，等权环均值，另有内置`var`选项）及BANKSY、MENDER、NicheCompass、CASTLE原文。关键判断：CellCharter的全协方差GMM对拼接块的线性缩放不变，块加权类改动基本无效，需改变特征内容；本项目DLPFC已有“聚合层数增加→严格边界F1下降（0.1441→0.1179）”的事后证据。推荐首选候选EAA：环内按与中心细胞scVI潜表示相似度的高斯权重加权（带宽=1-hop边潜距离中位数，无标签无调参），其余与官方流程完全相同；最近前作为CASTLE（相似度修剪图+对比学习），EAA为零训练连续加权。
+
+- 方案与预设门槛：[INNOVATION_PROPOSAL_20261220.md](experiments/cellcharter_saccelerator/INNOVATION_PROPOSAL_20261220.md)。新增 `edge_aware_aggregation_pilot.py`、`score_edge_aware_pilot.py`、`edge_aware_pilot.nf`：冻结osmFISH K11 embedding，四变体（官方均值复刻含一致性闸门 / CellCharter内置mean+var强对照 / EAA / 权重打乱对照）×5个GMM种子，官方ARI+NMI+边界/内部/孤立分组ARI。
+- 仅在云端合成数据完成代码检查，**未在用户数据运行，无科研结果**。
+- **唯一下一步：** WSL `git pull --ff-only` 后运行 `NXF_VER=24.10.9 ~/nextflow run edge_aware_pilot.nf -with-trace eaa1_trace.tsv`（目录 experiments/cellcharter_saccelerator），回传 `EAA-1 summary`。达到预设门槛才冻结进入2–3个未见SACCELERATOR数据集的确认实验。
+
+---
+
 # 2026-12-19 最新检查点：两阶段候选结案，转向文献驱动创新
 
 **此检查点优先于以下历史待办。** 用户已完成两阶段Nextflow pilot（fitTwoStage 1/1、scoreTwoStage 1/1），开发数据osmFISH、K11 Oracle-K、seed2023、4839有效细胞。四组全体/孤立/正常ARI：
