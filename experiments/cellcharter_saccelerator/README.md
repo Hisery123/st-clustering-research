@@ -67,3 +67,6 @@ zero_control ARI0.481379、条件数1222617.182720382、44迭代，剩余477全�
 
 ## 2026-12-20：Claude创新调研与EAA-1方案（尚未运行）
 详见 [INNOVATION_PROPOSAL_20261220.md](INNOVATION_PROPOSAL_20261220.md)。新增 edge_aware_aggregation_pilot.py、score_edge_aware_pilot.py、edge_aware_pilot.nf；仅合成数据代码检查，无用户数据结果。
+
+## 2026-12-24：EAA 停止，PWA-1 就绪（尚未运行）
+见 [INNOVATION_PROPOSAL_20261224.md](INNOVATION_PROPOSAL_20261224.md)。

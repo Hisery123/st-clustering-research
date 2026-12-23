@@ -1,3 +1,5 @@
+// STOPPED 2026-12-24: EAA failed the osmFISH prescreen (INNOVATION_PROPOSAL_20261224.md).
+// Known defect: scoring reads publishDir, which may still be copying. Do not run.
 nextflow.enable.dsl=2
 
 // Edge-aware aggregation pilot (EAA-1). No scVI retraining: re-uses the frozen

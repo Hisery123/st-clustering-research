@@ -1,3 +1,13 @@
+# 2026-12-24 最新检查点：EAA 预筛未通过，改推精度加权聚合 PWA（弱信号，待验证）
+
+**此检查点优先于以下历史待办。** 12-20 推荐的 EAA 不要再运行。Claude 在公开 osmFISH（已见开发集，PCA 代替 scVI，20 种子配对）上预筛：EAA、邻域轮廓相似、最均匀窗口、简化细胞组成均未达门槛。精度加权的 ARI 也未达标，但在 6/6 个模拟深度不均设定中 NMI 稳定高于权重打乱对照（+0.013 至 +0.024，事后观察）。12-20 版对文献阅读范围、CASTLE 和边界 F1 的表述有误，已更正。
+
+- 方案、更正与门槛：[INNOVATION_PROPOSAL_20261224.md](experiments/cellcharter_saccelerator/INNOVATION_PROPOSAL_20261224.md)；[预筛汇总](experiments/cellcharter_saccelerator/prescreen_osmfish_pca_summary_20261224.tsv)。
+- **唯一下一步：** `git pull --ff-only` 后在 experiments/cellcharter_saccelerator 运行 `NXF_VER=24.10.9 ~/nextflow run precision_weighted_pilot.nf -with-trace pwa1_trace.tsv`，回传 `PWA-1 summary` 和各行 weight CV。scVI 训练步骤与 Nextflow 尚未实跑。
+- 不通过则停止聚合加权主线，转“邻域聚合设计系统消融”保底方案。
+
+---
+
 # 2026-12-20 最新检查点：Claude创新调研完成，推荐“保边多尺度邻域聚合（EAA）”
 
 **此检查点优先于以下历史待办。** Claude按用户委托读取最新存档与负结果，核对CellCharter官方聚合源码（`gr/_aggr.py`，等权环均值，另有内置`var`选项）及BANKSY、MENDER、NicheCompass、CASTLE原文。关键判断：CellCharter的全协方差GMM对拼接块的线性缩放不变，块加权类改动基本无效，需改变特征内容；本项目DLPFC已有“聚合层数增加→严格边界F1下降（0.1441→0.1179）”的事后证据。推荐首选候选EAA：环内按与中心细胞scVI潜表示相似度的高斯权重加权（带宽=1-hop边潜距离中位数，无标签无调参），其余与官方流程完全相同；最近前作为CASTLE（相似度修剪图+对比学习），EAA为零训练连续加权。
