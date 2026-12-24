@@ -30,5 +30,5 @@ if __name__ == "__main__":
         t = time.perf_counter(); z = embed(x, A, "logz", 20); V = {"spatial20|2,8,32": pyramid(z, A, (2, 8, 32))}; prep = time.perf_counter() - t; q = Zs[i]
         V["scVI10|ring3+self"] = [q] + pool(q, W[:3]); V["scVI10|2,8,32"] = pyramid(q, A, (2, 8, 32)); V["scVI10|ring3"] = pool(q, W[:3]); V["scVI10|ring6+self"] = [q] + pool(q, W)
         V["zPCA20|2,8,32"] = pyramid(zpca(x, 20), A, (2, 8, 32)); V["spatial20|8"] = pyramid(z, A, (8,)); p = log_pca(x, 10); V["PCA10|ring3+self"] = [p] + pool(p, W[:3])
-        for k, F in V.items(): R += [dict(section=s, n=len(x), variant=k, prep_s=prep if k == "spatial20|2,8,32" else np.nan, **r) for r in score(np.hstack(F), m, 3)]
+        for k, F in V.items(): R += [dict(section=s, n=x.shape[0], variant=k, prep_s=prep if k == "spatial20|2,8,32" else np.nan, **r) for r in score(np.hstack(F), m, 3)]
         pd.DataFrame(R).to_csv(a.out, sep="\t", index=False)
