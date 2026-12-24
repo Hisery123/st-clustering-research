@@ -20,7 +20,11 @@ for q in ([f"{D}/expression_matrices_Zhuang-ABCA-1_20230830_Zhuang-ABCA-1-raw.h5
         lab = f["obs"][f["obs"].attrs.get("_index", "cell_label")].asstr()[:]; sym = f["var"]["gene_symbol"].asstr()[:]; i = np.flatnonzero(pd.Index(lab).isin(o.index)); X = f["X"]
         if isinstance(X, h5py.Dataset): Y = sps.csr_matrix(X[:])[i]
         else:
-            P = X["indptr"][:]; J = X["indices"][:]; B = X["data"][:]; Y = sps.csr_matrix((B, J, P), shape=(len(lab), len(sym)))[i]; del J, B
+            P = X["indptr"][:]; keep = np.zeros(len(lab), bool); keep[i] = True; Y = []
+            for b in range(0, len(lab), 100000):
+                e = min(b + 100000, len(lab))
+                if keep[b:e].any(): u, v = P[b], P[e]; Y.append(sps.csr_matrix((X["data"][u:v].astype(np.float32), X["indices"][u:v].astype(np.int32), P[b:e + 1] - u), shape=(e - b, len(sym)))[keep[b:e]])
+            Y = sps.vstack(Y).tocsr()
     assert np.allclose(Y.data[:100000], np.rint(Y.data[:100000])); Y = Y[:, ~pd.Series(sym).str.lower().str.contains("blank").to_numpy()].astype(np.float32).tocsr(); XS.append(Y); OS.append(o.loc[lab[i]])
 X = sps.vstack(XS).tocsr(); o = pd.concat(OS); k = np.asarray(X.sum(1)).ravel() >= 10; X, o = X[k], o[k]
 np.savez(a.out, data=X.data, indices=X.indices, indptr=X.indptr, shape=X.shape, xy=o[["x", "y"]].to_numpy(), section=o.brain_section_label.to_numpy(str), division=o.division.astype(str).to_numpy(str), structure=o.structure.astype(str).to_numpy(str), substructure=o.substructure.astype(str).to_numpy(str)); print(X.shape, S)
