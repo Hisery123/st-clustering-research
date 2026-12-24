@@ -55,7 +55,7 @@ def pyramid(z, A, steps, w=None):
     """Random-walk smoothing after the given cumulative step counts; O(edges x dims) per step."""
     w = np.ones(len(z), np.float32) if w is None else w.astype(np.float32); B = A + sps.identity(A.shape[0], dtype=np.float32, format="csr")
     P = (sps.diags(1 / np.asarray(B.sum(1)).ravel()).astype(np.float32) @ B).tocsr(); a, q, out = z * w[:, None], w, []
-    for t in range(1, max(steps) + 1):
+    for t in range(1, max(steps, default=0) + 1):
         a, q = P @ a, P @ q
         if t in steps: out.append(a / q[:, None])
     return out
