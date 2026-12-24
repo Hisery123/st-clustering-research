@@ -14,4 +14,4 @@ for p in sorted(glob.glob(a.glob)):
     if m["method"] != "spatialleiden" and a.seeds:
         g = pd.DataFrame(score(q["F"], M, a.seeds)).median(); r.update(shared_ari_div=g.ari_div, shared_nmi_div=g.nmi_div, shared_nmi_sub=g.nmi_sub25)
     R.append(r); pd.DataFrame(R).to_csv(a.out, sep="\t", index=False)
-r = pd.DataFrame(R); print(r.drop(columns=["base_gb", "native_nmi_div", "shared_nmi_div"]).round(3).to_string())
+r = pd.DataFrame(R); print(r.drop(columns=["base_gb", "native_nmi_div", "shared_nmi_div"], errors="ignore").round(3).to_string())

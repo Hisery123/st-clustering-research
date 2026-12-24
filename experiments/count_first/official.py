@@ -111,6 +111,14 @@ def run(X, xy, M):
             for k in a.K:
                 with lap(f"cluster{k}"): L[k] = max((squashed_em(*mo, k, s) for s in range(4)), key=lambda g: g.score(D[:: max(1, len(D) // 20000)])).predict(D)
                 N[k] = [len(np.unique(L[k])), 0, 4]
+    elif m == "lmsd":
+        import lmsd
+        with lap("features"): Fs = lmsd.features([(X, xy)], **{**lmsd.DEFAULT, **P}); F = np.hstack(Fs)
+        if a.K:
+            with lap("graph"): G = lmsd.Landmarks(Fs, **{**lmsd.DEFAULT, **P})
+            for k in a.K:
+                with lap(f"cluster{k}"): L[k] = G.fit(k)
+                N[k] = [len(np.unique(L[k])), 0, 1]
     return F, L, N
 
 
