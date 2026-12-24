@@ -1,0 +1,3 @@
+data	n	full_best_K	full_half_split_K	two_stage_K	curve_r	full_seed_ari	scan_only_ari	refined_ari	full_scan_s	compress_s	scan_s	stability_s	refine_s	refine_iter	speedup
+mouse_brain_dev	161985	10	[10, 11]	10	0.975537	0.998297	0.945136	0.996201	2734.61	8.84804	66.3022	5.16451	13.0323	13	29.2951
+breast_cancer_confirm	164000	9	[7, 8, 9, 10]	9	0.871017	0.687492	0.761025	0.914745	4412.12	8.25169	160.554	6.50313	16.5381	15	22.9981

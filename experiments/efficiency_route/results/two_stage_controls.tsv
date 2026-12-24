@@ -1,0 +1,3 @@
+data	curve_r_half_vs_half_median	curve_r_half_vs_half_min	contention_factor	full_best_K	subsample_K	subsample_curve_r	full_seed_ari_at_K	subsample_refined_ari	subsample_scan_s	subsample_refine_s
+mouse_brain_dev	0.903917	0.710163	1.40912	10	11	0.742371	0.999624	0.940548	184.858	7.96507
+breast_cancer_confirm	0.911498	0.748023	1.4513	9	8	0.652781	0.993566	0.969113	376.244	5.4612
