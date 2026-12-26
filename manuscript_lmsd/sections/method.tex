@@ -1,0 +1,133 @@
+\section{方法}
+
+\subsection{问题定义与总体框架}
+
+设共有 $n$ 个细胞、$G$ 个基因。输入为计数矩阵 $\bm X\in\mathbb{Z}_{\ge 0}^{n\times G}$、细胞坐标 $\bm p_i\in\RR^2$ 和每个细胞所属的切片。目标是给出区域标签 $\ell_i\in\{1,\dots,K\}$，使同一区域的细胞在表达和邻域组成上相近。$K$ 可由使用者指定，也可由方法给出建议。
+
+LMSD 由五个模块组成（图~\ref{fig:pipeline}）：（1）归一化与邻接图；（2）空间协方差投影；（3）多尺度随机游走平滑；（4）跨尺度地标图；（5）图划分与细胞投票。整个过程不训练神经网络，也不使用任何参考标签。
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig_pipeline.pdf}
+\caption{LMSD 的流程。$n$ 为细胞数，$G$ 为基因数，$d$ 为投影维数，$S$ 为尺度数，$M$ 为每个尺度的地标数。蓝色模块的规模随细胞数增长，橙色模块中图的规模只由地标数决定（细胞与地标的连接仍随细胞数线性增长，只做一次）。}
+\label{fig:pipeline}
+\end{figure}
+
+\subsection{归一化与邻接图}
+
+记细胞总计数 $n_i=\sum_g X_{ig}$，$\tilde n$ 为全体细胞总计数的中位数。先做
+\begin{equation}
+L_{ig}=\log\!\left(1+\tilde n X_{ig}/n_i\right),\qquad
+Y_{ig}=L_{ig}/\sigma_g ,
+\end{equation}
+其中 $\sigma_g$ 是 $L_{\cdot g}$ 在全部细胞上的标准差。标准化使高表达基因不至于支配后面的协方差。均值在投影时扣除，因此归一化后的矩阵保持稀疏，只在逐切片计算时临时展开。
+
+邻接图按切片分别建立。对每张切片的坐标做 Delaunay 三角剖分，去掉长度超过该切片第 99 百分位的边，以避免跨越组织空隙的连接。所得无权对称邻接矩阵记为 $\bm A$，度为 $g_i=\sum_j A_{ij}$，总度 $w=\sum_i g_i$。不同切片之间没有边。
+
+\subsection{空间协方差投影}
+
+普通主成分分析最大化单个细胞表达的方差，其中包含该细胞自身的测量噪声。LMSD 改用相邻细胞之间的协方差：
+\begin{equation}
+\bm C=\frac1w\sum_{i,j}A_{ij}\,\bm y_i\bm y_j^{\top}-\bm q\bm q^{\top},\qquad
+\bm q=\frac1w\sum_i g_i\bm y_i ,
+\label{eq:cov}
+\end{equation}
+$\bm y_i$ 为 $\bm Y$ 的第 $i$ 行。取 $\bm C$ 最大的 $d$ 个特征值对应的特征向量组成 $\bm V\in\RR^{G\times d}$，细胞得分为
+\begin{equation}
+\bm z_i=\bm V^{\top}(\bm y_i-\bar{\bm y}).
+\end{equation}
+式~\eqref{eq:cov} 与 Wartenberg 的空间相关矩阵\cite{wartenberg}及 MULTISPATI\cite{multispati}属于同一类。下面的性质说明它为何适合低计数数据。
+
+\begin{proposition}\label{prop:noise}
+设 $\bm y_i=\bm s_i+\bm\varepsilon_i$，其中 $\bm s_i$ 固定，$\EE\bm\varepsilon_i=\bm 0$，且不同细胞的 $\bm\varepsilon_i$ 相互独立。则 $\EE\!\left[\sum_{i,j}A_{ij}\bm y_i\bm y_j^{\top}\right]=\sum_{i,j}A_{ij}\bm s_i\bm s_j^{\top}$，不含噪声协方差 $\EE[\bm\varepsilon_i\bm\varepsilon_i^{\top}]$。
+\end{proposition}
+\begin{proof}
+$\bm A$ 对角线为零，求和只含 $i\ne j$ 的项。对每一项，$\EE[\bm y_i\bm y_j^\top]=\bm s_i\bm s_j^\top+\bm s_i\EE[\bm\varepsilon_j]^\top+\EE[\bm\varepsilon_i]\bm s_j^\top+\EE[\bm\varepsilon_i]\EE[\bm\varepsilon_j]^\top=\bm s_i\bm s_j^\top$。
+\end{proof}
+
+命题只针对式~\eqref{eq:cov} 的第一项；第二项中的噪声贡献随细胞数增大而减小。对数变换会带来与计数深度有关的偏差，跨细胞独立也只是近似，例如分割误差会使相邻细胞互相混入转录本。因此该性质是选择这一投影的理由，实际收益由消融实验判断。
+
+\subsection{多尺度随机游走平滑}
+
+令 $\bm P=\bm D^{-1}(\bm A+\bm I)$，$\bm D$ 为 $\bm A+\bm I$ 的度对角阵。尺度 $t$ 的特征为
+\begin{equation}
+\bm F^{(t)}=\bm P^{t}\bm Z,\qquad t\in\mathcal T=\{4,16,64\}.
+\end{equation}
+$t$ 越大，参与平均的范围越广：小尺度保留细窄结构，大尺度抑制细胞类型的局部混杂。计算时从 $\bm Z$ 出发连续左乘 $\bm P$，在到达各尺度时保存结果，因此总代价只取决于最大的 $t$。未平滑的 $\bm Z$ 不进入后续步骤，因为单个细胞的表达主要反映细胞类型，而不是所在区域。
+
+\subsection{跨尺度地标图}
+
+对每个尺度 $s=1,\dots,S$（$S=|\mathcal T|$），在 $\bm F^{(t_s)}$ 上用小批量 $k$ 均值\cite{sculley}求 $M$ 个中心作为地标，
+\begin{equation}
+M=\min(4000,\lfloor n/20\rfloor).
+\end{equation}
+$n$ 超过 20 万时，只随机抽取 20 万个细胞拟合中心，但全部细胞都参与后面的连接。每个细胞连接到该尺度下欧氏距离最近的 $r=5$ 个地标，得到稀疏关联矩阵 $\bm B\in\RR^{n\times MS}$：
+\begin{equation}
+B_{i,(s,m)}=\begin{cases}1/r,& m \text{ 是细胞 } i \text{ 在尺度 } s \text{ 的 } r \text{ 个最近地标之一},\\ 0,&\text{其他.}\end{cases}
+\end{equation}
+地标之间的边权为
+\begin{equation}
+W_{ab}=\left(\bm B^{\top}\bm B\right)_{ab}=\frac{1}{r^2}\,\bigl|\{i:\ i \text{ 同时连接 } a \text{ 和 } b\}\bigr|,\qquad a\neq b .
+\label{eq:w}
+\end{equation}
+
+式~\eqref{eq:w} 有两个作用。其一，同一尺度内，两个地标共享的细胞越多，它们在特征空间中越可能处于同一连续区域。其二，不同尺度的地标只要覆盖同一批细胞就会相连，于是各尺度在同一次划分中共同决定区域边界，而不需要拼接特征或为各尺度设权重。这与基于地标的谱聚类\cite{chencai,caichen}同属用代表点近似大图的思路，区别在于这里的节点来自多个空间尺度，且直接在地标图上做社区划分。
+
+\subsection{图划分、细胞标签与区域数}
+
+在地标图上最大化带分辨率 $\gamma$ 的模块度\cite{reichardt}：
+\begin{equation}
+Q(\bm c)=\sum_{a\neq b}\left(W_{ab}-\gamma\frac{k_ak_b}{2m}\right)\mathbf 1[c_a=c_b],
+\end{equation}
+其中 $k_a=\sum_b W_{ab}$，$2m=\sum_a k_a$，$c_a$ 为地标 $a$ 的区域。用 Leiden 算法\cite{leiden}迭代到不再改进。给定 $K$ 时，对 $\gamma\in[10^{-3},20]$ 按几何平均二分，至多 20 次；得到恰好 $K$ 个区域即停止，否则返回区域数最接近 $K$ 的划分。
+
+细胞标签由它连接的 $rS$ 个地标投票：
+\begin{equation}
+\ell_i=\arg\max_k\sum_{a:\,c_a=k}B_{ia}.
+\end{equation}
+
+没有预设 $K$ 时，对每个候选 $K$ 用 4 个随机种子重复划分，在至多 2 万个随机细胞上计算标签两两之间的调整兰德指数（ARI）均值，作为稳定性分数。这一思路与 CellCharter 的稳定性分析相同\cite{cellcharter}。地标图只构建一次，所有 $K$ 和种子共用。
+
+\subsection{算法与复杂度}
+
+\begin{algorithm}[t]
+\caption{LMSD}\label{alg:lmsd}
+\begin{algorithmic}[1]
+\Require 计数 $\bm X$，坐标 $\{\bm p_i\}$，切片编号；$d=20$，$\mathcal T=\{4,16,64\}$，$M=\min(4000,\lfloor n/20\rfloor)$，$r=5$，区域数 $K$
+\Ensure 区域标签 $\ell_1,\dots,\ell_n$
+\State 逐切片归一化得到 $\bm Y$；建立 Delaunay 邻接 $\bm A$ 并去掉最长 1\% 的边
+\State 逐切片累加式~\eqref{eq:cov} 得 $\bm C$；取前 $d$ 个特征向量，计算 $\bm Z$
+\State $\bm F\gets\bm Z$
+\For{$t=1$ \textbf{to} $\max\mathcal T$}
+  \State $\bm F\gets\bm P\bm F$；若 $t\in\mathcal T$，保存 $\bm F^{(t)}$
+\EndFor
+\For{每个尺度 $s$}
+  \State 在 $\bm F^{(t_s)}$ 上求 $M$ 个地标；每个细胞连接最近的 $r$ 个，写入 $\bm B$
+\EndFor
+\State $\bm W\gets\bm B^\top\bm B$，去掉对角线
+\State 二分搜索 $\gamma$，用 Leiden 划分 $\bm W$，得到地标区域 $\bm c$
+\State 每个细胞按所连地标投票得到 $\ell_i$
+\end{algorithmic}
+\end{algorithm}
+
+记 $|E|$ 为邻接边数，Delaunay 图中 $|E|=O(n)$。投影的代价为 $O(|E|G+nG^2+G^3)$，平滑为 $O(\max(\mathcal T)\,|E|d)$，连接地标为 $O(nMSd)$，形成 $\bm W$ 为 $O(nr^2S^2)$，这些步骤都随 $n$ 线性增长且各只执行一次。Leiden 作用于 $MS\le 12000$ 个节点，边数不超过 $\min\{(MS)^2/2,\ nr^2S^2/2\}$，因此当 $n$ 足够大时，每次划分的代价有与 $n$ 无关的上界。需要反复执行的恰是这一步。内存方面，逐切片展开的 $\bm Y$ 只占最大一张切片的规模，全局保存的是稀疏计数、$n\times dS$ 的平滑特征和稀疏的 $\bm B$。
+
+\subsection{各模块的来源}
+
+表~\ref{tab:origin} 列出每个模块的技术来源，以区分沿用的部分和本文的设计。
+
+\begin{table}[t]
+\centering\small
+\caption{LMSD 各模块的技术来源。}\label{tab:origin}
+\begin{tabular}{p{3.6cm}p{5.6cm}p{5cm}}
+\toprule
+模块 & 沿用 & 本文的处理\\
+\midrule
+归一化、邻接图 & 对数归一化、逐基因标准化、Delaunay 图 & 逐切片展开，保持全局稀疏\\
+空间协方差投影 & Wartenberg\cite{wartenberg}、MULTISPATI\cite{multispati}、jsPCA\cite{jspca} & 度加权中心化，跨切片累加\\
+随机游走平滑 & 图上的平滑是通用技术；RASP\cite{rasp}、CellCharter\cite{cellcharter}亦使用空间平滑或聚合 & 三个尺度，不保留未平滑特征\\
+地标图 & 地标近似大图\cite{chencai,caichen,uspec}、小批量 $k$ 均值\cite{sculley} & 多个空间尺度的地标共用一张图，以共享细胞数为边权\\
+划分与区域数 & Leiden\cite{leiden}、稳定性分析\cite{cellcharter} & 在地标图上搜索分辨率，由细胞投票\\
+\bottomrule
+\end{tabular}
+\end{table}

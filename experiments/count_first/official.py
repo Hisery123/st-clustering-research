@@ -61,7 +61,7 @@ def run(X, xy, M):
         from banksy.main import LeidenPartition
         lam, kg = P.get("lam", 0.8), P.get("k_geom", 15)
         with lap("features"):
-            lib(d); d.X = d.X.toarray(); b = initialize_banksy(d, ("x", "y", "spatial"), kg, nbr_weight_decay="scaled_gaussian", max_m=1, plt_edge_hist=False, plt_nbr_weights=False, plt_theta=False)
+            lib(d); d.X = d.X.tocsr() if P.get("sparse") else d.X.toarray(); b = initialize_banksy(d, ("x", "y", "spatial"), kg, nbr_weight_decay="scaled_gaussian", max_m=1, plt_edge_hist=False, plt_nbr_weights=False, plt_theta=False)
             b, _ = generate_banksy_matrix(d, b, [lam], 1, verbose=False); pca_umap(b, pca_dims=[20], plt_remaining_var=False); F = np.asarray(b["scaled_gaussian"][lam]["adata"].obsm["reduced_pc_20"]); del b, _
         if a.K:
             with lap("graph"): lp = LeidenPartition(F, num_nn=50, nns_have_weights=True, compute_shared_nn=True, filter_shared_nn=True, verbose=False)
