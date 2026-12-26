@@ -1,0 +1,1646 @@
+section	method	param	division	n	iou	data
+Zhuang-ABCA-2.004	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	OLF	8684	0.48509	test2
+Zhuang-ABCA-2.004	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cm	1007	0.17642	test2
+Zhuang-ABCA-2.004	jspca	"{""dims"": 30}"	OLF	8684	0.67499	test2
+Zhuang-ABCA-2.004	jspca	"{""dims"": 30}"	cm	1007	0.2606	test2
+Zhuang-ABCA-2.004	lmsd	{}	OLF	8684	0.48777	test2
+Zhuang-ABCA-2.004	lmsd	{}	cm	1007	0.17562	test2
+Zhuang-ABCA-2.004	rasp	"{""knn"": 400, ""beta"": 0}"	OLF	8684	0.48045	test2
+Zhuang-ABCA-2.004	rasp	"{""knn"": 400, ""beta"": 0}"	cm	1007	0.17782	test2
+Zhuang-ABCA-2.004	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	OLF	8684	0.4734	test2
+Zhuang-ABCA-2.004	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cm	1007	0.18047	test2
+Zhuang-ABCA-2.010	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	OLF	9240	0.57566	test2
+Zhuang-ABCA-2.010	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cm	1154	0.17255	test2
+Zhuang-ABCA-2.010	jspca	"{""dims"": 30}"	OLF	9240	0.7113	test2
+Zhuang-ABCA-2.010	jspca	"{""dims"": 30}"	cm	1154	0.21985	test2
+Zhuang-ABCA-2.010	lmsd	{}	OLF	9240	0.55985	test2
+Zhuang-ABCA-2.010	lmsd	{}	cm	1154	0.16739	test2
+Zhuang-ABCA-2.010	rasp	"{""knn"": 400, ""beta"": 0}"	OLF	9240	0.57441	test2
+Zhuang-ABCA-2.010	rasp	"{""knn"": 400, ""beta"": 0}"	cm	1154	0.17213	test2
+Zhuang-ABCA-2.010	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	OLF	9240	0.57786	test2
+Zhuang-ABCA-2.010	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cm	1154	0.1733	test2
+Zhuang-ABCA-2.017	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	Isocortex	6250	0.51036	test2
+Zhuang-ABCA-2.017	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	OLF	2886	0.76096	test2
+Zhuang-ABCA-2.017	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cm	377	0.13182	test2
+Zhuang-ABCA-2.017	jspca	"{""dims"": 30}"	Isocortex	6250	0.45596	test2
+Zhuang-ABCA-2.017	jspca	"{""dims"": 30}"	OLF	2886	0.20824	test2
+Zhuang-ABCA-2.017	jspca	"{""dims"": 30}"	cm	377	0.06543	test2
+Zhuang-ABCA-2.017	lmsd	{}	Isocortex	6250	0.49594	test2
+Zhuang-ABCA-2.017	lmsd	{}	OLF	2886	0.85059	test2
+Zhuang-ABCA-2.017	lmsd	{}	cm	377	0.11487	test2
+Zhuang-ABCA-2.017	rasp	"{""knn"": 400, ""beta"": 0}"	Isocortex	6250	0.94554	test2
+Zhuang-ABCA-2.017	rasp	"{""knn"": 400, ""beta"": 0}"	OLF	2886	0.6003	test2
+Zhuang-ABCA-2.017	rasp	"{""knn"": 400, ""beta"": 0}"	cm	377	0.15954	test2
+Zhuang-ABCA-2.017	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	Isocortex	6250	0.62794	test2
+Zhuang-ABCA-2.017	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	OLF	2886	0.79019	test2
+Zhuang-ABCA-2.017	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cm	377	0.11483	test2
+Zhuang-ABCA-2.022	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	CTXsp	465	0.27799	test2
+Zhuang-ABCA-2.022	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	Isocortex	6312	0.41988	test2
+Zhuang-ABCA-2.022	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	OLF	1996	0.32717	test2
+Zhuang-ABCA-2.022	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	PAL	278	0.07558	test2
+Zhuang-ABCA-2.022	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	STR	5251	0.42757	test2
+Zhuang-ABCA-2.022	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cm	229	0.11468	test2
+Zhuang-ABCA-2.022	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	lfbs	1085	0.49036	test2
+Zhuang-ABCA-2.022	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	mfbs	103	0.03145	test2
+Zhuang-ABCA-2.022	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	scwm	102	0.02709	test2
+Zhuang-ABCA-2.022	jspca	"{""dims"": 30}"	CTXsp	465	0.07163	test2
+Zhuang-ABCA-2.022	jspca	"{""dims"": 30}"	Isocortex	6312	0.25511	test2
+Zhuang-ABCA-2.022	jspca	"{""dims"": 30}"	OLF	1996	0.12648	test2
+Zhuang-ABCA-2.022	jspca	"{""dims"": 30}"	PAL	278	0.0631	test2
+Zhuang-ABCA-2.022	jspca	"{""dims"": 30}"	STR	5251	0.57966	test2
+Zhuang-ABCA-2.022	jspca	"{""dims"": 30}"	cm	229	0.09611	test2
+Zhuang-ABCA-2.022	jspca	"{""dims"": 30}"	lfbs	1085	0.32392	test2
+Zhuang-ABCA-2.022	jspca	"{""dims"": 30}"	mfbs	103	0.0156	test2
+Zhuang-ABCA-2.022	jspca	"{""dims"": 30}"	scwm	102	0.01663	test2
+Zhuang-ABCA-2.022	lmsd	{}	CTXsp	465	0.27739	test2
+Zhuang-ABCA-2.022	lmsd	{}	Isocortex	6312	0.40399	test2
+Zhuang-ABCA-2.022	lmsd	{}	OLF	1996	0.32092	test2
+Zhuang-ABCA-2.022	lmsd	{}	PAL	278	0.10895	test2
+Zhuang-ABCA-2.022	lmsd	{}	STR	5251	0.33363	test2
+Zhuang-ABCA-2.022	lmsd	{}	cm	229	0.09972	test2
+Zhuang-ABCA-2.022	lmsd	{}	lfbs	1085	0.46483	test2
+Zhuang-ABCA-2.022	lmsd	{}	mfbs	103	0.03943	test2
+Zhuang-ABCA-2.022	lmsd	{}	scwm	102	0.04617	test2
+Zhuang-ABCA-2.022	rasp	"{""knn"": 400, ""beta"": 0}"	CTXsp	465	0.10489	test2
+Zhuang-ABCA-2.022	rasp	"{""knn"": 400, ""beta"": 0}"	Isocortex	6312	0.41904	test2
+Zhuang-ABCA-2.022	rasp	"{""knn"": 400, ""beta"": 0}"	OLF	1996	0.26232	test2
+Zhuang-ABCA-2.022	rasp	"{""knn"": 400, ""beta"": 0}"	PAL	278	0.18876	test2
+Zhuang-ABCA-2.022	rasp	"{""knn"": 400, ""beta"": 0}"	STR	5251	0.3005	test2
+Zhuang-ABCA-2.022	rasp	"{""knn"": 400, ""beta"": 0}"	cm	229	0.05882	test2
+Zhuang-ABCA-2.022	rasp	"{""knn"": 400, ""beta"": 0}"	lfbs	1085	0.58579	test2
+Zhuang-ABCA-2.022	rasp	"{""knn"": 400, ""beta"": 0}"	mfbs	103	0.04227	test2
+Zhuang-ABCA-2.022	rasp	"{""knn"": 400, ""beta"": 0}"	scwm	102	0.06585	test2
+Zhuang-ABCA-2.022	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	CTXsp	465	0.19131	test2
+Zhuang-ABCA-2.022	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	Isocortex	6312	0.33603	test2
+Zhuang-ABCA-2.022	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	OLF	1996	0.3626	test2
+Zhuang-ABCA-2.022	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	PAL	278	0.12227	test2
+Zhuang-ABCA-2.022	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	STR	5251	0.33645	test2
+Zhuang-ABCA-2.022	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cm	229	0.05902	test2
+Zhuang-ABCA-2.022	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	lfbs	1085	0.61951	test2
+Zhuang-ABCA-2.022	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	mfbs	103	0.05296	test2
+Zhuang-ABCA-2.022	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	scwm	102	0.05037	test2
+Zhuang-ABCA-2.030	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	CTXsp	671	0.17243	test2
+Zhuang-ABCA-2.030	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	HY	1732	0.56068	test2
+Zhuang-ABCA-2.030	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	Isocortex	11757	0.48299	test2
+Zhuang-ABCA-2.030	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	OLF	2057	0.57766	test2
+Zhuang-ABCA-2.030	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	PAL	3411	0.31062	test2
+Zhuang-ABCA-2.030	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	STR	9315	0.72094	test2
+Zhuang-ABCA-2.030	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	VL	806	0.74194	test2
+Zhuang-ABCA-2.030	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	lfbs	1295	0.11688	test2
+Zhuang-ABCA-2.030	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	mfbs	644	0.14298	test2
+Zhuang-ABCA-2.030	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	scwm	223	0.03649	test2
+Zhuang-ABCA-2.030	jspca	"{""dims"": 30}"	CTXsp	671	0.05762	test2
+Zhuang-ABCA-2.030	jspca	"{""dims"": 30}"	HY	1732	0.1515	test2
+Zhuang-ABCA-2.030	jspca	"{""dims"": 30}"	Isocortex	11757	0.38869	test2
+Zhuang-ABCA-2.030	jspca	"{""dims"": 30}"	OLF	2057	0.40794	test2
+Zhuang-ABCA-2.030	jspca	"{""dims"": 30}"	PAL	3411	0.20055	test2
+Zhuang-ABCA-2.030	jspca	"{""dims"": 30}"	STR	9315	0.54942	test2
+Zhuang-ABCA-2.030	jspca	"{""dims"": 30}"	VL	806	0.13911	test2
+Zhuang-ABCA-2.030	jspca	"{""dims"": 30}"	lfbs	1295	0.15979	test2
+Zhuang-ABCA-2.030	jspca	"{""dims"": 30}"	mfbs	644	0.07097	test2
+Zhuang-ABCA-2.030	jspca	"{""dims"": 30}"	scwm	223	0.02401	test2
+Zhuang-ABCA-2.030	lmsd	{}	CTXsp	671	0.1962	test2
+Zhuang-ABCA-2.030	lmsd	{}	HY	1732	0.54007	test2
+Zhuang-ABCA-2.030	lmsd	{}	Isocortex	11757	0.39976	test2
+Zhuang-ABCA-2.030	lmsd	{}	OLF	2057	0.61396	test2
+Zhuang-ABCA-2.030	lmsd	{}	PAL	3411	0.31712	test2
+Zhuang-ABCA-2.030	lmsd	{}	STR	9315	0.72753	test2
+Zhuang-ABCA-2.030	lmsd	{}	VL	806	0.67947	test2
+Zhuang-ABCA-2.030	lmsd	{}	lfbs	1295	0.32903	test2
+Zhuang-ABCA-2.030	lmsd	{}	mfbs	644	0.08937	test2
+Zhuang-ABCA-2.030	lmsd	{}	scwm	223	0.05805	test2
+Zhuang-ABCA-2.030	rasp	"{""knn"": 400, ""beta"": 0}"	CTXsp	671	0.06923	test2
+Zhuang-ABCA-2.030	rasp	"{""knn"": 400, ""beta"": 0}"	HY	1732	0.57857	test2
+Zhuang-ABCA-2.030	rasp	"{""knn"": 400, ""beta"": 0}"	Isocortex	11757	0.4178	test2
+Zhuang-ABCA-2.030	rasp	"{""knn"": 400, ""beta"": 0}"	OLF	2057	0.69446	test2
+Zhuang-ABCA-2.030	rasp	"{""knn"": 400, ""beta"": 0}"	PAL	3411	0.29776	test2
+Zhuang-ABCA-2.030	rasp	"{""knn"": 400, ""beta"": 0}"	STR	9315	0.54611	test2
+Zhuang-ABCA-2.030	rasp	"{""knn"": 400, ""beta"": 0}"	VL	806	0.29174	test2
+Zhuang-ABCA-2.030	rasp	"{""knn"": 400, ""beta"": 0}"	lfbs	1295	0.12676	test2
+Zhuang-ABCA-2.030	rasp	"{""knn"": 400, ""beta"": 0}"	mfbs	644	0.13368	test2
+Zhuang-ABCA-2.030	rasp	"{""knn"": 400, ""beta"": 0}"	scwm	223	0.03146	test2
+Zhuang-ABCA-2.030	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	CTXsp	671	0.10431	test2
+Zhuang-ABCA-2.030	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	HY	1732	0.5686	test2
+Zhuang-ABCA-2.030	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	Isocortex	11757	0.40475	test2
+Zhuang-ABCA-2.030	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	OLF	2057	0.71286	test2
+Zhuang-ABCA-2.030	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	PAL	3411	0.29882	test2
+Zhuang-ABCA-2.030	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	STR	9315	0.32363	test2
+Zhuang-ABCA-2.030	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	VL	806	0.15772	test2
+Zhuang-ABCA-2.030	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	lfbs	1295	0.14555	test2
+Zhuang-ABCA-2.030	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	mfbs	644	0.10142	test2
+Zhuang-ABCA-2.030	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	scwm	223	0.04662	test2
+Zhuang-ABCA-2.036	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	CTXsp	1215	0.38313	test2
+Zhuang-ABCA-2.036	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	HPF	2401	0.92617	test2
+Zhuang-ABCA-2.036	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	HY	2828	0.89061	test2
+Zhuang-ABCA-2.036	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	Isocortex	9831	0.4319	test2
+Zhuang-ABCA-2.036	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	OLF	1414	0.2898	test2
+Zhuang-ABCA-2.036	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	PAL	999	0.35401	test2
+Zhuang-ABCA-2.036	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	STR	3528	0.50987	test2
+Zhuang-ABCA-2.036	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	TH	5002	0.7085	test2
+Zhuang-ABCA-2.036	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	V3	224	0.04545	test2
+Zhuang-ABCA-2.036	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	VL	554	0.33838	test2
+Zhuang-ABCA-2.036	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	lfbs	2264	0.23077	test2
+Zhuang-ABCA-2.036	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	mfbs	1359	0.18806	test2
+Zhuang-ABCA-2.036	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	scwm	333	0.12411	test2
+Zhuang-ABCA-2.036	jspca	"{""dims"": 30}"	CTXsp	1215	0.04237	test2
+Zhuang-ABCA-2.036	jspca	"{""dims"": 30}"	HPF	2401	0.38304	test2
+Zhuang-ABCA-2.036	jspca	"{""dims"": 30}"	HY	2828	0.30163	test2
+Zhuang-ABCA-2.036	jspca	"{""dims"": 30}"	Isocortex	9831	0.42744	test2
+Zhuang-ABCA-2.036	jspca	"{""dims"": 30}"	OLF	1414	0.07023	test2
+Zhuang-ABCA-2.036	jspca	"{""dims"": 30}"	PAL	999	0.09477	test2
+Zhuang-ABCA-2.036	jspca	"{""dims"": 30}"	STR	3528	0.39703	test2
+Zhuang-ABCA-2.036	jspca	"{""dims"": 30}"	TH	5002	0.2341	test2
+Zhuang-ABCA-2.036	jspca	"{""dims"": 30}"	V3	224	0.16036	test2
+Zhuang-ABCA-2.036	jspca	"{""dims"": 30}"	VL	554	0.52751	test2
+Zhuang-ABCA-2.036	jspca	"{""dims"": 30}"	lfbs	2264	0.25301	test2
+Zhuang-ABCA-2.036	jspca	"{""dims"": 30}"	mfbs	1359	0.14518	test2
+Zhuang-ABCA-2.036	jspca	"{""dims"": 30}"	scwm	333	0.0267	test2
+Zhuang-ABCA-2.036	lmsd	{}	CTXsp	1215	0.35821	test2
+Zhuang-ABCA-2.036	lmsd	{}	HPF	2401	0.9299	test2
+Zhuang-ABCA-2.036	lmsd	{}	HY	2828	0.89751	test2
+Zhuang-ABCA-2.036	lmsd	{}	Isocortex	9831	0.43597	test2
+Zhuang-ABCA-2.036	lmsd	{}	OLF	1414	0.2854	test2
+Zhuang-ABCA-2.036	lmsd	{}	PAL	999	0.26415	test2
+Zhuang-ABCA-2.036	lmsd	{}	STR	3528	0.42967	test2
+Zhuang-ABCA-2.036	lmsd	{}	TH	5002	0.45966	test2
+Zhuang-ABCA-2.036	lmsd	{}	V3	224	0.0555	test2
+Zhuang-ABCA-2.036	lmsd	{}	VL	554	0.49426	test2
+Zhuang-ABCA-2.036	lmsd	{}	lfbs	2264	0.25884	test2
+Zhuang-ABCA-2.036	lmsd	{}	mfbs	1359	0.18248	test2
+Zhuang-ABCA-2.036	lmsd	{}	scwm	333	0.06444	test2
+Zhuang-ABCA-2.036	rasp	"{""knn"": 400, ""beta"": 0}"	CTXsp	1215	0.26943	test2
+Zhuang-ABCA-2.036	rasp	"{""knn"": 400, ""beta"": 0}"	HPF	2401	0.82034	test2
+Zhuang-ABCA-2.036	rasp	"{""knn"": 400, ""beta"": 0}"	HY	2828	0.48231	test2
+Zhuang-ABCA-2.036	rasp	"{""knn"": 400, ""beta"": 0}"	Isocortex	9831	0.59689	test2
+Zhuang-ABCA-2.036	rasp	"{""knn"": 400, ""beta"": 0}"	OLF	1414	0.33404	test2
+Zhuang-ABCA-2.036	rasp	"{""knn"": 400, ""beta"": 0}"	PAL	999	0.24047	test2
+Zhuang-ABCA-2.036	rasp	"{""knn"": 400, ""beta"": 0}"	STR	3528	0.47465	test2
+Zhuang-ABCA-2.036	rasp	"{""knn"": 400, ""beta"": 0}"	TH	5002	0.63773	test2
+Zhuang-ABCA-2.036	rasp	"{""knn"": 400, ""beta"": 0}"	V3	224	0.09008	test2
+Zhuang-ABCA-2.036	rasp	"{""knn"": 400, ""beta"": 0}"	VL	554	0.52017	test2
+Zhuang-ABCA-2.036	rasp	"{""knn"": 400, ""beta"": 0}"	lfbs	2264	0.22511	test2
+Zhuang-ABCA-2.036	rasp	"{""knn"": 400, ""beta"": 0}"	mfbs	1359	0.13914	test2
+Zhuang-ABCA-2.036	rasp	"{""knn"": 400, ""beta"": 0}"	scwm	333	0.12396	test2
+Zhuang-ABCA-2.036	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	CTXsp	1215	0.37544	test2
+Zhuang-ABCA-2.036	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	HPF	2401	0.91856	test2
+Zhuang-ABCA-2.036	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	HY	2828	0.90625	test2
+Zhuang-ABCA-2.036	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	Isocortex	9831	0.40972	test2
+Zhuang-ABCA-2.036	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	OLF	1414	0.39544	test2
+Zhuang-ABCA-2.036	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	PAL	999	0.26192	test2
+Zhuang-ABCA-2.036	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	STR	3528	0.40132	test2
+Zhuang-ABCA-2.036	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	TH	5002	0.66206	test2
+Zhuang-ABCA-2.036	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	V3	224	0.04346	test2
+Zhuang-ABCA-2.036	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	VL	554	0.33597	test2
+Zhuang-ABCA-2.036	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	lfbs	2264	0.17994	test2
+Zhuang-ABCA-2.036	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	mfbs	1359	0.13056	test2
+Zhuang-ABCA-2.036	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	scwm	333	0.07454	test2
+Zhuang-ABCA-2.044	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	CTXsp	610	0.20183	test2
+Zhuang-ABCA-2.044	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	HPF	8881	0.24643	test2
+Zhuang-ABCA-2.044	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	HY	1608	0.7012	test2
+Zhuang-ABCA-2.044	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	Isocortex	7829	0.57784	test2
+Zhuang-ABCA-2.044	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	MB	5014	0.59124	test2
+Zhuang-ABCA-2.044	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	OLF	986	0.49696	test2
+Zhuang-ABCA-2.044	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	TH	1169	0.15321	test2
+Zhuang-ABCA-2.044	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cm	215	0.08079	test2
+Zhuang-ABCA-2.044	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	lfbs	1100	0.3969	test2
+Zhuang-ABCA-2.044	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	mfbs	856	0.2708	test2
+Zhuang-ABCA-2.044	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	scwm	161	0.02621	test2
+Zhuang-ABCA-2.044	jspca	"{""dims"": 30}"	CTXsp	610	0.08356	test2
+Zhuang-ABCA-2.044	jspca	"{""dims"": 30}"	HPF	8881	0.24632	test2
+Zhuang-ABCA-2.044	jspca	"{""dims"": 30}"	HY	1608	0.55189	test2
+Zhuang-ABCA-2.044	jspca	"{""dims"": 30}"	Isocortex	7829	0.58657	test2
+Zhuang-ABCA-2.044	jspca	"{""dims"": 30}"	MB	5014	0.19593	test2
+Zhuang-ABCA-2.044	jspca	"{""dims"": 30}"	OLF	986	0.06471	test2
+Zhuang-ABCA-2.044	jspca	"{""dims"": 30}"	TH	1169	0.09814	test2
+Zhuang-ABCA-2.044	jspca	"{""dims"": 30}"	cm	215	0.04143	test2
+Zhuang-ABCA-2.044	jspca	"{""dims"": 30}"	lfbs	1100	0.15956	test2
+Zhuang-ABCA-2.044	jspca	"{""dims"": 30}"	mfbs	856	0.09879	test2
+Zhuang-ABCA-2.044	jspca	"{""dims"": 30}"	scwm	161	0.01268	test2
+Zhuang-ABCA-2.044	lmsd	{}	CTXsp	610	0.22151	test2
+Zhuang-ABCA-2.044	lmsd	{}	HPF	8881	0.29445	test2
+Zhuang-ABCA-2.044	lmsd	{}	HY	1608	0.73474	test2
+Zhuang-ABCA-2.044	lmsd	{}	Isocortex	7829	0.4537	test2
+Zhuang-ABCA-2.044	lmsd	{}	MB	5014	0.72628	test2
+Zhuang-ABCA-2.044	lmsd	{}	OLF	986	0.35934	test2
+Zhuang-ABCA-2.044	lmsd	{}	TH	1169	0.65083	test2
+Zhuang-ABCA-2.044	lmsd	{}	cm	215	0.03719	test2
+Zhuang-ABCA-2.044	lmsd	{}	lfbs	1100	0.21611	test2
+Zhuang-ABCA-2.044	lmsd	{}	mfbs	856	0.15186	test2
+Zhuang-ABCA-2.044	lmsd	{}	scwm	161	0.04633	test2
+Zhuang-ABCA-2.044	rasp	"{""knn"": 400, ""beta"": 0}"	CTXsp	610	0.23697	test2
+Zhuang-ABCA-2.044	rasp	"{""knn"": 400, ""beta"": 0}"	HPF	8881	0.27655	test2
+Zhuang-ABCA-2.044	rasp	"{""knn"": 400, ""beta"": 0}"	HY	1608	0.75589	test2
+Zhuang-ABCA-2.044	rasp	"{""knn"": 400, ""beta"": 0}"	Isocortex	7829	0.37795	test2
+Zhuang-ABCA-2.044	rasp	"{""knn"": 400, ""beta"": 0}"	MB	5014	0.44151	test2
+Zhuang-ABCA-2.044	rasp	"{""knn"": 400, ""beta"": 0}"	OLF	986	0.24616	test2
+Zhuang-ABCA-2.044	rasp	"{""knn"": 400, ""beta"": 0}"	TH	1169	0.27842	test2
+Zhuang-ABCA-2.044	rasp	"{""knn"": 400, ""beta"": 0}"	cm	215	0.03723	test2
+Zhuang-ABCA-2.044	rasp	"{""knn"": 400, ""beta"": 0}"	lfbs	1100	0.10635	test2
+Zhuang-ABCA-2.044	rasp	"{""knn"": 400, ""beta"": 0}"	mfbs	856	0.10127	test2
+Zhuang-ABCA-2.044	rasp	"{""knn"": 400, ""beta"": 0}"	scwm	161	0.03886	test2
+Zhuang-ABCA-2.044	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	CTXsp	610	0.18446	test2
+Zhuang-ABCA-2.044	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	HPF	8881	0.33082	test2
+Zhuang-ABCA-2.044	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	HY	1608	0.78488	test2
+Zhuang-ABCA-2.044	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	Isocortex	7829	0.45193	test2
+Zhuang-ABCA-2.044	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	MB	5014	0.38027	test2
+Zhuang-ABCA-2.044	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	OLF	986	0.29816	test2
+Zhuang-ABCA-2.044	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	TH	1169	0.24168	test2
+Zhuang-ABCA-2.044	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cm	215	0.03547	test2
+Zhuang-ABCA-2.044	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	lfbs	1100	0.22166	test2
+Zhuang-ABCA-2.044	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	mfbs	856	0.15419	test2
+Zhuang-ABCA-2.044	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	scwm	161	0.04915	test2
+Zhuang-ABCA-2.049	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	HPF	7898	0.35768	test2
+Zhuang-ABCA-2.049	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	Isocortex	5243	0.93411	test2
+Zhuang-ABCA-2.049	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	MB	8611	0.64961	test2
+Zhuang-ABCA-2.049	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	P	1986	0.5993	test2
+Zhuang-ABCA-2.049	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cbf	262	0.06463	test2
+Zhuang-ABCA-2.049	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cm	477	0.07191	test2
+Zhuang-ABCA-2.049	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	eps	226	0.03525	test2
+Zhuang-ABCA-2.049	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	lfbs	719	0.09744	test2
+Zhuang-ABCA-2.049	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	mfbs	467	0.12033	test2
+Zhuang-ABCA-2.049	jspca	"{""dims"": 30}"	HPF	7898	0.23051	test2
+Zhuang-ABCA-2.049	jspca	"{""dims"": 30}"	Isocortex	5243	0.37932	test2
+Zhuang-ABCA-2.049	jspca	"{""dims"": 30}"	MB	8611	0.30804	test2
+Zhuang-ABCA-2.049	jspca	"{""dims"": 30}"	P	1986	0.41183	test2
+Zhuang-ABCA-2.049	jspca	"{""dims"": 30}"	cbf	262	0.04082	test2
+Zhuang-ABCA-2.049	jspca	"{""dims"": 30}"	cm	477	0.06553	test2
+Zhuang-ABCA-2.049	jspca	"{""dims"": 30}"	eps	226	0.0198	test2
+Zhuang-ABCA-2.049	jspca	"{""dims"": 30}"	lfbs	719	0.10702	test2
+Zhuang-ABCA-2.049	jspca	"{""dims"": 30}"	mfbs	467	0.0732	test2
+Zhuang-ABCA-2.049	lmsd	{}	HPF	7898	0.33941	test2
+Zhuang-ABCA-2.049	lmsd	{}	Isocortex	5243	0.80411	test2
+Zhuang-ABCA-2.049	lmsd	{}	MB	8611	0.73655	test2
+Zhuang-ABCA-2.049	lmsd	{}	P	1986	0.60721	test2
+Zhuang-ABCA-2.049	lmsd	{}	cbf	262	0.06762	test2
+Zhuang-ABCA-2.049	lmsd	{}	cm	477	0.06852	test2
+Zhuang-ABCA-2.049	lmsd	{}	eps	226	0.0857	test2
+Zhuang-ABCA-2.049	lmsd	{}	lfbs	719	0.10325	test2
+Zhuang-ABCA-2.049	lmsd	{}	mfbs	467	0.10943	test2
+Zhuang-ABCA-2.049	rasp	"{""knn"": 400, ""beta"": 0}"	HPF	7898	0.32678	test2
+Zhuang-ABCA-2.049	rasp	"{""knn"": 400, ""beta"": 0}"	Isocortex	5243	0.41271	test2
+Zhuang-ABCA-2.049	rasp	"{""knn"": 400, ""beta"": 0}"	MB	8611	0.80756	test2
+Zhuang-ABCA-2.049	rasp	"{""knn"": 400, ""beta"": 0}"	P	1986	0.59889	test2
+Zhuang-ABCA-2.049	rasp	"{""knn"": 400, ""beta"": 0}"	cbf	262	0.09879	test2
+Zhuang-ABCA-2.049	rasp	"{""knn"": 400, ""beta"": 0}"	cm	477	0.15582	test2
+Zhuang-ABCA-2.049	rasp	"{""knn"": 400, ""beta"": 0}"	eps	226	0.02952	test2
+Zhuang-ABCA-2.049	rasp	"{""knn"": 400, ""beta"": 0}"	lfbs	719	0.20821	test2
+Zhuang-ABCA-2.049	rasp	"{""knn"": 400, ""beta"": 0}"	mfbs	467	0.21414	test2
+Zhuang-ABCA-2.049	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	HPF	7898	0.3376	test2
+Zhuang-ABCA-2.049	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	Isocortex	5243	0.70563	test2
+Zhuang-ABCA-2.049	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	MB	8611	0.47687	test2
+Zhuang-ABCA-2.049	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	P	1986	0.65599	test2
+Zhuang-ABCA-2.049	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cbf	262	0.09034	test2
+Zhuang-ABCA-2.049	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cm	477	0.07296	test2
+Zhuang-ABCA-2.049	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	eps	226	0.04679	test2
+Zhuang-ABCA-2.049	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	lfbs	719	0.0942	test2
+Zhuang-ABCA-2.049	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	mfbs	467	0.11516	test2
+Zhuang-ABCA-2.055	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	AQ	410	0.0843	test2
+Zhuang-ABCA-2.055	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	CB	3780	0.64806	test2
+Zhuang-ABCA-2.055	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	HPF	704	0.65038	test2
+Zhuang-ABCA-2.055	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	Isocortex	360	0.34221	test2
+Zhuang-ABCA-2.055	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	MB	6848	0.39334	test2
+Zhuang-ABCA-2.055	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	MY	857	0.21512	test2
+Zhuang-ABCA-2.055	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	P	6175	0.57982	test2
+Zhuang-ABCA-2.055	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cbf	606	0.07983	test2
+Zhuang-ABCA-2.055	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cm	934	0.1358	test2
+Zhuang-ABCA-2.055	jspca	"{""dims"": 30}"	AQ	410	0.19322	test2
+Zhuang-ABCA-2.055	jspca	"{""dims"": 30}"	CB	3780	0.62302	test2
+Zhuang-ABCA-2.055	jspca	"{""dims"": 30}"	HPF	704	0.0821	test2
+Zhuang-ABCA-2.055	jspca	"{""dims"": 30}"	Isocortex	360	0.03315	test2
+Zhuang-ABCA-2.055	jspca	"{""dims"": 30}"	MB	6848	0.36193	test2
+Zhuang-ABCA-2.055	jspca	"{""dims"": 30}"	MY	857	0.11919	test2
+Zhuang-ABCA-2.055	jspca	"{""dims"": 30}"	P	6175	0.30011	test2
+Zhuang-ABCA-2.055	jspca	"{""dims"": 30}"	cbf	606	0.06927	test2
+Zhuang-ABCA-2.055	jspca	"{""dims"": 30}"	cm	934	0.08924	test2
+Zhuang-ABCA-2.055	lmsd	{}	AQ	410	0.29544	test2
+Zhuang-ABCA-2.055	lmsd	{}	CB	3780	0.86963	test2
+Zhuang-ABCA-2.055	lmsd	{}	HPF	704	0.65038	test2
+Zhuang-ABCA-2.055	lmsd	{}	Isocortex	360	0.34221	test2
+Zhuang-ABCA-2.055	lmsd	{}	MB	6848	0.40803	test2
+Zhuang-ABCA-2.055	lmsd	{}	MY	857	0.44214	test2
+Zhuang-ABCA-2.055	lmsd	{}	P	6175	0.57287	test2
+Zhuang-ABCA-2.055	lmsd	{}	cbf	606	0.13625	test2
+Zhuang-ABCA-2.055	lmsd	{}	cm	934	0.26687	test2
+Zhuang-ABCA-2.055	rasp	"{""knn"": 400, ""beta"": 0}"	AQ	410	0.1066	test2
+Zhuang-ABCA-2.055	rasp	"{""knn"": 400, ""beta"": 0}"	CB	3780	0.84129	test2
+Zhuang-ABCA-2.055	rasp	"{""knn"": 400, ""beta"": 0}"	HPF	704	0.59774	test2
+Zhuang-ABCA-2.055	rasp	"{""knn"": 400, ""beta"": 0}"	Isocortex	360	0.36145	test2
+Zhuang-ABCA-2.055	rasp	"{""knn"": 400, ""beta"": 0}"	MB	6848	0.3506	test2
+Zhuang-ABCA-2.055	rasp	"{""knn"": 400, ""beta"": 0}"	MY	857	0.16851	test2
+Zhuang-ABCA-2.055	rasp	"{""knn"": 400, ""beta"": 0}"	P	6175	0.46358	test2
+Zhuang-ABCA-2.055	rasp	"{""knn"": 400, ""beta"": 0}"	cbf	606	0.13625	test2
+Zhuang-ABCA-2.055	rasp	"{""knn"": 400, ""beta"": 0}"	cm	934	0.25476	test2
+Zhuang-ABCA-2.055	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	AQ	410	0.08272	test2
+Zhuang-ABCA-2.055	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	CB	3780	0.57849	test2
+Zhuang-ABCA-2.055	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	HPF	704	0.65038	test2
+Zhuang-ABCA-2.055	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	Isocortex	360	0.34221	test2
+Zhuang-ABCA-2.055	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	MB	6848	0.38034	test2
+Zhuang-ABCA-2.055	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	MY	857	0.2331	test2
+Zhuang-ABCA-2.055	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	P	6175	0.43923	test2
+Zhuang-ABCA-2.055	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cbf	606	0.08475	test2
+Zhuang-ABCA-2.055	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cm	934	0.0839	test2
+Zhuang-ABCA-2.061	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	CB	12499	0.44293	test2
+Zhuang-ABCA-2.061	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	MY	5804	0.65054	test2
+Zhuang-ABCA-2.061	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	V4	600	0.20444	test2
+Zhuang-ABCA-2.061	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cbf	3152	0.1436	test2
+Zhuang-ABCA-2.061	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cm	301	0.04947	test2
+Zhuang-ABCA-2.061	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	eps	114	0.01493	test2
+Zhuang-ABCA-2.061	jspca	"{""dims"": 30}"	CB	12499	0.61569	test2
+Zhuang-ABCA-2.061	jspca	"{""dims"": 30}"	MY	5804	0.37782	test2
+Zhuang-ABCA-2.061	jspca	"{""dims"": 30}"	V4	600	0.07675	test2
+Zhuang-ABCA-2.061	jspca	"{""dims"": 30}"	cbf	3152	0.13369	test2
+Zhuang-ABCA-2.061	jspca	"{""dims"": 30}"	cm	301	0.04266	test2
+Zhuang-ABCA-2.061	jspca	"{""dims"": 30}"	eps	114	0.01767	test2
+Zhuang-ABCA-2.061	lmsd	{}	CB	12499	0.4169	test2
+Zhuang-ABCA-2.061	lmsd	{}	MY	5804	0.59811	test2
+Zhuang-ABCA-2.061	lmsd	{}	V4	600	0.08464	test2
+Zhuang-ABCA-2.061	lmsd	{}	cbf	3152	0.16519	test2
+Zhuang-ABCA-2.061	lmsd	{}	cm	301	0.06996	test2
+Zhuang-ABCA-2.061	lmsd	{}	eps	114	0.02737	test2
+Zhuang-ABCA-2.061	rasp	"{""knn"": 400, ""beta"": 0}"	CB	12499	0.39523	test2
+Zhuang-ABCA-2.061	rasp	"{""knn"": 400, ""beta"": 0}"	MY	5804	0.64034	test2
+Zhuang-ABCA-2.061	rasp	"{""knn"": 400, ""beta"": 0}"	V4	600	0.10295	test2
+Zhuang-ABCA-2.061	rasp	"{""knn"": 400, ""beta"": 0}"	cbf	3152	0.13466	test2
+Zhuang-ABCA-2.061	rasp	"{""knn"": 400, ""beta"": 0}"	cm	301	0.03651	test2
+Zhuang-ABCA-2.061	rasp	"{""knn"": 400, ""beta"": 0}"	eps	114	0.01922	test2
+Zhuang-ABCA-2.061	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	CB	12499	0.32588	test2
+Zhuang-ABCA-2.061	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	MY	5804	0.69007	test2
+Zhuang-ABCA-2.061	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	V4	600	0.07252	test2
+Zhuang-ABCA-2.061	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cbf	3152	0.17598	test2
+Zhuang-ABCA-2.061	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cm	301	0.03972	test2
+Zhuang-ABCA-2.061	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	eps	114	0.01504	test2
+Zhuang-ABCA-3.001	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	AQ	624	0.39742	test3
+Zhuang-ABCA-3.001	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	CB	11792	0.86481	test3
+Zhuang-ABCA-3.001	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	HPF	1361	0.213	test3
+Zhuang-ABCA-3.001	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	HY	7695	0.64486	test3
+Zhuang-ABCA-3.001	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	Isocortex	15748	0.48174	test3
+Zhuang-ABCA-3.001	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	MB	13180	0.54787	test3
+Zhuang-ABCA-3.001	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	MY	3057	0.24929	test3
+Zhuang-ABCA-3.001	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	OLF	8812	0.60722	test3
+Zhuang-ABCA-3.001	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	P	3362	0.27208	test3
+Zhuang-ABCA-3.001	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	PAL	1032	0.16638	test3
+Zhuang-ABCA-3.001	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	STR	4471	0.32164	test3
+Zhuang-ABCA-3.001	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	TH	5891	0.47425	test3
+Zhuang-ABCA-3.001	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cbf	1114	0.08677	test3
+Zhuang-ABCA-3.001	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cm	1274	0.10019	test3
+Zhuang-ABCA-3.001	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	lfbs	1460	0.19061	test3
+Zhuang-ABCA-3.001	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	mfbs	1396	0.10808	test3
+Zhuang-ABCA-3.001	jspca	"{""dims"": 30}"	AQ	624	0.07948	test3
+Zhuang-ABCA-3.001	jspca	"{""dims"": 30}"	CB	11792	0.82648	test3
+Zhuang-ABCA-3.001	jspca	"{""dims"": 30}"	HPF	1361	0.26736	test3
+Zhuang-ABCA-3.001	jspca	"{""dims"": 30}"	HY	7695	0.32626	test3
+Zhuang-ABCA-3.001	jspca	"{""dims"": 30}"	Isocortex	15748	0.31639	test3
+Zhuang-ABCA-3.001	jspca	"{""dims"": 30}"	MB	13180	0.16878	test3
+Zhuang-ABCA-3.001	jspca	"{""dims"": 30}"	MY	3057	0.10704	test3
+Zhuang-ABCA-3.001	jspca	"{""dims"": 30}"	OLF	8812	0.51421	test3
+Zhuang-ABCA-3.001	jspca	"{""dims"": 30}"	P	3362	0.06641	test3
+Zhuang-ABCA-3.001	jspca	"{""dims"": 30}"	PAL	1032	0.16071	test3
+Zhuang-ABCA-3.001	jspca	"{""dims"": 30}"	STR	4471	0.2431	test3
+Zhuang-ABCA-3.001	jspca	"{""dims"": 30}"	TH	5891	0.30992	test3
+Zhuang-ABCA-3.001	jspca	"{""dims"": 30}"	cbf	1114	0.07834	test3
+Zhuang-ABCA-3.001	jspca	"{""dims"": 30}"	cm	1274	0.26424	test3
+Zhuang-ABCA-3.001	jspca	"{""dims"": 30}"	lfbs	1460	0.12814	test3
+Zhuang-ABCA-3.001	jspca	"{""dims"": 30}"	mfbs	1396	0.07124	test3
+Zhuang-ABCA-3.001	lmsd	{}	AQ	624	0.17945	test3
+Zhuang-ABCA-3.001	lmsd	{}	CB	11792	0.8671	test3
+Zhuang-ABCA-3.001	lmsd	{}	HPF	1361	0.24313	test3
+Zhuang-ABCA-3.001	lmsd	{}	HY	7695	0.69759	test3
+Zhuang-ABCA-3.001	lmsd	{}	Isocortex	15748	0.47424	test3
+Zhuang-ABCA-3.001	lmsd	{}	MB	13180	0.55837	test3
+Zhuang-ABCA-3.001	lmsd	{}	MY	3057	0.22313	test3
+Zhuang-ABCA-3.001	lmsd	{}	OLF	8812	0.49484	test3
+Zhuang-ABCA-3.001	lmsd	{}	P	3362	0.29345	test3
+Zhuang-ABCA-3.001	lmsd	{}	PAL	1032	0.16652	test3
+Zhuang-ABCA-3.001	lmsd	{}	STR	4471	0.31956	test3
+Zhuang-ABCA-3.001	lmsd	{}	TH	5891	0.53201	test3
+Zhuang-ABCA-3.001	lmsd	{}	cbf	1114	0.0866	test3
+Zhuang-ABCA-3.001	lmsd	{}	cm	1274	0.25841	test3
+Zhuang-ABCA-3.001	lmsd	{}	lfbs	1460	0.19541	test3
+Zhuang-ABCA-3.001	lmsd	{}	mfbs	1396	0.11003	test3
+Zhuang-ABCA-3.001	rasp	"{""knn"": 400, ""beta"": 0}"	AQ	624	0.07348	test3
+Zhuang-ABCA-3.001	rasp	"{""knn"": 400, ""beta"": 0}"	CB	11792	0.75624	test3
+Zhuang-ABCA-3.001	rasp	"{""knn"": 400, ""beta"": 0}"	HPF	1361	0.26827	test3
+Zhuang-ABCA-3.001	rasp	"{""knn"": 400, ""beta"": 0}"	HY	7695	0.4614	test3
+Zhuang-ABCA-3.001	rasp	"{""knn"": 400, ""beta"": 0}"	Isocortex	15748	0.49202	test3
+Zhuang-ABCA-3.001	rasp	"{""knn"": 400, ""beta"": 0}"	MB	13180	0.34695	test3
+Zhuang-ABCA-3.001	rasp	"{""knn"": 400, ""beta"": 0}"	MY	3057	0.14628	test3
+Zhuang-ABCA-3.001	rasp	"{""knn"": 400, ""beta"": 0}"	OLF	8812	0.49603	test3
+Zhuang-ABCA-3.001	rasp	"{""knn"": 400, ""beta"": 0}"	P	3362	0.20001	test3
+Zhuang-ABCA-3.001	rasp	"{""knn"": 400, ""beta"": 0}"	PAL	1032	0.15592	test3
+Zhuang-ABCA-3.001	rasp	"{""knn"": 400, ""beta"": 0}"	STR	4471	0.2446	test3
+Zhuang-ABCA-3.001	rasp	"{""knn"": 400, ""beta"": 0}"	TH	5891	0.3376	test3
+Zhuang-ABCA-3.001	rasp	"{""knn"": 400, ""beta"": 0}"	cbf	1114	0.08249	test3
+Zhuang-ABCA-3.001	rasp	"{""knn"": 400, ""beta"": 0}"	cm	1274	0.2575	test3
+Zhuang-ABCA-3.001	rasp	"{""knn"": 400, ""beta"": 0}"	lfbs	1460	0.15524	test3
+Zhuang-ABCA-3.001	rasp	"{""knn"": 400, ""beta"": 0}"	mfbs	1396	0.12352	test3
+Zhuang-ABCA-3.001	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	AQ	624	0.04266	test3
+Zhuang-ABCA-3.001	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	CB	11792	0.70291	test3
+Zhuang-ABCA-3.001	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	HPF	1361	0.66129	test3
+Zhuang-ABCA-3.001	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	HY	7695	0.57209	test3
+Zhuang-ABCA-3.001	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	Isocortex	15748	0.46331	test3
+Zhuang-ABCA-3.001	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	MB	13180	0.35806	test3
+Zhuang-ABCA-3.001	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	MY	3057	0.3466	test3
+Zhuang-ABCA-3.001	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	OLF	8812	0.60347	test3
+Zhuang-ABCA-3.001	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	P	3362	0.36401	test3
+Zhuang-ABCA-3.001	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	PAL	1032	0.17825	test3
+Zhuang-ABCA-3.001	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	STR	4471	0.41616	test3
+Zhuang-ABCA-3.001	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	TH	5891	0.75896	test3
+Zhuang-ABCA-3.001	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cbf	1114	0.107	test3
+Zhuang-ABCA-3.001	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cm	1274	0.1007	test3
+Zhuang-ABCA-3.001	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	lfbs	1460	0.12799	test3
+Zhuang-ABCA-3.001	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	mfbs	1396	0.06999	test3
+Zhuang-ABCA-3.004	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	CB	23198	0.46029	test3
+Zhuang-ABCA-3.004	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	HPF	2977	0.87128	test3
+Zhuang-ABCA-3.004	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	HY	4377	0.61872	test3
+Zhuang-ABCA-3.004	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	Isocortex	14254	0.92371	test3
+Zhuang-ABCA-3.004	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	MB	12980	0.65082	test3
+Zhuang-ABCA-3.004	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	MY	9857	0.65656	test3
+Zhuang-ABCA-3.004	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	OLF	17760	0.65721	test3
+Zhuang-ABCA-3.004	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	P	5108	0.21287	test3
+Zhuang-ABCA-3.004	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	PAL	1969	0.18103	test3
+Zhuang-ABCA-3.004	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	STR	7019	0.60967	test3
+Zhuang-ABCA-3.004	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	TH	4295	0.84743	test3
+Zhuang-ABCA-3.004	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	VL	1297	0.10733	test3
+Zhuang-ABCA-3.004	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cbf	3404	0.16126	test3
+Zhuang-ABCA-3.004	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cm	1124	0.04879	test3
+Zhuang-ABCA-3.004	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	lfbs	2217	0.43708	test3
+Zhuang-ABCA-3.004	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	mfbs	2065	0.29026	test3
+Zhuang-ABCA-3.004	jspca	"{""dims"": 30}"	CB	23198	0.60428	test3
+Zhuang-ABCA-3.004	jspca	"{""dims"": 30}"	HPF	2977	0.64408	test3
+Zhuang-ABCA-3.004	jspca	"{""dims"": 30}"	HY	4377	0.14402	test3
+Zhuang-ABCA-3.004	jspca	"{""dims"": 30}"	Isocortex	14254	0.33572	test3
+Zhuang-ABCA-3.004	jspca	"{""dims"": 30}"	MB	12980	0.28904	test3
+Zhuang-ABCA-3.004	jspca	"{""dims"": 30}"	MY	9857	0.2047	test3
+Zhuang-ABCA-3.004	jspca	"{""dims"": 30}"	OLF	17760	0.59027	test3
+Zhuang-ABCA-3.004	jspca	"{""dims"": 30}"	P	5108	0.11986	test3
+Zhuang-ABCA-3.004	jspca	"{""dims"": 30}"	PAL	1969	0.10075	test3
+Zhuang-ABCA-3.004	jspca	"{""dims"": 30}"	STR	7019	0.46725	test3
+Zhuang-ABCA-3.004	jspca	"{""dims"": 30}"	TH	4295	0.33585	test3
+Zhuang-ABCA-3.004	jspca	"{""dims"": 30}"	VL	1297	0.13619	test3
+Zhuang-ABCA-3.004	jspca	"{""dims"": 30}"	cbf	3404	0.13024	test3
+Zhuang-ABCA-3.004	jspca	"{""dims"": 30}"	cm	1124	0.03889	test3
+Zhuang-ABCA-3.004	jspca	"{""dims"": 30}"	lfbs	2217	0.08922	test3
+Zhuang-ABCA-3.004	jspca	"{""dims"": 30}"	mfbs	2065	0.07981	test3
+Zhuang-ABCA-3.004	lmsd	{}	CB	23198	0.44973	test3
+Zhuang-ABCA-3.004	lmsd	{}	HPF	2977	0.86336	test3
+Zhuang-ABCA-3.004	lmsd	{}	HY	4377	0.59136	test3
+Zhuang-ABCA-3.004	lmsd	{}	Isocortex	14254	0.49052	test3
+Zhuang-ABCA-3.004	lmsd	{}	MB	12980	0.66135	test3
+Zhuang-ABCA-3.004	lmsd	{}	MY	9857	0.59917	test3
+Zhuang-ABCA-3.004	lmsd	{}	OLF	17760	0.64927	test3
+Zhuang-ABCA-3.004	lmsd	{}	P	5108	0.24721	test3
+Zhuang-ABCA-3.004	lmsd	{}	PAL	1969	0.18437	test3
+Zhuang-ABCA-3.004	lmsd	{}	STR	7019	0.49839	test3
+Zhuang-ABCA-3.004	lmsd	{}	TH	4295	0.75284	test3
+Zhuang-ABCA-3.004	lmsd	{}	VL	1297	0.19505	test3
+Zhuang-ABCA-3.004	lmsd	{}	cbf	3404	0.16531	test3
+Zhuang-ABCA-3.004	lmsd	{}	cm	1124	0.04734	test3
+Zhuang-ABCA-3.004	lmsd	{}	lfbs	2217	0.44062	test3
+Zhuang-ABCA-3.004	lmsd	{}	mfbs	2065	0.29236	test3
+Zhuang-ABCA-3.004	rasp	"{""knn"": 400, ""beta"": 0}"	CB	23198	0.67574	test3
+Zhuang-ABCA-3.004	rasp	"{""knn"": 400, ""beta"": 0}"	HPF	2977	0.54342	test3
+Zhuang-ABCA-3.004	rasp	"{""knn"": 400, ""beta"": 0}"	HY	4377	0.30219	test3
+Zhuang-ABCA-3.004	rasp	"{""knn"": 400, ""beta"": 0}"	Isocortex	14254	0.49201	test3
+Zhuang-ABCA-3.004	rasp	"{""knn"": 400, ""beta"": 0}"	MB	12980	0.26059	test3
+Zhuang-ABCA-3.004	rasp	"{""knn"": 400, ""beta"": 0}"	MY	9857	0.35344	test3
+Zhuang-ABCA-3.004	rasp	"{""knn"": 400, ""beta"": 0}"	OLF	17760	0.45693	test3
+Zhuang-ABCA-3.004	rasp	"{""knn"": 400, ""beta"": 0}"	P	5108	0.18743	test3
+Zhuang-ABCA-3.004	rasp	"{""knn"": 400, ""beta"": 0}"	PAL	1969	0.1143	test3
+Zhuang-ABCA-3.004	rasp	"{""knn"": 400, ""beta"": 0}"	STR	7019	0.44744	test3
+Zhuang-ABCA-3.004	rasp	"{""knn"": 400, ""beta"": 0}"	TH	4295	0.61887	test3
+Zhuang-ABCA-3.004	rasp	"{""knn"": 400, ""beta"": 0}"	VL	1297	0.18059	test3
+Zhuang-ABCA-3.004	rasp	"{""knn"": 400, ""beta"": 0}"	cbf	3404	0.13723	test3
+Zhuang-ABCA-3.004	rasp	"{""knn"": 400, ""beta"": 0}"	cm	1124	0.04889	test3
+Zhuang-ABCA-3.004	rasp	"{""knn"": 400, ""beta"": 0}"	lfbs	2217	0.24378	test3
+Zhuang-ABCA-3.004	rasp	"{""knn"": 400, ""beta"": 0}"	mfbs	2065	0.18642	test3
+Zhuang-ABCA-3.004	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	CB	23198	0.48041	test3
+Zhuang-ABCA-3.004	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	HPF	2977	0.85547	test3
+Zhuang-ABCA-3.004	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	HY	4377	0.61206	test3
+Zhuang-ABCA-3.004	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	Isocortex	14254	0.52648	test3
+Zhuang-ABCA-3.004	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	MB	12980	0.66155	test3
+Zhuang-ABCA-3.004	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	MY	9857	0.58422	test3
+Zhuang-ABCA-3.004	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	OLF	17760	0.68857	test3
+Zhuang-ABCA-3.004	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	P	5108	0.24054	test3
+Zhuang-ABCA-3.004	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	PAL	1969	0.16402	test3
+Zhuang-ABCA-3.004	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	STR	7019	0.60211	test3
+Zhuang-ABCA-3.004	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	TH	4295	0.57843	test3
+Zhuang-ABCA-3.004	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	VL	1297	0.10738	test3
+Zhuang-ABCA-3.004	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cbf	3404	0.10246	test3
+Zhuang-ABCA-3.004	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cm	1124	0.04091	test3
+Zhuang-ABCA-3.004	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	lfbs	2217	0.13214	test3
+Zhuang-ABCA-3.004	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	mfbs	2065	0.09788	test3
+Zhuang-ABCA-3.006	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	CB	18115	0.45148	test3
+Zhuang-ABCA-3.006	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	HPF	3028	0.6862	test3
+Zhuang-ABCA-3.006	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	HY	3189	0.21655	test3
+Zhuang-ABCA-3.006	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	Isocortex	11585	0.91359	test3
+Zhuang-ABCA-3.006	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	MB	11058	0.46832	test3
+Zhuang-ABCA-3.006	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	MY	8305	0.59322	test3
+Zhuang-ABCA-3.006	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	OLF	12738	0.45971	test3
+Zhuang-ABCA-3.006	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	P	4822	0.20242	test3
+Zhuang-ABCA-3.006	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	PAL	2092	0.09881	test3
+Zhuang-ABCA-3.006	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	STR	7377	0.81173	test3
+Zhuang-ABCA-3.006	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	TH	3729	0.74837	test3
+Zhuang-ABCA-3.006	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	VL	677	0.53746	test3
+Zhuang-ABCA-3.006	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cbf	3776	0.2062	test3
+Zhuang-ABCA-3.006	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cm	1687	0.08754	test3
+Zhuang-ABCA-3.006	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	lfbs	2633	0.46593	test3
+Zhuang-ABCA-3.006	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	mfbs	1472	0.17344	test3
+Zhuang-ABCA-3.006	jspca	"{""dims"": 30}"	CB	18115	0.55255	test3
+Zhuang-ABCA-3.006	jspca	"{""dims"": 30}"	HPF	3028	0.25692	test3
+Zhuang-ABCA-3.006	jspca	"{""dims"": 30}"	HY	3189	0.09103	test3
+Zhuang-ABCA-3.006	jspca	"{""dims"": 30}"	Isocortex	11585	0.39394	test3
+Zhuang-ABCA-3.006	jspca	"{""dims"": 30}"	MB	11058	0.26589	test3
+Zhuang-ABCA-3.006	jspca	"{""dims"": 30}"	MY	8305	0.17784	test3
+Zhuang-ABCA-3.006	jspca	"{""dims"": 30}"	OLF	12738	0.53072	test3
+Zhuang-ABCA-3.006	jspca	"{""dims"": 30}"	P	4822	0.10887	test3
+Zhuang-ABCA-3.006	jspca	"{""dims"": 30}"	PAL	2092	0.0561	test3
+Zhuang-ABCA-3.006	jspca	"{""dims"": 30}"	STR	7377	0.63939	test3
+Zhuang-ABCA-3.006	jspca	"{""dims"": 30}"	TH	3729	0.25489	test3
+Zhuang-ABCA-3.006	jspca	"{""dims"": 30}"	VL	677	0.6121	test3
+Zhuang-ABCA-3.006	jspca	"{""dims"": 30}"	cbf	3776	0.16244	test3
+Zhuang-ABCA-3.006	jspca	"{""dims"": 30}"	cm	1687	0.07119	test3
+Zhuang-ABCA-3.006	jspca	"{""dims"": 30}"	lfbs	2633	0.11597	test3
+Zhuang-ABCA-3.006	jspca	"{""dims"": 30}"	mfbs	1472	0.04457	test3
+Zhuang-ABCA-3.006	lmsd	{}	CB	18115	0.45579	test3
+Zhuang-ABCA-3.006	lmsd	{}	HPF	3028	0.87266	test3
+Zhuang-ABCA-3.006	lmsd	{}	HY	3189	0.23335	test3
+Zhuang-ABCA-3.006	lmsd	{}	Isocortex	11585	0.48187	test3
+Zhuang-ABCA-3.006	lmsd	{}	MB	11058	0.46423	test3
+Zhuang-ABCA-3.006	lmsd	{}	MY	8305	0.58225	test3
+Zhuang-ABCA-3.006	lmsd	{}	OLF	12738	0.45863	test3
+Zhuang-ABCA-3.006	lmsd	{}	P	4822	0.19689	test3
+Zhuang-ABCA-3.006	lmsd	{}	PAL	2092	0.08253	test3
+Zhuang-ABCA-3.006	lmsd	{}	STR	7377	0.80991	test3
+Zhuang-ABCA-3.006	lmsd	{}	TH	3729	0.8292	test3
+Zhuang-ABCA-3.006	lmsd	{}	VL	677	0.12472	test3
+Zhuang-ABCA-3.006	lmsd	{}	cbf	3776	0.20287	test3
+Zhuang-ABCA-3.006	lmsd	{}	cm	1687	0.08804	test3
+Zhuang-ABCA-3.006	lmsd	{}	lfbs	2633	0.38124	test3
+Zhuang-ABCA-3.006	lmsd	{}	mfbs	1472	0.13099	test3
+Zhuang-ABCA-3.006	rasp	"{""knn"": 400, ""beta"": 0}"	CB	18115	0.61326	test3
+Zhuang-ABCA-3.006	rasp	"{""knn"": 400, ""beta"": 0}"	HPF	3028	0.51486	test3
+Zhuang-ABCA-3.006	rasp	"{""knn"": 400, ""beta"": 0}"	HY	3189	0.2604	test3
+Zhuang-ABCA-3.006	rasp	"{""knn"": 400, ""beta"": 0}"	Isocortex	11585	0.57351	test3
+Zhuang-ABCA-3.006	rasp	"{""knn"": 400, ""beta"": 0}"	MB	11058	0.21227	test3
+Zhuang-ABCA-3.006	rasp	"{""knn"": 400, ""beta"": 0}"	MY	8305	0.35265	test3
+Zhuang-ABCA-3.006	rasp	"{""knn"": 400, ""beta"": 0}"	OLF	12738	0.46741	test3
+Zhuang-ABCA-3.006	rasp	"{""knn"": 400, ""beta"": 0}"	P	4822	0.15325	test3
+Zhuang-ABCA-3.006	rasp	"{""knn"": 400, ""beta"": 0}"	PAL	2092	0.08462	test3
+Zhuang-ABCA-3.006	rasp	"{""knn"": 400, ""beta"": 0}"	STR	7377	0.77585	test3
+Zhuang-ABCA-3.006	rasp	"{""knn"": 400, ""beta"": 0}"	TH	3729	0.3548	test3
+Zhuang-ABCA-3.006	rasp	"{""knn"": 400, ""beta"": 0}"	VL	677	0.53254	test3
+Zhuang-ABCA-3.006	rasp	"{""knn"": 400, ""beta"": 0}"	cbf	3776	0.18144	test3
+Zhuang-ABCA-3.006	rasp	"{""knn"": 400, ""beta"": 0}"	cm	1687	0.07331	test3
+Zhuang-ABCA-3.006	rasp	"{""knn"": 400, ""beta"": 0}"	lfbs	2633	0.45471	test3
+Zhuang-ABCA-3.006	rasp	"{""knn"": 400, ""beta"": 0}"	mfbs	1472	0.15767	test3
+Zhuang-ABCA-3.006	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	CB	18115	0.57817	test3
+Zhuang-ABCA-3.006	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	HPF	3028	0.81812	test3
+Zhuang-ABCA-3.006	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	HY	3189	0.54528	test3
+Zhuang-ABCA-3.006	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	Isocortex	11585	0.85077	test3
+Zhuang-ABCA-3.006	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	MB	11058	0.6178	test3
+Zhuang-ABCA-3.006	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	MY	8305	0.61853	test3
+Zhuang-ABCA-3.006	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	OLF	12738	0.64089	test3
+Zhuang-ABCA-3.006	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	P	4822	0.2897	test3
+Zhuang-ABCA-3.006	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	PAL	2092	0.19013	test3
+Zhuang-ABCA-3.006	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	STR	7377	0.69577	test3
+Zhuang-ABCA-3.006	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	TH	3729	0.54602	test3
+Zhuang-ABCA-3.006	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	VL	677	0.11346	test3
+Zhuang-ABCA-3.006	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cbf	3776	0.15745	test3
+Zhuang-ABCA-3.006	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cm	1687	0.06561	test3
+Zhuang-ABCA-3.006	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	lfbs	2633	0.43175	test3
+Zhuang-ABCA-3.006	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	mfbs	1472	0.11778	test3
+Zhuang-ABCA-3.009	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	CB	10909	0.47512	test3
+Zhuang-ABCA-3.009	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	HPF	4908	0.33863	test3
+Zhuang-ABCA-3.009	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	HY	832	0.05526	test3
+Zhuang-ABCA-3.009	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	Isocortex	12911	0.63738	test3
+Zhuang-ABCA-3.009	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	MB	5597	0.32024	test3
+Zhuang-ABCA-3.009	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	MY	5623	0.25788	test3
+Zhuang-ABCA-3.009	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	OLF	9815	0.4656	test3
+Zhuang-ABCA-3.009	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	P	2431	0.15347	test3
+Zhuang-ABCA-3.009	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	PAL	2810	0.3666	test3
+Zhuang-ABCA-3.009	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	STR	8415	0.71124	test3
+Zhuang-ABCA-3.009	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	TH	3823	0.79948	test3
+Zhuang-ABCA-3.009	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	VL	545	0.11662	test3
+Zhuang-ABCA-3.009	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cbf	2722	0.23696	test3
+Zhuang-ABCA-3.009	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cm	2233	0.15609	test3
+Zhuang-ABCA-3.009	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	eps	632	0.03708	test3
+Zhuang-ABCA-3.009	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	lfbs	2851	0.38126	test3
+Zhuang-ABCA-3.009	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	mfbs	840	0.11221	test3
+Zhuang-ABCA-3.009	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	scwm	715	0.08959	test3
+Zhuang-ABCA-3.009	jspca	"{""dims"": 30}"	CB	10909	0.463	test3
+Zhuang-ABCA-3.009	jspca	"{""dims"": 30}"	HPF	4908	0.4661	test3
+Zhuang-ABCA-3.009	jspca	"{""dims"": 30}"	HY	832	0.02588	test3
+Zhuang-ABCA-3.009	jspca	"{""dims"": 30}"	Isocortex	12911	0.22705	test3
+Zhuang-ABCA-3.009	jspca	"{""dims"": 30}"	MB	5597	0.11809	test3
+Zhuang-ABCA-3.009	jspca	"{""dims"": 30}"	MY	5623	0.13384	test3
+Zhuang-ABCA-3.009	jspca	"{""dims"": 30}"	OLF	9815	0.58991	test3
+Zhuang-ABCA-3.009	jspca	"{""dims"": 30}"	P	2431	0.0649	test3
+Zhuang-ABCA-3.009	jspca	"{""dims"": 30}"	PAL	2810	0.06669	test3
+Zhuang-ABCA-3.009	jspca	"{""dims"": 30}"	STR	8415	0.61041	test3
+Zhuang-ABCA-3.009	jspca	"{""dims"": 30}"	TH	3823	0.20552	test3
+Zhuang-ABCA-3.009	jspca	"{""dims"": 30}"	VL	545	0.08307	test3
+Zhuang-ABCA-3.009	jspca	"{""dims"": 30}"	cbf	2722	0.16925	test3
+Zhuang-ABCA-3.009	jspca	"{""dims"": 30}"	cm	2233	0.17128	test3
+Zhuang-ABCA-3.009	jspca	"{""dims"": 30}"	eps	632	0.02865	test3
+Zhuang-ABCA-3.009	jspca	"{""dims"": 30}"	lfbs	2851	0.12466	test3
+Zhuang-ABCA-3.009	jspca	"{""dims"": 30}"	mfbs	840	0.0405	test3
+Zhuang-ABCA-3.009	jspca	"{""dims"": 30}"	scwm	715	0.04074	test3
+Zhuang-ABCA-3.009	lmsd	{}	CB	10909	0.74754	test3
+Zhuang-ABCA-3.009	lmsd	{}	HPF	4908	0.64753	test3
+Zhuang-ABCA-3.009	lmsd	{}	HY	832	0.10799	test3
+Zhuang-ABCA-3.009	lmsd	{}	Isocortex	12911	0.53462	test3
+Zhuang-ABCA-3.009	lmsd	{}	MB	5597	0.54093	test3
+Zhuang-ABCA-3.009	lmsd	{}	MY	5623	0.53954	test3
+Zhuang-ABCA-3.009	lmsd	{}	OLF	9815	0.47167	test3
+Zhuang-ABCA-3.009	lmsd	{}	P	2431	0.1728	test3
+Zhuang-ABCA-3.009	lmsd	{}	PAL	2810	0.27933	test3
+Zhuang-ABCA-3.009	lmsd	{}	STR	8415	0.69805	test3
+Zhuang-ABCA-3.009	lmsd	{}	TH	3823	0.80131	test3
+Zhuang-ABCA-3.009	lmsd	{}	VL	545	0.10352	test3
+Zhuang-ABCA-3.009	lmsd	{}	cbf	2722	0.15402	test3
+Zhuang-ABCA-3.009	lmsd	{}	cm	2233	0.15599	test3
+Zhuang-ABCA-3.009	lmsd	{}	eps	632	0.05774	test3
+Zhuang-ABCA-3.009	lmsd	{}	lfbs	2851	0.26511	test3
+Zhuang-ABCA-3.009	lmsd	{}	mfbs	840	0.11135	test3
+Zhuang-ABCA-3.009	lmsd	{}	scwm	715	0.16612	test3
+Zhuang-ABCA-3.009	rasp	"{""knn"": 400, ""beta"": 0}"	CB	10909	0.559	test3
+Zhuang-ABCA-3.009	rasp	"{""knn"": 400, ""beta"": 0}"	HPF	4908	0.36625	test3
+Zhuang-ABCA-3.009	rasp	"{""knn"": 400, ""beta"": 0}"	HY	832	0.06896	test3
+Zhuang-ABCA-3.009	rasp	"{""knn"": 400, ""beta"": 0}"	Isocortex	12911	0.55882	test3
+Zhuang-ABCA-3.009	rasp	"{""knn"": 400, ""beta"": 0}"	MB	5597	0.29735	test3
+Zhuang-ABCA-3.009	rasp	"{""knn"": 400, ""beta"": 0}"	MY	5623	0.4536	test3
+Zhuang-ABCA-3.009	rasp	"{""knn"": 400, ""beta"": 0}"	OLF	9815	0.45369	test3
+Zhuang-ABCA-3.009	rasp	"{""knn"": 400, ""beta"": 0}"	P	2431	0.16111	test3
+Zhuang-ABCA-3.009	rasp	"{""knn"": 400, ""beta"": 0}"	PAL	2810	0.26303	test3
+Zhuang-ABCA-3.009	rasp	"{""knn"": 400, ""beta"": 0}"	STR	8415	0.56284	test3
+Zhuang-ABCA-3.009	rasp	"{""knn"": 400, ""beta"": 0}"	TH	3823	0.61915	test3
+Zhuang-ABCA-3.009	rasp	"{""knn"": 400, ""beta"": 0}"	VL	545	0.07566	test3
+Zhuang-ABCA-3.009	rasp	"{""knn"": 400, ""beta"": 0}"	cbf	2722	0.18181	test3
+Zhuang-ABCA-3.009	rasp	"{""knn"": 400, ""beta"": 0}"	cm	2233	0.17391	test3
+Zhuang-ABCA-3.009	rasp	"{""knn"": 400, ""beta"": 0}"	eps	632	0.03573	test3
+Zhuang-ABCA-3.009	rasp	"{""knn"": 400, ""beta"": 0}"	lfbs	2851	0.14716	test3
+Zhuang-ABCA-3.009	rasp	"{""knn"": 400, ""beta"": 0}"	mfbs	840	0.06918	test3
+Zhuang-ABCA-3.009	rasp	"{""knn"": 400, ""beta"": 0}"	scwm	715	0.11485	test3
+Zhuang-ABCA-3.009	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	CB	10909	0.7395	test3
+Zhuang-ABCA-3.009	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	HPF	4908	0.6086	test3
+Zhuang-ABCA-3.009	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	HY	832	0.19239	test3
+Zhuang-ABCA-3.009	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	Isocortex	12911	0.43455	test3
+Zhuang-ABCA-3.009	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	MB	5597	0.42098	test3
+Zhuang-ABCA-3.009	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	MY	5623	0.56922	test3
+Zhuang-ABCA-3.009	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	OLF	9815	0.47738	test3
+Zhuang-ABCA-3.009	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	P	2431	0.43256	test3
+Zhuang-ABCA-3.009	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	PAL	2810	0.46334	test3
+Zhuang-ABCA-3.009	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	STR	8415	0.58757	test3
+Zhuang-ABCA-3.009	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	TH	3823	0.65243	test3
+Zhuang-ABCA-3.009	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	VL	545	0.06664	test3
+Zhuang-ABCA-3.009	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cbf	2722	0.14019	test3
+Zhuang-ABCA-3.009	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cm	2233	0.11192	test3
+Zhuang-ABCA-3.009	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	eps	632	0.06324	test3
+Zhuang-ABCA-3.009	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	lfbs	2851	0.10117	test3
+Zhuang-ABCA-3.009	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	mfbs	840	0.0724	test3
+Zhuang-ABCA-3.009	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	scwm	715	0.0719	test3
+Zhuang-ABCA-3.012	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	CB	16393	0.45512	test3
+Zhuang-ABCA-3.012	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	CTXsp	1314	0.12839	test3
+Zhuang-ABCA-3.012	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	HPF	8733	0.27467	test3
+Zhuang-ABCA-3.012	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	Isocortex	15043	0.5518	test3
+Zhuang-ABCA-3.012	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	MY	2793	0.30671	test3
+Zhuang-ABCA-3.012	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	OLF	2542	0.33283	test3
+Zhuang-ABCA-3.012	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	P	562	0.0676	test3
+Zhuang-ABCA-3.012	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	PAL	1459	0.19705	test3
+Zhuang-ABCA-3.012	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	STR	10865	0.71998	test3
+Zhuang-ABCA-3.012	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	TH	2463	0.38999	test3
+Zhuang-ABCA-3.012	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	VL	442	0.13299	test3
+Zhuang-ABCA-3.012	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cbf	4127	0.2147	test3
+Zhuang-ABCA-3.012	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cm	1780	0.15823	test3
+Zhuang-ABCA-3.012	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	lfbs	2814	0.23463	test3
+Zhuang-ABCA-3.012	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	mfbs	937	0.09014	test3
+Zhuang-ABCA-3.012	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	scwm	629	0.17918	test3
+Zhuang-ABCA-3.012	jspca	"{""dims"": 30}"	CB	16393	0.53709	test3
+Zhuang-ABCA-3.012	jspca	"{""dims"": 30}"	CTXsp	1314	0.05663	test3
+Zhuang-ABCA-3.012	jspca	"{""dims"": 30}"	HPF	8733	0.3791	test3
+Zhuang-ABCA-3.012	jspca	"{""dims"": 30}"	Isocortex	15043	0.31336	test3
+Zhuang-ABCA-3.012	jspca	"{""dims"": 30}"	MY	2793	0.09979	test3
+Zhuang-ABCA-3.012	jspca	"{""dims"": 30}"	OLF	2542	0.08909	test3
+Zhuang-ABCA-3.012	jspca	"{""dims"": 30}"	P	562	0.04444	test3
+Zhuang-ABCA-3.012	jspca	"{""dims"": 30}"	PAL	1459	0.04874	test3
+Zhuang-ABCA-3.012	jspca	"{""dims"": 30}"	STR	10865	0.4143	test3
+Zhuang-ABCA-3.012	jspca	"{""dims"": 30}"	TH	2463	0.24464	test3
+Zhuang-ABCA-3.012	jspca	"{""dims"": 30}"	VL	442	0.33856	test3
+Zhuang-ABCA-3.012	jspca	"{""dims"": 30}"	cbf	4127	0.14567	test3
+Zhuang-ABCA-3.012	jspca	"{""dims"": 30}"	cm	1780	0.07588	test3
+Zhuang-ABCA-3.012	jspca	"{""dims"": 30}"	lfbs	2814	0.19895	test3
+Zhuang-ABCA-3.012	jspca	"{""dims"": 30}"	mfbs	937	0.05918	test3
+Zhuang-ABCA-3.012	jspca	"{""dims"": 30}"	scwm	629	0.02982	test3
+Zhuang-ABCA-3.012	lmsd	{}	CB	16393	0.67484	test3
+Zhuang-ABCA-3.012	lmsd	{}	CTXsp	1314	0.13332	test3
+Zhuang-ABCA-3.012	lmsd	{}	HPF	8733	0.32475	test3
+Zhuang-ABCA-3.012	lmsd	{}	Isocortex	15043	0.38365	test3
+Zhuang-ABCA-3.012	lmsd	{}	MY	2793	0.30579	test3
+Zhuang-ABCA-3.012	lmsd	{}	OLF	2542	0.35459	test3
+Zhuang-ABCA-3.012	lmsd	{}	P	562	0.06607	test3
+Zhuang-ABCA-3.012	lmsd	{}	PAL	1459	0.21558	test3
+Zhuang-ABCA-3.012	lmsd	{}	STR	10865	0.72243	test3
+Zhuang-ABCA-3.012	lmsd	{}	TH	2463	0.38412	test3
+Zhuang-ABCA-3.012	lmsd	{}	VL	442	0.36147	test3
+Zhuang-ABCA-3.012	lmsd	{}	cbf	4127	0.20624	test3
+Zhuang-ABCA-3.012	lmsd	{}	cm	1780	0.17366	test3
+Zhuang-ABCA-3.012	lmsd	{}	lfbs	2814	0.23715	test3
+Zhuang-ABCA-3.012	lmsd	{}	mfbs	937	0.06191	test3
+Zhuang-ABCA-3.012	lmsd	{}	scwm	629	0.09436	test3
+Zhuang-ABCA-3.012	rasp	"{""knn"": 400, ""beta"": 0}"	CB	16393	0.45557	test3
+Zhuang-ABCA-3.012	rasp	"{""knn"": 400, ""beta"": 0}"	CTXsp	1314	0.11455	test3
+Zhuang-ABCA-3.012	rasp	"{""knn"": 400, ""beta"": 0}"	HPF	8733	0.30656	test3
+Zhuang-ABCA-3.012	rasp	"{""knn"": 400, ""beta"": 0}"	Isocortex	15043	0.54199	test3
+Zhuang-ABCA-3.012	rasp	"{""knn"": 400, ""beta"": 0}"	MY	2793	0.2181	test3
+Zhuang-ABCA-3.012	rasp	"{""knn"": 400, ""beta"": 0}"	OLF	2542	0.12668	test3
+Zhuang-ABCA-3.012	rasp	"{""knn"": 400, ""beta"": 0}"	P	562	0.09273	test3
+Zhuang-ABCA-3.012	rasp	"{""knn"": 400, ""beta"": 0}"	PAL	1459	0.14242	test3
+Zhuang-ABCA-3.012	rasp	"{""knn"": 400, ""beta"": 0}"	STR	10865	0.68865	test3
+Zhuang-ABCA-3.012	rasp	"{""knn"": 400, ""beta"": 0}"	TH	2463	0.40234	test3
+Zhuang-ABCA-3.012	rasp	"{""knn"": 400, ""beta"": 0}"	VL	442	0.27097	test3
+Zhuang-ABCA-3.012	rasp	"{""knn"": 400, ""beta"": 0}"	cbf	4127	0.11359	test3
+Zhuang-ABCA-3.012	rasp	"{""knn"": 400, ""beta"": 0}"	cm	1780	0.15664	test3
+Zhuang-ABCA-3.012	rasp	"{""knn"": 400, ""beta"": 0}"	lfbs	2814	0.23427	test3
+Zhuang-ABCA-3.012	rasp	"{""knn"": 400, ""beta"": 0}"	mfbs	937	0.06639	test3
+Zhuang-ABCA-3.012	rasp	"{""knn"": 400, ""beta"": 0}"	scwm	629	0.06255	test3
+Zhuang-ABCA-3.012	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	CB	16393	0.43461	test3
+Zhuang-ABCA-3.012	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	CTXsp	1314	0.11635	test3
+Zhuang-ABCA-3.012	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	HPF	8733	0.30917	test3
+Zhuang-ABCA-3.012	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	Isocortex	15043	0.49812	test3
+Zhuang-ABCA-3.012	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	MY	2793	0.32227	test3
+Zhuang-ABCA-3.012	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	OLF	2542	0.31343	test3
+Zhuang-ABCA-3.012	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	P	562	0.06851	test3
+Zhuang-ABCA-3.012	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	PAL	1459	0.16079	test3
+Zhuang-ABCA-3.012	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	STR	10865	0.55554	test3
+Zhuang-ABCA-3.012	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	TH	2463	0.34339	test3
+Zhuang-ABCA-3.012	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	VL	442	0.09317	test3
+Zhuang-ABCA-3.012	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cbf	4127	0.2093	test3
+Zhuang-ABCA-3.012	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cm	1780	0.15852	test3
+Zhuang-ABCA-3.012	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	lfbs	2814	0.18905	test3
+Zhuang-ABCA-3.012	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	mfbs	937	0.06961	test3
+Zhuang-ABCA-3.012	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	scwm	629	0.08214	test3
+Zhuang-ABCA-3.016	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	CB	9773	0.59685	test3
+Zhuang-ABCA-3.016	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	CTXsp	2490	0.33838	test3
+Zhuang-ABCA-3.016	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	HPF	10445	0.46381	test3
+Zhuang-ABCA-3.016	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	Isocortex	15049	0.55346	test3
+Zhuang-ABCA-3.016	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	OLF	3397	0.50314	test3
+Zhuang-ABCA-3.016	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	STR	7817	0.87193	test3
+Zhuang-ABCA-3.016	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	VL	969	0.406	test3
+Zhuang-ABCA-3.016	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cbf	788	0.19161	test3
+Zhuang-ABCA-3.016	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	lfbs	1990	0.15757	test3
+Zhuang-ABCA-3.016	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	mfbs	446	0.03628	test3
+Zhuang-ABCA-3.016	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	scwm	451	0.04612	test3
+Zhuang-ABCA-3.016	jspca	"{""dims"": 30}"	CB	9773	0.45187	test3
+Zhuang-ABCA-3.016	jspca	"{""dims"": 30}"	CTXsp	2490	0.08419	test3
+Zhuang-ABCA-3.016	jspca	"{""dims"": 30}"	HPF	10445	0.29142	test3
+Zhuang-ABCA-3.016	jspca	"{""dims"": 30}"	Isocortex	15049	0.45091	test3
+Zhuang-ABCA-3.016	jspca	"{""dims"": 30}"	OLF	3397	0.31374	test3
+Zhuang-ABCA-3.016	jspca	"{""dims"": 30}"	STR	7817	0.59466	test3
+Zhuang-ABCA-3.016	jspca	"{""dims"": 30}"	VL	969	0.31892	test3
+Zhuang-ABCA-3.016	jspca	"{""dims"": 30}"	cbf	788	0.10253	test3
+Zhuang-ABCA-3.016	jspca	"{""dims"": 30}"	lfbs	1990	0.18609	test3
+Zhuang-ABCA-3.016	jspca	"{""dims"": 30}"	mfbs	446	0.03672	test3
+Zhuang-ABCA-3.016	jspca	"{""dims"": 30}"	scwm	451	0.0303	test3
+Zhuang-ABCA-3.016	lmsd	{}	CB	9773	0.82081	test3
+Zhuang-ABCA-3.016	lmsd	{}	CTXsp	2490	0.33651	test3
+Zhuang-ABCA-3.016	lmsd	{}	HPF	10445	0.58862	test3
+Zhuang-ABCA-3.016	lmsd	{}	Isocortex	15049	0.43777	test3
+Zhuang-ABCA-3.016	lmsd	{}	OLF	3397	0.39799	test3
+Zhuang-ABCA-3.016	lmsd	{}	STR	7817	0.79289	test3
+Zhuang-ABCA-3.016	lmsd	{}	VL	969	0.20144	test3
+Zhuang-ABCA-3.016	lmsd	{}	cbf	788	0.08284	test3
+Zhuang-ABCA-3.016	lmsd	{}	lfbs	1990	0.33157	test3
+Zhuang-ABCA-3.016	lmsd	{}	mfbs	446	0.08189	test3
+Zhuang-ABCA-3.016	lmsd	{}	scwm	451	0.04723	test3
+Zhuang-ABCA-3.016	rasp	"{""knn"": 400, ""beta"": 0}"	CB	9773	0.59094	test3
+Zhuang-ABCA-3.016	rasp	"{""knn"": 400, ""beta"": 0}"	CTXsp	2490	0.1705	test3
+Zhuang-ABCA-3.016	rasp	"{""knn"": 400, ""beta"": 0}"	HPF	10445	0.30183	test3
+Zhuang-ABCA-3.016	rasp	"{""knn"": 400, ""beta"": 0}"	Isocortex	15049	0.35225	test3
+Zhuang-ABCA-3.016	rasp	"{""knn"": 400, ""beta"": 0}"	OLF	3397	0.23808	test3
+Zhuang-ABCA-3.016	rasp	"{""knn"": 400, ""beta"": 0}"	STR	7817	0.69298	test3
+Zhuang-ABCA-3.016	rasp	"{""knn"": 400, ""beta"": 0}"	VL	969	0.33969	test3
+Zhuang-ABCA-3.016	rasp	"{""knn"": 400, ""beta"": 0}"	cbf	788	0.10526	test3
+Zhuang-ABCA-3.016	rasp	"{""knn"": 400, ""beta"": 0}"	lfbs	1990	0.34164	test3
+Zhuang-ABCA-3.016	rasp	"{""knn"": 400, ""beta"": 0}"	mfbs	446	0.05669	test3
+Zhuang-ABCA-3.016	rasp	"{""knn"": 400, ""beta"": 0}"	scwm	451	0.09759	test3
+Zhuang-ABCA-3.016	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	CB	9773	0.81726	test3
+Zhuang-ABCA-3.016	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	CTXsp	2490	0.43508	test3
+Zhuang-ABCA-3.016	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	HPF	10445	0.47956	test3
+Zhuang-ABCA-3.016	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	Isocortex	15049	0.43004	test3
+Zhuang-ABCA-3.016	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	OLF	3397	0.50816	test3
+Zhuang-ABCA-3.016	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	STR	7817	0.69615	test3
+Zhuang-ABCA-3.016	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	VL	969	0.23243	test3
+Zhuang-ABCA-3.016	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cbf	788	0.07989	test3
+Zhuang-ABCA-3.016	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	lfbs	1990	0.18946	test3
+Zhuang-ABCA-3.016	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	mfbs	446	0.05727	test3
+Zhuang-ABCA-3.016	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	scwm	451	0.03306	test3
+Zhuang-ABCA-3.019	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	CB	10188	0.63203	test3
+Zhuang-ABCA-3.019	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	CTXsp	2972	0.32109	test3
+Zhuang-ABCA-3.019	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	HPF	5189	0.48714	test3
+Zhuang-ABCA-3.019	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	Isocortex	14150	0.50424	test3
+Zhuang-ABCA-3.019	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	OLF	2835	0.37224	test3
+Zhuang-ABCA-3.019	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	STR	3615	0.83294	test3
+Zhuang-ABCA-3.019	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	VL	305	0.12023	test3
+Zhuang-ABCA-3.019	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cbf	637	0.14067	test3
+Zhuang-ABCA-3.019	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	lfbs	1040	0.09214	test3
+Zhuang-ABCA-3.019	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	mfbs	568	0.08532	test3
+Zhuang-ABCA-3.019	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	scwm	287	0.04208	test3
+Zhuang-ABCA-3.019	jspca	"{""dims"": 30}"	CB	10188	0.62851	test3
+Zhuang-ABCA-3.019	jspca	"{""dims"": 30}"	CTXsp	2972	0.1678	test3
+Zhuang-ABCA-3.019	jspca	"{""dims"": 30}"	HPF	5189	0.19455	test3
+Zhuang-ABCA-3.019	jspca	"{""dims"": 30}"	Isocortex	14150	0.39267	test3
+Zhuang-ABCA-3.019	jspca	"{""dims"": 30}"	OLF	2835	0.24059	test3
+Zhuang-ABCA-3.019	jspca	"{""dims"": 30}"	STR	3615	0.63603	test3
+Zhuang-ABCA-3.019	jspca	"{""dims"": 30}"	VL	305	0.05813	test3
+Zhuang-ABCA-3.019	jspca	"{""dims"": 30}"	cbf	637	0.08292	test3
+Zhuang-ABCA-3.019	jspca	"{""dims"": 30}"	lfbs	1040	0.12961	test3
+Zhuang-ABCA-3.019	jspca	"{""dims"": 30}"	mfbs	568	0.0429	test3
+Zhuang-ABCA-3.019	jspca	"{""dims"": 30}"	scwm	287	0.02789	test3
+Zhuang-ABCA-3.019	lmsd	{}	CB	10188	0.61311	test3
+Zhuang-ABCA-3.019	lmsd	{}	CTXsp	2972	0.30834	test3
+Zhuang-ABCA-3.019	lmsd	{}	HPF	5189	0.52837	test3
+Zhuang-ABCA-3.019	lmsd	{}	Isocortex	14150	0.25965	test3
+Zhuang-ABCA-3.019	lmsd	{}	OLF	2835	0.37726	test3
+Zhuang-ABCA-3.019	lmsd	{}	STR	3615	0.82934	test3
+Zhuang-ABCA-3.019	lmsd	{}	VL	305	0.11795	test3
+Zhuang-ABCA-3.019	lmsd	{}	cbf	637	0.13532	test3
+Zhuang-ABCA-3.019	lmsd	{}	lfbs	1040	0.14204	test3
+Zhuang-ABCA-3.019	lmsd	{}	mfbs	568	0.13222	test3
+Zhuang-ABCA-3.019	lmsd	{}	scwm	287	0.06298	test3
+Zhuang-ABCA-3.019	rasp	"{""knn"": 400, ""beta"": 0}"	CB	10188	0.62476	test3
+Zhuang-ABCA-3.019	rasp	"{""knn"": 400, ""beta"": 0}"	CTXsp	2972	0.24558	test3
+Zhuang-ABCA-3.019	rasp	"{""knn"": 400, ""beta"": 0}"	HPF	5189	0.8204	test3
+Zhuang-ABCA-3.019	rasp	"{""knn"": 400, ""beta"": 0}"	Isocortex	14150	0.32777	test3
+Zhuang-ABCA-3.019	rasp	"{""knn"": 400, ""beta"": 0}"	OLF	2835	0.45182	test3
+Zhuang-ABCA-3.019	rasp	"{""knn"": 400, ""beta"": 0}"	STR	3615	0.84384	test3
+Zhuang-ABCA-3.019	rasp	"{""knn"": 400, ""beta"": 0}"	VL	305	0.05516	test3
+Zhuang-ABCA-3.019	rasp	"{""knn"": 400, ""beta"": 0}"	cbf	637	0.08608	test3
+Zhuang-ABCA-3.019	rasp	"{""knn"": 400, ""beta"": 0}"	lfbs	1040	0.26667	test3
+Zhuang-ABCA-3.019	rasp	"{""knn"": 400, ""beta"": 0}"	mfbs	568	0.07285	test3
+Zhuang-ABCA-3.019	rasp	"{""knn"": 400, ""beta"": 0}"	scwm	287	0.11444	test3
+Zhuang-ABCA-3.019	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	CB	10188	0.57083	test3
+Zhuang-ABCA-3.019	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	CTXsp	2972	0.43458	test3
+Zhuang-ABCA-3.019	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	HPF	5189	0.54267	test3
+Zhuang-ABCA-3.019	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	Isocortex	14150	0.38749	test3
+Zhuang-ABCA-3.019	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	OLF	2835	0.50818	test3
+Zhuang-ABCA-3.019	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	STR	3615	0.8065	test3
+Zhuang-ABCA-3.019	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	VL	305	0.08079	test3
+Zhuang-ABCA-3.019	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cbf	637	0.09833	test3
+Zhuang-ABCA-3.019	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	lfbs	1040	0.08608	test3
+Zhuang-ABCA-3.019	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	mfbs	568	0.08655	test3
+Zhuang-ABCA-3.019	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	scwm	287	0.05059	test3
+Zhuang-ABCA-3.022	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	CB	3366	1.0	test3
+Zhuang-ABCA-3.022	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	HPF	3938	0.52599	test3
+Zhuang-ABCA-3.022	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	Isocortex	12447	0.41616	test3
+Zhuang-ABCA-3.022	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	OLF	1871	0.29574	test3
+Zhuang-ABCA-3.022	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	lfbs	240	0.12251	test3
+Zhuang-ABCA-3.022	jspca	"{""dims"": 30}"	CB	3366	0.59306	test3
+Zhuang-ABCA-3.022	jspca	"{""dims"": 30}"	HPF	3938	0.21425	test3
+Zhuang-ABCA-3.022	jspca	"{""dims"": 30}"	Isocortex	12447	0.29639	test3
+Zhuang-ABCA-3.022	jspca	"{""dims"": 30}"	OLF	1871	0.12071	test3
+Zhuang-ABCA-3.022	jspca	"{""dims"": 30}"	lfbs	240	0.03456	test3
+Zhuang-ABCA-3.022	lmsd	{}	CB	3366	1.0	test3
+Zhuang-ABCA-3.022	lmsd	{}	HPF	3938	0.51391	test3
+Zhuang-ABCA-3.022	lmsd	{}	Isocortex	12447	0.49037	test3
+Zhuang-ABCA-3.022	lmsd	{}	OLF	1871	0.28263	test3
+Zhuang-ABCA-3.022	lmsd	{}	lfbs	240	0.1206	test3
+Zhuang-ABCA-3.022	rasp	"{""knn"": 400, ""beta"": 0}"	CB	3366	0.58229	test3
+Zhuang-ABCA-3.022	rasp	"{""knn"": 400, ""beta"": 0}"	HPF	3938	0.41057	test3
+Zhuang-ABCA-3.022	rasp	"{""knn"": 400, ""beta"": 0}"	Isocortex	12447	0.58705	test3
+Zhuang-ABCA-3.022	rasp	"{""knn"": 400, ""beta"": 0}"	OLF	1871	0.20421	test3
+Zhuang-ABCA-3.022	rasp	"{""knn"": 400, ""beta"": 0}"	lfbs	240	0.11544	test3
+Zhuang-ABCA-3.022	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	CB	3366	1.0	test3
+Zhuang-ABCA-3.022	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	HPF	3938	0.50538	test3
+Zhuang-ABCA-3.022	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	Isocortex	12447	0.56844	test3
+Zhuang-ABCA-3.022	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	OLF	1871	0.88787	test3
+Zhuang-ABCA-3.022	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	lfbs	240	0.03182	test3
+Zhuang-ABCA-1.042	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	CTXsp	128	0.03952	fin_m1
+Zhuang-ABCA-1.042	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	Isocortex	9566	0.49834	fin_m1
+Zhuang-ABCA-1.042	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	OLF	3781	0.67702	fin_m1
+Zhuang-ABCA-1.042	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	STR	184	0.48355	fin_m1
+Zhuang-ABCA-1.042	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cm	242	0.07405	fin_m1
+Zhuang-ABCA-1.042	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	lfbs	97	0.01816	fin_m1
+Zhuang-ABCA-1.042	jspca	"{""dims"": 30}"	CTXsp	128	0.01872	fin_m1
+Zhuang-ABCA-1.042	jspca	"{""dims"": 30}"	Isocortex	9566	0.21492	fin_m1
+Zhuang-ABCA-1.042	jspca	"{""dims"": 30}"	OLF	3781	0.18435	fin_m1
+Zhuang-ABCA-1.042	jspca	"{""dims"": 30}"	STR	184	0.05034	fin_m1
+Zhuang-ABCA-1.042	jspca	"{""dims"": 30}"	cm	242	0.06339	fin_m1
+Zhuang-ABCA-1.042	jspca	"{""dims"": 30}"	lfbs	97	0.01592	fin_m1
+Zhuang-ABCA-1.042	lmsd	{}	CTXsp	128	0.07139	fin_m1
+Zhuang-ABCA-1.042	lmsd	{}	Isocortex	9566	0.49603	fin_m1
+Zhuang-ABCA-1.042	lmsd	{}	OLF	3781	0.3948	fin_m1
+Zhuang-ABCA-1.042	lmsd	{}	STR	184	0.47604	fin_m1
+Zhuang-ABCA-1.042	lmsd	{}	cm	242	0.12618	fin_m1
+Zhuang-ABCA-1.042	lmsd	{}	lfbs	97	0.01886	fin_m1
+Zhuang-ABCA-1.042	rasp	"{""knn"": 400, ""beta"": 0}"	CTXsp	128	0.02328	fin_m1
+Zhuang-ABCA-1.042	rasp	"{""knn"": 400, ""beta"": 0}"	Isocortex	9566	0.37354	fin_m1
+Zhuang-ABCA-1.042	rasp	"{""knn"": 400, ""beta"": 0}"	OLF	3781	0.24924	fin_m1
+Zhuang-ABCA-1.042	rasp	"{""knn"": 400, ""beta"": 0}"	STR	184	0.32752	fin_m1
+Zhuang-ABCA-1.042	rasp	"{""knn"": 400, ""beta"": 0}"	cm	242	0.05478	fin_m1
+Zhuang-ABCA-1.042	rasp	"{""knn"": 400, ""beta"": 0}"	lfbs	97	0.03308	fin_m1
+Zhuang-ABCA-1.042	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	CTXsp	128	0.04992	fin_m1
+Zhuang-ABCA-1.042	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	Isocortex	9566	0.48569	fin_m1
+Zhuang-ABCA-1.042	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	OLF	3781	0.45605	fin_m1
+Zhuang-ABCA-1.042	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	STR	184	0.41398	fin_m1
+Zhuang-ABCA-1.042	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cm	242	0.09396	fin_m1
+Zhuang-ABCA-1.042	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	lfbs	97	0.01953	fin_m1
+Zhuang-ABCA-1.056	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	CTXsp	198	0.10356	fin_m1
+Zhuang-ABCA-1.056	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	HY	914	0.35598	fin_m1
+Zhuang-ABCA-1.056	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	Isocortex	7666	0.42647	fin_m1
+Zhuang-ABCA-1.056	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	OLF	1022	0.58436	fin_m1
+Zhuang-ABCA-1.056	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	PAL	1677	0.3438	fin_m1
+Zhuang-ABCA-1.056	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	STR	8821	0.55339	fin_m1
+Zhuang-ABCA-1.056	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	VL	261	0.14917	fin_m1
+Zhuang-ABCA-1.056	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cm	243	0.03285	fin_m1
+Zhuang-ABCA-1.056	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	lfbs	1192	0.36747	fin_m1
+Zhuang-ABCA-1.056	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	scwm	117	0.04177	fin_m1
+Zhuang-ABCA-1.056	jspca	"{""dims"": 30}"	CTXsp	198	0.03833	fin_m1
+Zhuang-ABCA-1.056	jspca	"{""dims"": 30}"	HY	914	0.12532	fin_m1
+Zhuang-ABCA-1.056	jspca	"{""dims"": 30}"	Isocortex	7666	0.32541	fin_m1
+Zhuang-ABCA-1.056	jspca	"{""dims"": 30}"	OLF	1022	0.11117	fin_m1
+Zhuang-ABCA-1.056	jspca	"{""dims"": 30}"	PAL	1677	0.19611	fin_m1
+Zhuang-ABCA-1.056	jspca	"{""dims"": 30}"	STR	8821	0.58312	fin_m1
+Zhuang-ABCA-1.056	jspca	"{""dims"": 30}"	VL	261	0.2141	fin_m1
+Zhuang-ABCA-1.056	jspca	"{""dims"": 30}"	cm	243	0.05385	fin_m1
+Zhuang-ABCA-1.056	jspca	"{""dims"": 30}"	lfbs	1192	0.32983	fin_m1
+Zhuang-ABCA-1.056	jspca	"{""dims"": 30}"	scwm	117	0.02632	fin_m1
+Zhuang-ABCA-1.056	lmsd	{}	CTXsp	198	0.16019	fin_m1
+Zhuang-ABCA-1.056	lmsd	{}	HY	914	0.38365	fin_m1
+Zhuang-ABCA-1.056	lmsd	{}	Isocortex	7666	0.41777	fin_m1
+Zhuang-ABCA-1.056	lmsd	{}	OLF	1022	0.56371	fin_m1
+Zhuang-ABCA-1.056	lmsd	{}	PAL	1677	0.33444	fin_m1
+Zhuang-ABCA-1.056	lmsd	{}	STR	8821	0.55446	fin_m1
+Zhuang-ABCA-1.056	lmsd	{}	VL	261	0.13337	fin_m1
+Zhuang-ABCA-1.056	lmsd	{}	cm	243	0.10304	fin_m1
+Zhuang-ABCA-1.056	lmsd	{}	lfbs	1192	0.60474	fin_m1
+Zhuang-ABCA-1.056	lmsd	{}	scwm	117	0.03146	fin_m1
+Zhuang-ABCA-1.056	rasp	"{""knn"": 400, ""beta"": 0}"	CTXsp	198	0.05854	fin_m1
+Zhuang-ABCA-1.056	rasp	"{""knn"": 400, ""beta"": 0}"	HY	914	0.43642	fin_m1
+Zhuang-ABCA-1.056	rasp	"{""knn"": 400, ""beta"": 0}"	Isocortex	7666	0.55296	fin_m1
+Zhuang-ABCA-1.056	rasp	"{""knn"": 400, ""beta"": 0}"	OLF	1022	0.43729	fin_m1
+Zhuang-ABCA-1.056	rasp	"{""knn"": 400, ""beta"": 0}"	PAL	1677	0.25055	fin_m1
+Zhuang-ABCA-1.056	rasp	"{""knn"": 400, ""beta"": 0}"	STR	8821	0.45176	fin_m1
+Zhuang-ABCA-1.056	rasp	"{""knn"": 400, ""beta"": 0}"	VL	261	0.11356	fin_m1
+Zhuang-ABCA-1.056	rasp	"{""knn"": 400, ""beta"": 0}"	cm	243	0.06333	fin_m1
+Zhuang-ABCA-1.056	rasp	"{""knn"": 400, ""beta"": 0}"	lfbs	1192	0.53413	fin_m1
+Zhuang-ABCA-1.056	rasp	"{""knn"": 400, ""beta"": 0}"	scwm	117	0.02528	fin_m1
+Zhuang-ABCA-1.056	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	CTXsp	198	0.10254	fin_m1
+Zhuang-ABCA-1.056	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	HY	914	0.36894	fin_m1
+Zhuang-ABCA-1.056	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	Isocortex	7666	0.44352	fin_m1
+Zhuang-ABCA-1.056	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	OLF	1022	0.37958	fin_m1
+Zhuang-ABCA-1.056	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	PAL	1677	0.31653	fin_m1
+Zhuang-ABCA-1.056	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	STR	8821	0.32495	fin_m1
+Zhuang-ABCA-1.056	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	VL	261	0.07552	fin_m1
+Zhuang-ABCA-1.056	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cm	243	0.16375	fin_m1
+Zhuang-ABCA-1.056	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	lfbs	1192	0.23503	fin_m1
+Zhuang-ABCA-1.056	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	scwm	117	0.02981	fin_m1
+Zhuang-ABCA-1.069	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	CTXsp	454	0.21692	fin_m1
+Zhuang-ABCA-1.069	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	HY	1845	0.48349	fin_m1
+Zhuang-ABCA-1.069	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	Isocortex	6812	0.48348	fin_m1
+Zhuang-ABCA-1.069	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	OLF	1141	0.54346	fin_m1
+Zhuang-ABCA-1.069	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	PAL	1345	0.43183	fin_m1
+Zhuang-ABCA-1.069	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	STR	4314	0.63181	fin_m1
+Zhuang-ABCA-1.069	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	TH	1954	0.38574	fin_m1
+Zhuang-ABCA-1.069	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	V3	168	0.07864	fin_m1
+Zhuang-ABCA-1.069	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	VL	448	0.82105	fin_m1
+Zhuang-ABCA-1.069	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cm	254	0.09058	fin_m1
+Zhuang-ABCA-1.069	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	lfbs	1461	0.26321	fin_m1
+Zhuang-ABCA-1.069	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	mfbs	1257	0.44137	fin_m1
+Zhuang-ABCA-1.069	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	scwm	194	0.05063	fin_m1
+Zhuang-ABCA-1.069	jspca	"{""dims"": 30}"	CTXsp	454	0.06476	fin_m1
+Zhuang-ABCA-1.069	jspca	"{""dims"": 30}"	HY	1845	0.17474	fin_m1
+Zhuang-ABCA-1.069	jspca	"{""dims"": 30}"	Isocortex	6812	0.40516	fin_m1
+Zhuang-ABCA-1.069	jspca	"{""dims"": 30}"	OLF	1141	0.17309	fin_m1
+Zhuang-ABCA-1.069	jspca	"{""dims"": 30}"	PAL	1345	0.10922	fin_m1
+Zhuang-ABCA-1.069	jspca	"{""dims"": 30}"	STR	4314	0.49341	fin_m1
+Zhuang-ABCA-1.069	jspca	"{""dims"": 30}"	TH	1954	0.19854	fin_m1
+Zhuang-ABCA-1.069	jspca	"{""dims"": 30}"	V3	168	0.08054	fin_m1
+Zhuang-ABCA-1.069	jspca	"{""dims"": 30}"	VL	448	0.77148	fin_m1
+Zhuang-ABCA-1.069	jspca	"{""dims"": 30}"	cm	254	0.03792	fin_m1
+Zhuang-ABCA-1.069	jspca	"{""dims"": 30}"	lfbs	1461	0.19919	fin_m1
+Zhuang-ABCA-1.069	jspca	"{""dims"": 30}"	mfbs	1257	0.19573	fin_m1
+Zhuang-ABCA-1.069	jspca	"{""dims"": 30}"	scwm	194	0.02519	fin_m1
+Zhuang-ABCA-1.069	lmsd	{}	CTXsp	454	0.1561	fin_m1
+Zhuang-ABCA-1.069	lmsd	{}	HY	1845	0.56119	fin_m1
+Zhuang-ABCA-1.069	lmsd	{}	Isocortex	6812	0.36041	fin_m1
+Zhuang-ABCA-1.069	lmsd	{}	OLF	1141	0.67359	fin_m1
+Zhuang-ABCA-1.069	lmsd	{}	PAL	1345	0.49433	fin_m1
+Zhuang-ABCA-1.069	lmsd	{}	STR	4314	0.7059	fin_m1
+Zhuang-ABCA-1.069	lmsd	{}	TH	1954	0.43732	fin_m1
+Zhuang-ABCA-1.069	lmsd	{}	V3	168	0.04751	fin_m1
+Zhuang-ABCA-1.069	lmsd	{}	VL	448	0.53549	fin_m1
+Zhuang-ABCA-1.069	lmsd	{}	cm	254	0.06102	fin_m1
+Zhuang-ABCA-1.069	lmsd	{}	lfbs	1461	0.30012	fin_m1
+Zhuang-ABCA-1.069	lmsd	{}	mfbs	1257	0.32763	fin_m1
+Zhuang-ABCA-1.069	lmsd	{}	scwm	194	0.04813	fin_m1
+Zhuang-ABCA-1.069	rasp	"{""knn"": 400, ""beta"": 0}"	CTXsp	454	0.15724	fin_m1
+Zhuang-ABCA-1.069	rasp	"{""knn"": 400, ""beta"": 0}"	HY	1845	0.33762	fin_m1
+Zhuang-ABCA-1.069	rasp	"{""knn"": 400, ""beta"": 0}"	Isocortex	6812	0.35496	fin_m1
+Zhuang-ABCA-1.069	rasp	"{""knn"": 400, ""beta"": 0}"	OLF	1141	0.52678	fin_m1
+Zhuang-ABCA-1.069	rasp	"{""knn"": 400, ""beta"": 0}"	PAL	1345	0.33089	fin_m1
+Zhuang-ABCA-1.069	rasp	"{""knn"": 400, ""beta"": 0}"	STR	4314	0.41794	fin_m1
+Zhuang-ABCA-1.069	rasp	"{""knn"": 400, ""beta"": 0}"	TH	1954	0.25179	fin_m1
+Zhuang-ABCA-1.069	rasp	"{""knn"": 400, ""beta"": 0}"	V3	168	0.05599	fin_m1
+Zhuang-ABCA-1.069	rasp	"{""knn"": 400, ""beta"": 0}"	VL	448	0.79911	fin_m1
+Zhuang-ABCA-1.069	rasp	"{""knn"": 400, ""beta"": 0}"	cm	254	0.15918	fin_m1
+Zhuang-ABCA-1.069	rasp	"{""knn"": 400, ""beta"": 0}"	lfbs	1461	0.21535	fin_m1
+Zhuang-ABCA-1.069	rasp	"{""knn"": 400, ""beta"": 0}"	mfbs	1257	0.40917	fin_m1
+Zhuang-ABCA-1.069	rasp	"{""knn"": 400, ""beta"": 0}"	scwm	194	0.08569	fin_m1
+Zhuang-ABCA-1.069	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	CTXsp	454	0.15623	fin_m1
+Zhuang-ABCA-1.069	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	HY	1845	0.65911	fin_m1
+Zhuang-ABCA-1.069	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	Isocortex	6812	0.39181	fin_m1
+Zhuang-ABCA-1.069	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	OLF	1141	0.68231	fin_m1
+Zhuang-ABCA-1.069	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	PAL	1345	0.32409	fin_m1
+Zhuang-ABCA-1.069	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	STR	4314	0.46876	fin_m1
+Zhuang-ABCA-1.069	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	TH	1954	0.39893	fin_m1
+Zhuang-ABCA-1.069	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	V3	168	0.0395	fin_m1
+Zhuang-ABCA-1.069	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	VL	448	0.65147	fin_m1
+Zhuang-ABCA-1.069	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cm	254	0.11077	fin_m1
+Zhuang-ABCA-1.069	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	lfbs	1461	0.12258	fin_m1
+Zhuang-ABCA-1.069	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	mfbs	1257	0.48337	fin_m1
+Zhuang-ABCA-1.069	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	scwm	194	0.07771	fin_m1
+Zhuang-ABCA-1.084	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	CTXsp	1456	0.40655	fin_m1
+Zhuang-ABCA-1.084	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	HPF	3295	0.59018	fin_m1
+Zhuang-ABCA-1.084	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	HY	3104	0.6342	fin_m1
+Zhuang-ABCA-1.084	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	Isocortex	6967	0.3941	fin_m1
+Zhuang-ABCA-1.084	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	OLF	827	0.1912	fin_m1
+Zhuang-ABCA-1.084	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	STR	2198	0.33314	fin_m1
+Zhuang-ABCA-1.084	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	TH	4164	0.68016	fin_m1
+Zhuang-ABCA-1.084	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	V3	226	0.07653	fin_m1
+Zhuang-ABCA-1.084	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	VL	652	0.37269	fin_m1
+Zhuang-ABCA-1.084	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cm	268	0.0952	fin_m1
+Zhuang-ABCA-1.084	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	lfbs	1822	0.37649	fin_m1
+Zhuang-ABCA-1.084	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	mfbs	1385	0.24352	fin_m1
+Zhuang-ABCA-1.084	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	scwm	218	0.03979	fin_m1
+Zhuang-ABCA-1.084	jspca	"{""dims"": 30}"	CTXsp	1456	0.15922	fin_m1
+Zhuang-ABCA-1.084	jspca	"{""dims"": 30}"	HPF	3295	0.29861	fin_m1
+Zhuang-ABCA-1.084	jspca	"{""dims"": 30}"	HY	3104	0.18266	fin_m1
+Zhuang-ABCA-1.084	jspca	"{""dims"": 30}"	Isocortex	6967	0.51169	fin_m1
+Zhuang-ABCA-1.084	jspca	"{""dims"": 30}"	OLF	827	0.09552	fin_m1
+Zhuang-ABCA-1.084	jspca	"{""dims"": 30}"	STR	2198	0.25971	fin_m1
+Zhuang-ABCA-1.084	jspca	"{""dims"": 30}"	TH	4164	0.24984	fin_m1
+Zhuang-ABCA-1.084	jspca	"{""dims"": 30}"	V3	226	0.05192	fin_m1
+Zhuang-ABCA-1.084	jspca	"{""dims"": 30}"	VL	652	0.21903	fin_m1
+Zhuang-ABCA-1.084	jspca	"{""dims"": 30}"	cm	268	0.02681	fin_m1
+Zhuang-ABCA-1.084	jspca	"{""dims"": 30}"	lfbs	1822	0.29183	fin_m1
+Zhuang-ABCA-1.084	jspca	"{""dims"": 30}"	mfbs	1385	0.16067	fin_m1
+Zhuang-ABCA-1.084	jspca	"{""dims"": 30}"	scwm	218	0.01632	fin_m1
+Zhuang-ABCA-1.084	lmsd	{}	CTXsp	1456	0.48579	fin_m1
+Zhuang-ABCA-1.084	lmsd	{}	HPF	3295	0.58411	fin_m1
+Zhuang-ABCA-1.084	lmsd	{}	HY	3104	0.43526	fin_m1
+Zhuang-ABCA-1.084	lmsd	{}	Isocortex	6967	0.43513	fin_m1
+Zhuang-ABCA-1.084	lmsd	{}	OLF	827	0.20682	fin_m1
+Zhuang-ABCA-1.084	lmsd	{}	STR	2198	0.29143	fin_m1
+Zhuang-ABCA-1.084	lmsd	{}	TH	4164	0.56283	fin_m1
+Zhuang-ABCA-1.084	lmsd	{}	V3	226	0.06695	fin_m1
+Zhuang-ABCA-1.084	lmsd	{}	VL	652	0.22128	fin_m1
+Zhuang-ABCA-1.084	lmsd	{}	cm	268	0.06972	fin_m1
+Zhuang-ABCA-1.084	lmsd	{}	lfbs	1822	0.35001	fin_m1
+Zhuang-ABCA-1.084	lmsd	{}	mfbs	1385	0.25096	fin_m1
+Zhuang-ABCA-1.084	lmsd	{}	scwm	218	0.04475	fin_m1
+Zhuang-ABCA-1.084	rasp	"{""knn"": 400, ""beta"": 0}"	CTXsp	1456	0.32816	fin_m1
+Zhuang-ABCA-1.084	rasp	"{""knn"": 400, ""beta"": 0}"	HPF	3295	0.43087	fin_m1
+Zhuang-ABCA-1.084	rasp	"{""knn"": 400, ""beta"": 0}"	HY	3104	0.5823	fin_m1
+Zhuang-ABCA-1.084	rasp	"{""knn"": 400, ""beta"": 0}"	Isocortex	6967	0.48845	fin_m1
+Zhuang-ABCA-1.084	rasp	"{""knn"": 400, ""beta"": 0}"	OLF	827	0.25955	fin_m1
+Zhuang-ABCA-1.084	rasp	"{""knn"": 400, ""beta"": 0}"	STR	2198	0.24506	fin_m1
+Zhuang-ABCA-1.084	rasp	"{""knn"": 400, ""beta"": 0}"	TH	4164	0.40402	fin_m1
+Zhuang-ABCA-1.084	rasp	"{""knn"": 400, ""beta"": 0}"	V3	226	0.09434	fin_m1
+Zhuang-ABCA-1.084	rasp	"{""knn"": 400, ""beta"": 0}"	VL	652	0.22486	fin_m1
+Zhuang-ABCA-1.084	rasp	"{""knn"": 400, ""beta"": 0}"	cm	268	0.12507	fin_m1
+Zhuang-ABCA-1.084	rasp	"{""knn"": 400, ""beta"": 0}"	lfbs	1822	0.24001	fin_m1
+Zhuang-ABCA-1.084	rasp	"{""knn"": 400, ""beta"": 0}"	mfbs	1385	0.15052	fin_m1
+Zhuang-ABCA-1.084	rasp	"{""knn"": 400, ""beta"": 0}"	scwm	218	0.04096	fin_m1
+Zhuang-ABCA-1.084	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	CTXsp	1456	0.35718	fin_m1
+Zhuang-ABCA-1.084	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	HPF	3295	0.44471	fin_m1
+Zhuang-ABCA-1.084	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	HY	3104	0.64907	fin_m1
+Zhuang-ABCA-1.084	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	Isocortex	6967	0.34333	fin_m1
+Zhuang-ABCA-1.084	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	OLF	827	0.23534	fin_m1
+Zhuang-ABCA-1.084	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	STR	2198	0.28158	fin_m1
+Zhuang-ABCA-1.084	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	TH	4164	0.4698	fin_m1
+Zhuang-ABCA-1.084	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	V3	226	0.05236	fin_m1
+Zhuang-ABCA-1.084	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	VL	652	0.26919	fin_m1
+Zhuang-ABCA-1.084	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cm	268	0.12695	fin_m1
+Zhuang-ABCA-1.084	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	lfbs	1822	0.16164	fin_m1
+Zhuang-ABCA-1.084	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	mfbs	1385	0.20715	fin_m1
+Zhuang-ABCA-1.084	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	scwm	218	0.11123	fin_m1
+Zhuang-ABCA-1.099	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	HPF	7350	0.38871	fin_m1
+Zhuang-ABCA-1.099	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	Isocortex	6918	0.7835	fin_m1
+Zhuang-ABCA-1.099	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	MB	7221	0.44141	fin_m1
+Zhuang-ABCA-1.099	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	OLF	602	0.15843	fin_m1
+Zhuang-ABCA-1.099	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	P	1474	0.89529	fin_m1
+Zhuang-ABCA-1.099	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	TH	243	0.0448	fin_m1
+Zhuang-ABCA-1.099	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cm	260	0.06799	fin_m1
+Zhuang-ABCA-1.099	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	eps	164	0.04247	fin_m1
+Zhuang-ABCA-1.099	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	lfbs	1152	0.21521	fin_m1
+Zhuang-ABCA-1.099	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	mfbs	499	0.14658	fin_m1
+Zhuang-ABCA-1.099	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	scwm	182	0.06505	fin_m1
+Zhuang-ABCA-1.099	jspca	"{""dims"": 30}"	HPF	7350	0.24813	fin_m1
+Zhuang-ABCA-1.099	jspca	"{""dims"": 30}"	Isocortex	6918	0.42723	fin_m1
+Zhuang-ABCA-1.099	jspca	"{""dims"": 30}"	MB	7221	0.22141	fin_m1
+Zhuang-ABCA-1.099	jspca	"{""dims"": 30}"	OLF	602	0.04587	fin_m1
+Zhuang-ABCA-1.099	jspca	"{""dims"": 30}"	P	1474	0.34809	fin_m1
+Zhuang-ABCA-1.099	jspca	"{""dims"": 30}"	TH	243	0.02335	fin_m1
+Zhuang-ABCA-1.099	jspca	"{""dims"": 30}"	cm	260	0.025	fin_m1
+Zhuang-ABCA-1.099	jspca	"{""dims"": 30}"	eps	164	0.02409	fin_m1
+Zhuang-ABCA-1.099	jspca	"{""dims"": 30}"	lfbs	1152	0.1558	fin_m1
+Zhuang-ABCA-1.099	jspca	"{""dims"": 30}"	mfbs	499	0.0738	fin_m1
+Zhuang-ABCA-1.099	jspca	"{""dims"": 30}"	scwm	182	0.02816	fin_m1
+Zhuang-ABCA-1.099	lmsd	{}	HPF	7350	0.36027	fin_m1
+Zhuang-ABCA-1.099	lmsd	{}	Isocortex	6918	0.37048	fin_m1
+Zhuang-ABCA-1.099	lmsd	{}	MB	7221	0.59419	fin_m1
+Zhuang-ABCA-1.099	lmsd	{}	OLF	602	0.11407	fin_m1
+Zhuang-ABCA-1.099	lmsd	{}	P	1474	0.77671	fin_m1
+Zhuang-ABCA-1.099	lmsd	{}	TH	243	0.03775	fin_m1
+Zhuang-ABCA-1.099	lmsd	{}	cm	260	0.06241	fin_m1
+Zhuang-ABCA-1.099	lmsd	{}	eps	164	0.07763	fin_m1
+Zhuang-ABCA-1.099	lmsd	{}	lfbs	1152	0.18569	fin_m1
+Zhuang-ABCA-1.099	lmsd	{}	mfbs	499	0.12427	fin_m1
+Zhuang-ABCA-1.099	lmsd	{}	scwm	182	0.04358	fin_m1
+Zhuang-ABCA-1.099	rasp	"{""knn"": 400, ""beta"": 0}"	HPF	7350	0.50543	fin_m1
+Zhuang-ABCA-1.099	rasp	"{""knn"": 400, ""beta"": 0}"	Isocortex	6918	0.42816	fin_m1
+Zhuang-ABCA-1.099	rasp	"{""knn"": 400, ""beta"": 0}"	MB	7221	0.31916	fin_m1
+Zhuang-ABCA-1.099	rasp	"{""knn"": 400, ""beta"": 0}"	OLF	602	0.22915	fin_m1
+Zhuang-ABCA-1.099	rasp	"{""knn"": 400, ""beta"": 0}"	P	1474	0.85241	fin_m1
+Zhuang-ABCA-1.099	rasp	"{""knn"": 400, ""beta"": 0}"	TH	243	0.06119	fin_m1
+Zhuang-ABCA-1.099	rasp	"{""knn"": 400, ""beta"": 0}"	cm	260	0.07655	fin_m1
+Zhuang-ABCA-1.099	rasp	"{""knn"": 400, ""beta"": 0}"	eps	164	0.04452	fin_m1
+Zhuang-ABCA-1.099	rasp	"{""knn"": 400, ""beta"": 0}"	lfbs	1152	0.18253	fin_m1
+Zhuang-ABCA-1.099	rasp	"{""knn"": 400, ""beta"": 0}"	mfbs	499	0.09598	fin_m1
+Zhuang-ABCA-1.099	rasp	"{""knn"": 400, ""beta"": 0}"	scwm	182	0.05875	fin_m1
+Zhuang-ABCA-1.099	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	HPF	7350	0.44775	fin_m1
+Zhuang-ABCA-1.099	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	Isocortex	6918	0.44565	fin_m1
+Zhuang-ABCA-1.099	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	MB	7221	0.4658	fin_m1
+Zhuang-ABCA-1.099	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	OLF	602	0.15503	fin_m1
+Zhuang-ABCA-1.099	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	P	1474	0.7824	fin_m1
+Zhuang-ABCA-1.099	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	TH	243	0.04329	fin_m1
+Zhuang-ABCA-1.099	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cm	260	0.0715	fin_m1
+Zhuang-ABCA-1.099	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	eps	164	0.04005	fin_m1
+Zhuang-ABCA-1.099	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	lfbs	1152	0.14106	fin_m1
+Zhuang-ABCA-1.099	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	mfbs	499	0.09268	fin_m1
+Zhuang-ABCA-1.099	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	scwm	182	0.0468	fin_m1
+Zhuang-ABCA-1.114	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	AQ	340	0.74451	fin_m1
+Zhuang-ABCA-1.114	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	CB	1312	0.61186	fin_m1
+Zhuang-ABCA-1.114	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	HPF	3415	0.83435	fin_m1
+Zhuang-ABCA-1.114	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	Isocortex	1781	0.63167	fin_m1
+Zhuang-ABCA-1.114	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	MB	5777	0.3614	fin_m1
+Zhuang-ABCA-1.114	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	MY	648	0.19621	fin_m1
+Zhuang-ABCA-1.114	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	P	5943	0.55089	fin_m1
+Zhuang-ABCA-1.114	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cbf	395	0.10005	fin_m1
+Zhuang-ABCA-1.114	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cm	769	0.18494	fin_m1
+Zhuang-ABCA-1.114	jspca	"{""dims"": 30}"	AQ	340	0.4356	fin_m1
+Zhuang-ABCA-1.114	jspca	"{""dims"": 30}"	CB	1312	0.5639	fin_m1
+Zhuang-ABCA-1.114	jspca	"{""dims"": 30}"	HPF	3415	0.48841	fin_m1
+Zhuang-ABCA-1.114	jspca	"{""dims"": 30}"	Isocortex	1781	0.43355	fin_m1
+Zhuang-ABCA-1.114	jspca	"{""dims"": 30}"	MB	5777	0.2354	fin_m1
+Zhuang-ABCA-1.114	jspca	"{""dims"": 30}"	MY	648	0.12699	fin_m1
+Zhuang-ABCA-1.114	jspca	"{""dims"": 30}"	P	5943	0.4041	fin_m1
+Zhuang-ABCA-1.114	jspca	"{""dims"": 30}"	cbf	395	0.09931	fin_m1
+Zhuang-ABCA-1.114	jspca	"{""dims"": 30}"	cm	769	0.06917	fin_m1
+Zhuang-ABCA-1.114	lmsd	{}	AQ	340	0.75137	fin_m1
+Zhuang-ABCA-1.114	lmsd	{}	CB	1312	0.7054	fin_m1
+Zhuang-ABCA-1.114	lmsd	{}	HPF	3415	0.6848	fin_m1
+Zhuang-ABCA-1.114	lmsd	{}	Isocortex	1781	0.57175	fin_m1
+Zhuang-ABCA-1.114	lmsd	{}	MB	5777	0.3698	fin_m1
+Zhuang-ABCA-1.114	lmsd	{}	MY	648	0.12369	fin_m1
+Zhuang-ABCA-1.114	lmsd	{}	P	5943	0.48555	fin_m1
+Zhuang-ABCA-1.114	lmsd	{}	cbf	395	0.09346	fin_m1
+Zhuang-ABCA-1.114	lmsd	{}	cm	769	0.1542	fin_m1
+Zhuang-ABCA-1.114	rasp	"{""knn"": 400, ""beta"": 0}"	AQ	340	0.08042	fin_m1
+Zhuang-ABCA-1.114	rasp	"{""knn"": 400, ""beta"": 0}"	CB	1312	0.51758	fin_m1
+Zhuang-ABCA-1.114	rasp	"{""knn"": 400, ""beta"": 0}"	HPF	3415	0.54758	fin_m1
+Zhuang-ABCA-1.114	rasp	"{""knn"": 400, ""beta"": 0}"	Isocortex	1781	0.76867	fin_m1
+Zhuang-ABCA-1.114	rasp	"{""knn"": 400, ""beta"": 0}"	MB	5777	0.41614	fin_m1
+Zhuang-ABCA-1.114	rasp	"{""knn"": 400, ""beta"": 0}"	MY	648	0.12837	fin_m1
+Zhuang-ABCA-1.114	rasp	"{""knn"": 400, ""beta"": 0}"	P	5943	0.58708	fin_m1
+Zhuang-ABCA-1.114	rasp	"{""knn"": 400, ""beta"": 0}"	cbf	395	0.1117	fin_m1
+Zhuang-ABCA-1.114	rasp	"{""knn"": 400, ""beta"": 0}"	cm	769	0.09197	fin_m1
+Zhuang-ABCA-1.114	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	AQ	340	0.15016	fin_m1
+Zhuang-ABCA-1.114	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	CB	1312	0.74571	fin_m1
+Zhuang-ABCA-1.114	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	HPF	3415	0.89002	fin_m1
+Zhuang-ABCA-1.114	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	Isocortex	1781	0.76305	fin_m1
+Zhuang-ABCA-1.114	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	MB	5777	0.34685	fin_m1
+Zhuang-ABCA-1.114	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	MY	648	0.13179	fin_m1
+Zhuang-ABCA-1.114	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	P	5943	0.4347	fin_m1
+Zhuang-ABCA-1.114	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cbf	395	0.1095	fin_m1
+Zhuang-ABCA-1.114	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cm	769	0.09208	fin_m1
+Zhuang-ABCA-1.127	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	CB	8452	0.59696	fin_m1
+Zhuang-ABCA-1.127	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	MY	5621	0.60072	fin_m1
+Zhuang-ABCA-1.127	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	V4	629	0.50903	fin_m1
+Zhuang-ABCA-1.127	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cbf	2721	0.24864	fin_m1
+Zhuang-ABCA-1.127	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cm	364	0.09494	fin_m1
+Zhuang-ABCA-1.127	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	eps	99	0.02175	fin_m1
+Zhuang-ABCA-1.127	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	lfbs	167	0.19195	fin_m1
+Zhuang-ABCA-1.127	jspca	"{""dims"": 30}"	CB	8452	0.30483	fin_m1
+Zhuang-ABCA-1.127	jspca	"{""dims"": 30}"	MY	5621	0.3792	fin_m1
+Zhuang-ABCA-1.127	jspca	"{""dims"": 30}"	V4	629	0.471	fin_m1
+Zhuang-ABCA-1.127	jspca	"{""dims"": 30}"	cbf	2721	0.17884	fin_m1
+Zhuang-ABCA-1.127	jspca	"{""dims"": 30}"	cm	364	0.04054	fin_m1
+Zhuang-ABCA-1.127	jspca	"{""dims"": 30}"	eps	99	0.0141	fin_m1
+Zhuang-ABCA-1.127	jspca	"{""dims"": 30}"	lfbs	167	0.02491	fin_m1
+Zhuang-ABCA-1.127	lmsd	{}	CB	8452	0.58903	fin_m1
+Zhuang-ABCA-1.127	lmsd	{}	MY	5621	0.50017	fin_m1
+Zhuang-ABCA-1.127	lmsd	{}	V4	629	0.40194	fin_m1
+Zhuang-ABCA-1.127	lmsd	{}	cbf	2721	0.25006	fin_m1
+Zhuang-ABCA-1.127	lmsd	{}	cm	364	0.07314	fin_m1
+Zhuang-ABCA-1.127	lmsd	{}	eps	99	0.02638	fin_m1
+Zhuang-ABCA-1.127	lmsd	{}	lfbs	167	0.13847	fin_m1
+Zhuang-ABCA-1.127	rasp	"{""knn"": 400, ""beta"": 0}"	CB	8452	0.52284	fin_m1
+Zhuang-ABCA-1.127	rasp	"{""knn"": 400, ""beta"": 0}"	MY	5621	0.48197	fin_m1
+Zhuang-ABCA-1.127	rasp	"{""knn"": 400, ""beta"": 0}"	V4	629	0.47363	fin_m1
+Zhuang-ABCA-1.127	rasp	"{""knn"": 400, ""beta"": 0}"	cbf	2721	0.17671	fin_m1
+Zhuang-ABCA-1.127	rasp	"{""knn"": 400, ""beta"": 0}"	cm	364	0.08929	fin_m1
+Zhuang-ABCA-1.127	rasp	"{""knn"": 400, ""beta"": 0}"	eps	99	0.01573	fin_m1
+Zhuang-ABCA-1.127	rasp	"{""knn"": 400, ""beta"": 0}"	lfbs	167	0.1192	fin_m1
+Zhuang-ABCA-1.127	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	CB	8452	0.45385	fin_m1
+Zhuang-ABCA-1.127	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	MY	5621	0.69409	fin_m1
+Zhuang-ABCA-1.127	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	V4	629	0.22134	fin_m1
+Zhuang-ABCA-1.127	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cbf	2721	0.24584	fin_m1
+Zhuang-ABCA-1.127	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cm	364	0.10976	fin_m1
+Zhuang-ABCA-1.127	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	eps	99	0.02072	fin_m1
+Zhuang-ABCA-1.127	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	lfbs	167	0.03494	fin_m1
+Zhuang-ABCA-1.141	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	CB	4984	0.77403	fin_m1
+Zhuang-ABCA-1.141	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	MY	4139	0.87885	fin_m1
+Zhuang-ABCA-1.141	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cbf	763	0.12598	fin_m1
+Zhuang-ABCA-1.141	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cm	87	0.01981	fin_m1
+Zhuang-ABCA-1.141	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	eps	63	0.01435	fin_m1
+Zhuang-ABCA-1.141	jspca	"{""dims"": 30}"	CB	4984	0.50545	fin_m1
+Zhuang-ABCA-1.141	jspca	"{""dims"": 30}"	MY	4139	0.50894	fin_m1
+Zhuang-ABCA-1.141	jspca	"{""dims"": 30}"	cbf	763	0.14508	fin_m1
+Zhuang-ABCA-1.141	jspca	"{""dims"": 30}"	cm	87	0.02103	fin_m1
+Zhuang-ABCA-1.141	jspca	"{""dims"": 30}"	eps	63	0.01864	fin_m1
+Zhuang-ABCA-1.141	lmsd	{}	CB	4984	0.76501	fin_m1
+Zhuang-ABCA-1.141	lmsd	{}	MY	4139	0.54156	fin_m1
+Zhuang-ABCA-1.141	lmsd	{}	cbf	763	0.32223	fin_m1
+Zhuang-ABCA-1.141	lmsd	{}	cm	87	0.02911	fin_m1
+Zhuang-ABCA-1.141	lmsd	{}	eps	63	0.05283	fin_m1
+Zhuang-ABCA-1.141	rasp	"{""knn"": 400, ""beta"": 0}"	CB	4984	0.44476	fin_m1
+Zhuang-ABCA-1.141	rasp	"{""knn"": 400, ""beta"": 0}"	MY	4139	0.60266	fin_m1
+Zhuang-ABCA-1.141	rasp	"{""knn"": 400, ""beta"": 0}"	cbf	763	0.19773	fin_m1
+Zhuang-ABCA-1.141	rasp	"{""knn"": 400, ""beta"": 0}"	cm	87	0.02795	fin_m1
+Zhuang-ABCA-1.141	rasp	"{""knn"": 400, ""beta"": 0}"	eps	63	0.05966	fin_m1
+Zhuang-ABCA-1.141	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	CB	4984	0.52122	fin_m1
+Zhuang-ABCA-1.141	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	MY	4139	0.72662	fin_m1
+Zhuang-ABCA-1.141	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cbf	763	0.2255	fin_m1
+Zhuang-ABCA-1.141	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cm	87	0.02418	fin_m1
+Zhuang-ABCA-1.141	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	eps	63	0.0493	fin_m1
+C57BL6J-638850.08	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	CB	25009	0.53575	fin_al
+C57BL6J-638850.08	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	MY	11658	0.60462	fin_al
+C57BL6J-638850.08	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	V4	1274	0.1384	fin_al
+C57BL6J-638850.08	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	VL	1851	0.19973	fin_al
+C57BL6J-638850.08	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cbf	4877	0.25358	fin_al
+C57BL6J-638850.08	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cm	886	0.17307	fin_al
+C57BL6J-638850.08	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	eps	366	0.03172	fin_al
+C57BL6J-638850.08	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	lfbs	473	0.13173	fin_al
+C57BL6J-638850.08	jspca	"{""dims"": 30}"	CB	25009	0.32582	fin_al
+C57BL6J-638850.08	jspca	"{""dims"": 30}"	MY	11658	0.33092	fin_al
+C57BL6J-638850.08	jspca	"{""dims"": 30}"	V4	1274	0.14692	fin_al
+C57BL6J-638850.08	jspca	"{""dims"": 30}"	VL	1851	0.19694	fin_al
+C57BL6J-638850.08	jspca	"{""dims"": 30}"	cbf	4877	0.1735	fin_al
+C57BL6J-638850.08	jspca	"{""dims"": 30}"	cm	886	0.04871	fin_al
+C57BL6J-638850.08	jspca	"{""dims"": 30}"	eps	366	0.01806	fin_al
+C57BL6J-638850.08	jspca	"{""dims"": 30}"	lfbs	473	0.05311	fin_al
+C57BL6J-638850.08	lmsd	{}	CB	25009	0.3258	fin_al
+C57BL6J-638850.08	lmsd	{}	MY	11658	0.50213	fin_al
+C57BL6J-638850.08	lmsd	{}	V4	1274	0.14002	fin_al
+C57BL6J-638850.08	lmsd	{}	VL	1851	0.20602	fin_al
+C57BL6J-638850.08	lmsd	{}	cbf	4877	0.24273	fin_al
+C57BL6J-638850.08	lmsd	{}	cm	886	0.1786	fin_al
+C57BL6J-638850.08	lmsd	{}	eps	366	0.0517	fin_al
+C57BL6J-638850.08	lmsd	{}	lfbs	473	0.07576	fin_al
+C57BL6J-638850.08	rasp	"{""knn"": 400, ""beta"": 0}"	CB	25009	0.5294	fin_al
+C57BL6J-638850.08	rasp	"{""knn"": 400, ""beta"": 0}"	MY	11658	0.51475	fin_al
+C57BL6J-638850.08	rasp	"{""knn"": 400, ""beta"": 0}"	V4	1274	0.13292	fin_al
+C57BL6J-638850.08	rasp	"{""knn"": 400, ""beta"": 0}"	VL	1851	0.27259	fin_al
+C57BL6J-638850.08	rasp	"{""knn"": 400, ""beta"": 0}"	cbf	4877	0.30127	fin_al
+C57BL6J-638850.08	rasp	"{""knn"": 400, ""beta"": 0}"	cm	886	0.07675	fin_al
+C57BL6J-638850.08	rasp	"{""knn"": 400, ""beta"": 0}"	eps	366	0.05028	fin_al
+C57BL6J-638850.08	rasp	"{""knn"": 400, ""beta"": 0}"	lfbs	473	0.1046	fin_al
+C57BL6J-638850.08	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	CB	25009	0.36029	fin_al
+C57BL6J-638850.08	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	MY	11658	0.48606	fin_al
+C57BL6J-638850.08	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	V4	1274	0.12312	fin_al
+C57BL6J-638850.08	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	VL	1851	0.12091	fin_al
+C57BL6J-638850.08	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cbf	4877	0.22233	fin_al
+C57BL6J-638850.08	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cm	886	0.13888	fin_al
+C57BL6J-638850.08	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	eps	366	0.05077	fin_al
+C57BL6J-638850.08	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	lfbs	473	0.06561	fin_al
+C57BL6J-638850.14	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	CB	63506	0.40225	fin_al
+C57BL6J-638850.14	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	MY	14352	0.60945	fin_al
+C57BL6J-638850.14	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	P	2399	0.10116	fin_al
+C57BL6J-638850.14	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	V4	968	0.48787	fin_al
+C57BL6J-638850.14	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cbf	7056	0.1296	fin_al
+C57BL6J-638850.14	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cm	1307	0.05557	fin_al
+C57BL6J-638850.14	jspca	"{""dims"": 30}"	CB	63506	0.53029	fin_al
+C57BL6J-638850.14	jspca	"{""dims"": 30}"	MY	14352	0.36819	fin_al
+C57BL6J-638850.14	jspca	"{""dims"": 30}"	P	2399	0.14432	fin_al
+C57BL6J-638850.14	jspca	"{""dims"": 30}"	V4	968	0.0456	fin_al
+C57BL6J-638850.14	jspca	"{""dims"": 30}"	cbf	7056	0.15969	fin_al
+C57BL6J-638850.14	jspca	"{""dims"": 30}"	cm	1307	0.05346	fin_al
+C57BL6J-638850.14	lmsd	{}	CB	63506	0.38893	fin_al
+C57BL6J-638850.14	lmsd	{}	MY	14352	0.62241	fin_al
+C57BL6J-638850.14	lmsd	{}	P	2399	0.45604	fin_al
+C57BL6J-638850.14	lmsd	{}	V4	968	0.18971	fin_al
+C57BL6J-638850.14	lmsd	{}	cbf	7056	0.15128	fin_al
+C57BL6J-638850.14	lmsd	{}	cm	1307	0.06247	fin_al
+C57BL6J-638850.14	rasp	"{""knn"": 400, ""beta"": 0}"	CB	63506	0.55358	fin_al
+C57BL6J-638850.14	rasp	"{""knn"": 400, ""beta"": 0}"	MY	14352	0.62504	fin_al
+C57BL6J-638850.14	rasp	"{""knn"": 400, ""beta"": 0}"	P	2399	0.32675	fin_al
+C57BL6J-638850.14	rasp	"{""knn"": 400, ""beta"": 0}"	V4	968	0.1221	fin_al
+C57BL6J-638850.14	rasp	"{""knn"": 400, ""beta"": 0}"	cbf	7056	0.11208	fin_al
+C57BL6J-638850.14	rasp	"{""knn"": 400, ""beta"": 0}"	cm	1307	0.07278	fin_al
+C57BL6J-638850.14	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	CB	63506	0.48879	fin_al
+C57BL6J-638850.14	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	MY	14352	0.50445	fin_al
+C57BL6J-638850.14	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	P	2399	0.10976	fin_al
+C57BL6J-638850.14	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	V4	968	0.03703	fin_al
+C57BL6J-638850.14	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cbf	7056	0.12871	fin_al
+C57BL6J-638850.14	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cm	1307	0.05617	fin_al
+C57BL6J-638850.24	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	HPF	19323	0.76171	fin_al
+C57BL6J-638850.24	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	Isocortex	4269	0.8653	fin_al
+C57BL6J-638850.24	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	MB	18930	0.43685	fin_al
+C57BL6J-638850.24	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	MY	844	0.15826	fin_al
+C57BL6J-638850.24	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	P	12316	0.59276	fin_al
+C57BL6J-638850.24	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cbf	1065	0.09088	fin_al
+C57BL6J-638850.24	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cm	2568	0.15935	fin_al
+C57BL6J-638850.24	jspca	"{""dims"": 30}"	HPF	19323	0.54558	fin_al
+C57BL6J-638850.24	jspca	"{""dims"": 30}"	Isocortex	4269	0.35574	fin_al
+C57BL6J-638850.24	jspca	"{""dims"": 30}"	MB	18930	0.28973	fin_al
+C57BL6J-638850.24	jspca	"{""dims"": 30}"	MY	844	0.11917	fin_al
+C57BL6J-638850.24	jspca	"{""dims"": 30}"	P	12316	0.29707	fin_al
+C57BL6J-638850.24	jspca	"{""dims"": 30}"	cbf	1065	0.04123	fin_al
+C57BL6J-638850.24	jspca	"{""dims"": 30}"	cm	2568	0.0798	fin_al
+C57BL6J-638850.24	lmsd	{}	HPF	19323	0.67619	fin_al
+C57BL6J-638850.24	lmsd	{}	Isocortex	4269	0.65095	fin_al
+C57BL6J-638850.24	lmsd	{}	MB	18930	0.48252	fin_al
+C57BL6J-638850.24	lmsd	{}	MY	844	0.08934	fin_al
+C57BL6J-638850.24	lmsd	{}	P	12316	0.39221	fin_al
+C57BL6J-638850.24	lmsd	{}	cbf	1065	0.07982	fin_al
+C57BL6J-638850.24	lmsd	{}	cm	2568	0.13072	fin_al
+C57BL6J-638850.24	rasp	"{""knn"": 400, ""beta"": 0}"	HPF	19323	0.44033	fin_al
+C57BL6J-638850.24	rasp	"{""knn"": 400, ""beta"": 0}"	Isocortex	4269	0.2405	fin_al
+C57BL6J-638850.24	rasp	"{""knn"": 400, ""beta"": 0}"	MB	18930	0.70265	fin_al
+C57BL6J-638850.24	rasp	"{""knn"": 400, ""beta"": 0}"	MY	844	0.23005	fin_al
+C57BL6J-638850.24	rasp	"{""knn"": 400, ""beta"": 0}"	P	12316	0.38554	fin_al
+C57BL6J-638850.24	rasp	"{""knn"": 400, ""beta"": 0}"	cbf	1065	0.13948	fin_al
+C57BL6J-638850.24	rasp	"{""knn"": 400, ""beta"": 0}"	cm	2568	0.15277	fin_al
+C57BL6J-638850.24	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	HPF	19323	0.66012	fin_al
+C57BL6J-638850.24	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	Isocortex	4269	0.84445	fin_al
+C57BL6J-638850.24	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	MB	18930	0.54351	fin_al
+C57BL6J-638850.24	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	MY	844	0.11467	fin_al
+C57BL6J-638850.24	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	P	12316	0.43617	fin_al
+C57BL6J-638850.24	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cbf	1065	0.09629	fin_al
+C57BL6J-638850.24	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cm	2568	0.13217	fin_al
+C57BL6J-638850.30	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	CTXsp	973	0.12466	fin_al
+C57BL6J-638850.30	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	HPF	27226	0.32152	fin_al
+C57BL6J-638850.30	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	Isocortex	25411	0.4469	fin_al
+C57BL6J-638850.30	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	MB	22949	0.50035	fin_al
+C57BL6J-638850.30	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	OLF	3239	0.3429	fin_al
+C57BL6J-638850.30	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	TH	1303	0.09355	fin_al
+C57BL6J-638850.30	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cm	520	0.0517	fin_al
+C57BL6J-638850.30	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	lfbs	3205	0.13414	fin_al
+C57BL6J-638850.30	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	mfbs	1262	0.06641	fin_al
+C57BL6J-638850.30	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	scwm	770	0.04049	fin_al
+C57BL6J-638850.30	jspca	"{""dims"": 30}"	CTXsp	973	0.03988	fin_al
+C57BL6J-638850.30	jspca	"{""dims"": 30}"	HPF	27226	0.22727	fin_al
+C57BL6J-638850.30	jspca	"{""dims"": 30}"	Isocortex	25411	0.38884	fin_al
+C57BL6J-638850.30	jspca	"{""dims"": 30}"	MB	22949	0.36864	fin_al
+C57BL6J-638850.30	jspca	"{""dims"": 30}"	OLF	3239	0.09022	fin_al
+C57BL6J-638850.30	jspca	"{""dims"": 30}"	TH	1303	0.07786	fin_al
+C57BL6J-638850.30	jspca	"{""dims"": 30}"	cm	520	0.0509	fin_al
+C57BL6J-638850.30	jspca	"{""dims"": 30}"	lfbs	3205	0.10998	fin_al
+C57BL6J-638850.30	jspca	"{""dims"": 30}"	mfbs	1262	0.04689	fin_al
+C57BL6J-638850.30	jspca	"{""dims"": 30}"	scwm	770	0.03083	fin_al
+C57BL6J-638850.30	lmsd	{}	CTXsp	973	0.08119	fin_al
+C57BL6J-638850.30	lmsd	{}	HPF	27226	0.30755	fin_al
+C57BL6J-638850.30	lmsd	{}	Isocortex	25411	0.44492	fin_al
+C57BL6J-638850.30	lmsd	{}	MB	22949	0.51921	fin_al
+C57BL6J-638850.30	lmsd	{}	OLF	3239	0.33219	fin_al
+C57BL6J-638850.30	lmsd	{}	TH	1303	0.08971	fin_al
+C57BL6J-638850.30	lmsd	{}	cm	520	0.05246	fin_al
+C57BL6J-638850.30	lmsd	{}	lfbs	3205	0.13707	fin_al
+C57BL6J-638850.30	lmsd	{}	mfbs	1262	0.07803	fin_al
+C57BL6J-638850.30	lmsd	{}	scwm	770	0.04834	fin_al
+C57BL6J-638850.30	rasp	"{""knn"": 400, ""beta"": 0}"	CTXsp	973	0.05467	fin_al
+C57BL6J-638850.30	rasp	"{""knn"": 400, ""beta"": 0}"	HPF	27226	0.28094	fin_al
+C57BL6J-638850.30	rasp	"{""knn"": 400, ""beta"": 0}"	Isocortex	25411	0.43371	fin_al
+C57BL6J-638850.30	rasp	"{""knn"": 400, ""beta"": 0}"	MB	22949	0.87425	fin_al
+C57BL6J-638850.30	rasp	"{""knn"": 400, ""beta"": 0}"	OLF	3239	0.1821	fin_al
+C57BL6J-638850.30	rasp	"{""knn"": 400, ""beta"": 0}"	TH	1303	0.04755	fin_al
+C57BL6J-638850.30	rasp	"{""knn"": 400, ""beta"": 0}"	cm	520	0.03033	fin_al
+C57BL6J-638850.30	rasp	"{""knn"": 400, ""beta"": 0}"	lfbs	3205	0.27364	fin_al
+C57BL6J-638850.30	rasp	"{""knn"": 400, ""beta"": 0}"	mfbs	1262	0.11502	fin_al
+C57BL6J-638850.30	rasp	"{""knn"": 400, ""beta"": 0}"	scwm	770	0.08646	fin_al
+C57BL6J-638850.30	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	CTXsp	973	0.1544	fin_al
+C57BL6J-638850.30	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	HPF	27226	0.4535	fin_al
+C57BL6J-638850.30	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	Isocortex	25411	0.33899	fin_al
+C57BL6J-638850.30	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	MB	22949	0.48783	fin_al
+C57BL6J-638850.30	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	OLF	3239	0.27815	fin_al
+C57BL6J-638850.30	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	TH	1303	0.09004	fin_al
+C57BL6J-638850.30	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cm	520	0.04489	fin_al
+C57BL6J-638850.30	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	lfbs	3205	0.13523	fin_al
+C57BL6J-638850.30	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	mfbs	1262	0.05309	fin_al
+C57BL6J-638850.30	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	scwm	770	0.05645	fin_al
+C57BL6J-638850.36	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	CTXsp	6833	0.37018	fin_al
+C57BL6J-638850.36	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	HPF	12879	0.50524	fin_al
+C57BL6J-638850.36	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	HY	15458	0.58896	fin_al
+C57BL6J-638850.36	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	Isocortex	31932	0.45261	fin_al
+C57BL6J-638850.36	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	MB	4606	0.42184	fin_al
+C57BL6J-638850.36	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	OLF	4420	0.22856	fin_al
+C57BL6J-638850.36	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	STR	6899	0.25061	fin_al
+C57BL6J-638850.36	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	TH	13725	0.51911	fin_al
+C57BL6J-638850.36	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	V3	966	0.04419	fin_al
+C57BL6J-638850.36	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	VL	1748	0.2006	fin_al
+C57BL6J-638850.36	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cm	1288	0.06649	fin_al
+C57BL6J-638850.36	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	lfbs	5561	0.2598	fin_al
+C57BL6J-638850.36	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	mfbs	4433	0.20226	fin_al
+C57BL6J-638850.36	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	scwm	1085	0.04368	fin_al
+C57BL6J-638850.36	jspca	"{""dims"": 30}"	CTXsp	6833	0.2643	fin_al
+C57BL6J-638850.36	jspca	"{""dims"": 30}"	HPF	12879	0.29514	fin_al
+C57BL6J-638850.36	jspca	"{""dims"": 30}"	HY	15458	0.44095	fin_al
+C57BL6J-638850.36	jspca	"{""dims"": 30}"	Isocortex	31932	0.60141	fin_al
+C57BL6J-638850.36	jspca	"{""dims"": 30}"	MB	4606	0.26795	fin_al
+C57BL6J-638850.36	jspca	"{""dims"": 30}"	OLF	4420	0.22545	fin_al
+C57BL6J-638850.36	jspca	"{""dims"": 30}"	STR	6899	0.14129	fin_al
+C57BL6J-638850.36	jspca	"{""dims"": 30}"	TH	13725	0.39493	fin_al
+C57BL6J-638850.36	jspca	"{""dims"": 30}"	V3	966	0.13038	fin_al
+C57BL6J-638850.36	jspca	"{""dims"": 30}"	VL	1748	0.20877	fin_al
+C57BL6J-638850.36	jspca	"{""dims"": 30}"	cm	1288	0.06592	fin_al
+C57BL6J-638850.36	jspca	"{""dims"": 30}"	lfbs	5561	0.22243	fin_al
+C57BL6J-638850.36	jspca	"{""dims"": 30}"	mfbs	4433	0.16442	fin_al
+C57BL6J-638850.36	jspca	"{""dims"": 30}"	scwm	1085	0.05838	fin_al
+C57BL6J-638850.36	lmsd	{}	CTXsp	6833	0.37081	fin_al
+C57BL6J-638850.36	lmsd	{}	HPF	12879	0.58658	fin_al
+C57BL6J-638850.36	lmsd	{}	HY	15458	0.63648	fin_al
+C57BL6J-638850.36	lmsd	{}	Isocortex	31932	0.33813	fin_al
+C57BL6J-638850.36	lmsd	{}	MB	4606	0.4204	fin_al
+C57BL6J-638850.36	lmsd	{}	OLF	4420	0.22005	fin_al
+C57BL6J-638850.36	lmsd	{}	STR	6899	0.56008	fin_al
+C57BL6J-638850.36	lmsd	{}	TH	13725	0.53366	fin_al
+C57BL6J-638850.36	lmsd	{}	V3	966	0.0442	fin_al
+C57BL6J-638850.36	lmsd	{}	VL	1748	0.13492	fin_al
+C57BL6J-638850.36	lmsd	{}	cm	1288	0.14033	fin_al
+C57BL6J-638850.36	lmsd	{}	lfbs	5561	0.30304	fin_al
+C57BL6J-638850.36	lmsd	{}	mfbs	4433	0.16868	fin_al
+C57BL6J-638850.36	lmsd	{}	scwm	1085	0.09273	fin_al
+C57BL6J-638850.36	rasp	"{""knn"": 400, ""beta"": 0}"	CTXsp	6833	0.3223	fin_al
+C57BL6J-638850.36	rasp	"{""knn"": 400, ""beta"": 0}"	HPF	12879	0.44126	fin_al
+C57BL6J-638850.36	rasp	"{""knn"": 400, ""beta"": 0}"	HY	15458	0.56425	fin_al
+C57BL6J-638850.36	rasp	"{""knn"": 400, ""beta"": 0}"	Isocortex	31932	0.51509	fin_al
+C57BL6J-638850.36	rasp	"{""knn"": 400, ""beta"": 0}"	MB	4606	0.27815	fin_al
+C57BL6J-638850.36	rasp	"{""knn"": 400, ""beta"": 0}"	OLF	4420	0.30388	fin_al
+C57BL6J-638850.36	rasp	"{""knn"": 400, ""beta"": 0}"	STR	6899	0.17871	fin_al
+C57BL6J-638850.36	rasp	"{""knn"": 400, ""beta"": 0}"	TH	13725	0.37792	fin_al
+C57BL6J-638850.36	rasp	"{""knn"": 400, ""beta"": 0}"	V3	966	0.03665	fin_al
+C57BL6J-638850.36	rasp	"{""knn"": 400, ""beta"": 0}"	VL	1748	0.22309	fin_al
+C57BL6J-638850.36	rasp	"{""knn"": 400, ""beta"": 0}"	cm	1288	0.07308	fin_al
+C57BL6J-638850.36	rasp	"{""knn"": 400, ""beta"": 0}"	lfbs	5561	0.26708	fin_al
+C57BL6J-638850.36	rasp	"{""knn"": 400, ""beta"": 0}"	mfbs	4433	0.168	fin_al
+C57BL6J-638850.36	rasp	"{""knn"": 400, ""beta"": 0}"	scwm	1085	0.05291	fin_al
+C57BL6J-638850.36	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	CTXsp	6833	0.32104	fin_al
+C57BL6J-638850.36	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	HPF	12879	0.46539	fin_al
+C57BL6J-638850.36	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	HY	15458	0.70182	fin_al
+C57BL6J-638850.36	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	Isocortex	31932	0.34539	fin_al
+C57BL6J-638850.36	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	MB	4606	0.66364	fin_al
+C57BL6J-638850.36	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	OLF	4420	0.53232	fin_al
+C57BL6J-638850.36	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	STR	6899	0.39692	fin_al
+C57BL6J-638850.36	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	TH	13725	0.442	fin_al
+C57BL6J-638850.36	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	V3	966	0.08024	fin_al
+C57BL6J-638850.36	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	VL	1748	0.16447	fin_al
+C57BL6J-638850.36	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cm	1288	0.13664	fin_al
+C57BL6J-638850.36	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	lfbs	5561	0.14832	fin_al
+C57BL6J-638850.36	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	mfbs	4433	0.12306	fin_al
+C57BL6J-638850.36	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	scwm	1085	0.09865	fin_al
+C57BL6J-638850.43	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	CTXsp	1844	0.22821	fin_al
+C57BL6J-638850.43	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	HPF	4371	0.65099	fin_al
+C57BL6J-638850.43	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	HY	8664	0.71212	fin_al
+C57BL6J-638850.43	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	Isocortex	34090	0.49208	fin_al
+C57BL6J-638850.43	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	OLF	4765	0.41504	fin_al
+C57BL6J-638850.43	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	PAL	5067	0.43774	fin_al
+C57BL6J-638850.43	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	STR	12990	0.68302	fin_al
+C57BL6J-638850.43	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	TH	12591	0.61054	fin_al
+C57BL6J-638850.43	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	V3	614	0.09977	fin_al
+C57BL6J-638850.43	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	VL	1953	0.35919	fin_al
+C57BL6J-638850.43	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	lfbs	5214	0.15035	fin_al
+C57BL6J-638850.43	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	mfbs	4345	0.35965	fin_al
+C57BL6J-638850.43	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	scwm	1121	0.05358	fin_al
+C57BL6J-638850.43	jspca	"{""dims"": 30}"	CTXsp	1844	0.06551	fin_al
+C57BL6J-638850.43	jspca	"{""dims"": 30}"	HPF	4371	0.12078	fin_al
+C57BL6J-638850.43	jspca	"{""dims"": 30}"	HY	8664	0.48023	fin_al
+C57BL6J-638850.43	jspca	"{""dims"": 30}"	Isocortex	34090	0.43373	fin_al
+C57BL6J-638850.43	jspca	"{""dims"": 30}"	OLF	4765	0.35648	fin_al
+C57BL6J-638850.43	jspca	"{""dims"": 30}"	PAL	5067	0.10787	fin_al
+C57BL6J-638850.43	jspca	"{""dims"": 30}"	STR	12990	0.63878	fin_al
+C57BL6J-638850.43	jspca	"{""dims"": 30}"	TH	12591	0.50059	fin_al
+C57BL6J-638850.43	jspca	"{""dims"": 30}"	V3	614	0.08054	fin_al
+C57BL6J-638850.43	jspca	"{""dims"": 30}"	VL	1953	0.38566	fin_al
+C57BL6J-638850.43	jspca	"{""dims"": 30}"	lfbs	5214	0.21579	fin_al
+C57BL6J-638850.43	jspca	"{""dims"": 30}"	mfbs	4345	0.19464	fin_al
+C57BL6J-638850.43	jspca	"{""dims"": 30}"	scwm	1121	0.04672	fin_al
+C57BL6J-638850.43	lmsd	{}	CTXsp	1844	0.14241	fin_al
+C57BL6J-638850.43	lmsd	{}	HPF	4371	0.61079	fin_al
+C57BL6J-638850.43	lmsd	{}	HY	8664	0.71669	fin_al
+C57BL6J-638850.43	lmsd	{}	Isocortex	34090	0.29989	fin_al
+C57BL6J-638850.43	lmsd	{}	OLF	4765	0.45401	fin_al
+C57BL6J-638850.43	lmsd	{}	PAL	5067	0.42049	fin_al
+C57BL6J-638850.43	lmsd	{}	STR	12990	0.70556	fin_al
+C57BL6J-638850.43	lmsd	{}	TH	12591	0.61941	fin_al
+C57BL6J-638850.43	lmsd	{}	V3	614	0.03132	fin_al
+C57BL6J-638850.43	lmsd	{}	VL	1953	0.16284	fin_al
+C57BL6J-638850.43	lmsd	{}	lfbs	5214	0.20746	fin_al
+C57BL6J-638850.43	lmsd	{}	mfbs	4345	0.30413	fin_al
+C57BL6J-638850.43	lmsd	{}	scwm	1121	0.05255	fin_al
+C57BL6J-638850.43	rasp	"{""knn"": 400, ""beta"": 0}"	CTXsp	1844	0.08908	fin_al
+C57BL6J-638850.43	rasp	"{""knn"": 400, ""beta"": 0}"	HPF	4371	0.25664	fin_al
+C57BL6J-638850.43	rasp	"{""knn"": 400, ""beta"": 0}"	HY	8664	0.54319	fin_al
+C57BL6J-638850.43	rasp	"{""knn"": 400, ""beta"": 0}"	Isocortex	34090	0.59004	fin_al
+C57BL6J-638850.43	rasp	"{""knn"": 400, ""beta"": 0}"	OLF	4765	0.44906	fin_al
+C57BL6J-638850.43	rasp	"{""knn"": 400, ""beta"": 0}"	PAL	5067	0.2273	fin_al
+C57BL6J-638850.43	rasp	"{""knn"": 400, ""beta"": 0}"	STR	12990	0.63718	fin_al
+C57BL6J-638850.43	rasp	"{""knn"": 400, ""beta"": 0}"	TH	12591	0.3204	fin_al
+C57BL6J-638850.43	rasp	"{""knn"": 400, ""beta"": 0}"	V3	614	0.06241	fin_al
+C57BL6J-638850.43	rasp	"{""knn"": 400, ""beta"": 0}"	VL	1953	0.46616	fin_al
+C57BL6J-638850.43	rasp	"{""knn"": 400, ""beta"": 0}"	lfbs	5214	0.23553	fin_al
+C57BL6J-638850.43	rasp	"{""knn"": 400, ""beta"": 0}"	mfbs	4345	0.20578	fin_al
+C57BL6J-638850.43	rasp	"{""knn"": 400, ""beta"": 0}"	scwm	1121	0.03937	fin_al
+C57BL6J-638850.43	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	CTXsp	1844	0.16072	fin_al
+C57BL6J-638850.43	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	HPF	4371	0.65723	fin_al
+C57BL6J-638850.43	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	HY	8664	0.79846	fin_al
+C57BL6J-638850.43	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	Isocortex	34090	0.25406	fin_al
+C57BL6J-638850.43	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	OLF	4765	0.43583	fin_al
+C57BL6J-638850.43	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	PAL	5067	0.27691	fin_al
+C57BL6J-638850.43	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	STR	12990	0.68144	fin_al
+C57BL6J-638850.43	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	TH	12591	0.55869	fin_al
+C57BL6J-638850.43	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	V3	614	0.13263	fin_al
+C57BL6J-638850.43	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	VL	1953	0.18414	fin_al
+C57BL6J-638850.43	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	lfbs	5214	0.15497	fin_al
+C57BL6J-638850.43	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	mfbs	4345	0.36967	fin_al
+C57BL6J-638850.43	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	scwm	1121	0.10448	fin_al
+C57BL6J-638850.49	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	CTXsp	821	0.10462	fin_al
+C57BL6J-638850.49	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	HY	2028	0.14982	fin_al
+C57BL6J-638850.49	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	Isocortex	32757	0.46325	fin_al
+C57BL6J-638850.49	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	OLF	4223	0.31216	fin_al
+C57BL6J-638850.49	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	PAL	7580	0.50871	fin_al
+C57BL6J-638850.49	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	STR	44557	0.52587	fin_al
+C57BL6J-638850.49	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	VL	745	0.08367	fin_al
+C57BL6J-638850.49	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cm	561	0.05025	fin_al
+C57BL6J-638850.49	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	lfbs	3110	0.58469	fin_al
+C57BL6J-638850.49	jspca	"{""dims"": 30}"	CTXsp	821	0.02823	fin_al
+C57BL6J-638850.49	jspca	"{""dims"": 30}"	HY	2028	0.07822	fin_al
+C57BL6J-638850.49	jspca	"{""dims"": 30}"	Isocortex	32757	0.40078	fin_al
+C57BL6J-638850.49	jspca	"{""dims"": 30}"	OLF	4223	0.1146	fin_al
+C57BL6J-638850.49	jspca	"{""dims"": 30}"	PAL	7580	0.22657	fin_al
+C57BL6J-638850.49	jspca	"{""dims"": 30}"	STR	44557	0.46637	fin_al
+C57BL6J-638850.49	jspca	"{""dims"": 30}"	VL	745	0.12965	fin_al
+C57BL6J-638850.49	jspca	"{""dims"": 30}"	cm	561	0.03422	fin_al
+C57BL6J-638850.49	jspca	"{""dims"": 30}"	lfbs	3110	0.16797	fin_al
+C57BL6J-638850.49	lmsd	{}	CTXsp	821	0.10936	fin_al
+C57BL6J-638850.49	lmsd	{}	HY	2028	0.17122	fin_al
+C57BL6J-638850.49	lmsd	{}	Isocortex	32757	0.45618	fin_al
+C57BL6J-638850.49	lmsd	{}	OLF	4223	0.2936	fin_al
+C57BL6J-638850.49	lmsd	{}	PAL	7580	0.51949	fin_al
+C57BL6J-638850.49	lmsd	{}	STR	44557	0.54697	fin_al
+C57BL6J-638850.49	lmsd	{}	VL	745	0.0729	fin_al
+C57BL6J-638850.49	lmsd	{}	cm	561	0.02601	fin_al
+C57BL6J-638850.49	lmsd	{}	lfbs	3110	0.6088	fin_al
+C57BL6J-638850.49	rasp	"{""knn"": 400, ""beta"": 0}"	CTXsp	821	0.08041	fin_al
+C57BL6J-638850.49	rasp	"{""knn"": 400, ""beta"": 0}"	HY	2028	0.20733	fin_al
+C57BL6J-638850.49	rasp	"{""knn"": 400, ""beta"": 0}"	Isocortex	32757	0.44067	fin_al
+C57BL6J-638850.49	rasp	"{""knn"": 400, ""beta"": 0}"	OLF	4223	0.55357	fin_al
+C57BL6J-638850.49	rasp	"{""knn"": 400, ""beta"": 0}"	PAL	7580	0.44753	fin_al
+C57BL6J-638850.49	rasp	"{""knn"": 400, ""beta"": 0}"	STR	44557	0.53017	fin_al
+C57BL6J-638850.49	rasp	"{""knn"": 400, ""beta"": 0}"	VL	745	0.01769	fin_al
+C57BL6J-638850.49	rasp	"{""knn"": 400, ""beta"": 0}"	cm	561	0.023	fin_al
+C57BL6J-638850.49	rasp	"{""knn"": 400, ""beta"": 0}"	lfbs	3110	0.39046	fin_al
+C57BL6J-638850.49	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	CTXsp	821	0.09642	fin_al
+C57BL6J-638850.49	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	HY	2028	0.1974	fin_al
+C57BL6J-638850.49	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	Isocortex	32757	0.32152	fin_al
+C57BL6J-638850.49	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	OLF	4223	0.39157	fin_al
+C57BL6J-638850.49	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	PAL	7580	0.42226	fin_al
+C57BL6J-638850.49	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	STR	44557	0.4864	fin_al
+C57BL6J-638850.49	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	VL	745	0.02294	fin_al
+C57BL6J-638850.49	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cm	561	0.04341	fin_al
+C57BL6J-638850.49	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	lfbs	3110	0.11532	fin_al
+C57BL6J-638850.56	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	Isocortex	38051	0.55169	fin_al
+C57BL6J-638850.56	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	OLF	16310	0.6487	fin_al
+C57BL6J-638850.56	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	cm	871	0.07031	fin_al
+C57BL6J-638850.56	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	lfbs	673	0.02946	fin_al
+C57BL6J-638850.56	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	scwm	359	0.01571	fin_al
+C57BL6J-638850.56	jspca	"{""dims"": 30}"	Isocortex	38051	0.27288	fin_al
+C57BL6J-638850.56	jspca	"{""dims"": 30}"	OLF	16310	0.19656	fin_al
+C57BL6J-638850.56	jspca	"{""dims"": 30}"	cm	871	0.03545	fin_al
+C57BL6J-638850.56	jspca	"{""dims"": 30}"	lfbs	673	0.02711	fin_al
+C57BL6J-638850.56	jspca	"{""dims"": 30}"	scwm	359	0.0139	fin_al
+C57BL6J-638850.56	lmsd	{}	Isocortex	38051	0.52218	fin_al
+C57BL6J-638850.56	lmsd	{}	OLF	16310	0.45489	fin_al
+C57BL6J-638850.56	lmsd	{}	cm	871	0.11905	fin_al
+C57BL6J-638850.56	lmsd	{}	lfbs	673	0.03103	fin_al
+C57BL6J-638850.56	lmsd	{}	scwm	359	0.01655	fin_al
+C57BL6J-638850.56	rasp	"{""knn"": 400, ""beta"": 0}"	Isocortex	38051	0.48578	fin_al
+C57BL6J-638850.56	rasp	"{""knn"": 400, ""beta"": 0}"	OLF	16310	0.49405	fin_al
+C57BL6J-638850.56	rasp	"{""knn"": 400, ""beta"": 0}"	cm	871	0.15325	fin_al
+C57BL6J-638850.56	rasp	"{""knn"": 400, ""beta"": 0}"	lfbs	673	0.02988	fin_al
+C57BL6J-638850.56	rasp	"{""knn"": 400, ""beta"": 0}"	scwm	359	0.01611	fin_al
+C57BL6J-638850.56	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	Isocortex	38051	0.45798	fin_al
+C57BL6J-638850.56	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	OLF	16310	0.51265	fin_al
+C57BL6J-638850.56	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	cm	871	0.0812	fin_al
+C57BL6J-638850.56	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	lfbs	673	0.03469	fin_al
+C57BL6J-638850.56	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	scwm	359	0.0185	fin_al
