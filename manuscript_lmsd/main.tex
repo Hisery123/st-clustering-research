@@ -7,6 +7,7 @@
 \usepackage{algorithm}
 \usepackage{algpseudocode}
 \usepackage[numbers,sort&compress,square]{natbib}
+\usepackage{xcolor}
 \usepackage[colorlinks=true,linkcolor=black,citecolor=blue!50!black,urlcolor=blue!50!black]{hyperref}
 \usepackage{setspace}
 \usepackage{xurl}
@@ -22,6 +23,7 @@
 \captionsetup[table]{name=表}
 \newcommand{\RR}{\mathbb{R}}
 \newcommand{\EE}{\mathbb{E}}
+\makeatletter\newcommand{\tabin}[1]{\@@input #1 }\makeatother
 \graphicspath{{figures/}}
 \title{\textbf{LMSD：面向百万细胞空间转录组的\\免训练多尺度地标图空间分区方法}\\[0.6em]
 \large LMSD: training-free landmark multi-scale domains for spatial transcriptomics with millions of cells}

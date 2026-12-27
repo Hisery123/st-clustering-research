@@ -1,0 +1,203 @@
+\section{实验设置}
+
+\subsection{数据}
+
+实验使用五只成年小鼠的脑 MERFISH 数据（表~\ref{tab:data}），均来自 Allen 脑细胞图谱的公开资源。Zhuang-ABCA-1 至 4 由同一实验室测得，含 1122 个基因\cite{zhang2023}；C57BL6J-638850 由艾伦研究所测得，含 500 个基因\cite{yao2023}。每个细胞已配准到 Allen 小鼠脑通用坐标框架（CCFv3）\cite{ccf}，以其中的大区（division）和细分区（substructure）作为参考分区。只保留总计数不低于 10 的细胞。
+
+五只小鼠按用途分为三组。4 号鼠用于设计方法和为全部方法选择参数；2、3 号鼠用于方法对照和消融；1 号鼠和艾伦小鼠用于最终确认，在方法、参数、切片选取规则和判定标准确定以后才读取表达数据。2、3 号鼠曾用于检验 LMSD 的早期版本，因此只有最后一组可视为全新的检验。确认组的切片只依据细胞数和大区数选取：先筛出有标注细胞不少于 8000 个、占比不低于 0.5\% 的大区不少于 5 个的切片，再按顺序等间隔取 8 张。
+
+\begin{table}[t]
+\centering\small
+\caption{实验数据。计数为每个细胞的总转录本数中位数。切片来自同一动物，不作为独立生物学重复。}\label{tab:data}
+\begin{tabular}{llcccc}
+\toprule
+用途 & 数据 & 切片数 & 单张细胞数（万） & 基因数 & 计数\\
+\midrule
+开发与调参 & Zhuang-ABCA-4（4 号鼠） & 3 & 3.2--8.0 & 1122 & 210\\
+对照与消融 & Zhuang-ABCA-2（2 号鼠） & 10 & 1.0--3.3 & 1122 & 190\\
+ & Zhuang-ABCA-3（3 号鼠） & 8 & 2.2--11.6 & 1122 & 262\\
+最终确认 & Zhuang-ABCA-1（1 号鼠） & 8 & 1.1--2.8 & 1122 & 197\\
+ & C57BL6J-638850（艾伦小鼠） & 8 & 4.7--11.6 & 500 & 575\\
+规模实验 & 3 号鼠全部 22 张切片及其子集 & 3--22 & 14.7--156.7（合计） & 1122 & 262\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{对比方法与参数选择}
+
+对比方法为四种免训练方法 BANKSY\cite{banksy}、RASP\cite{rasp}、jsPCA\cite{jspca} 和 SpatialLeiden\cite{spatialleiden}，均调用作者发布的代码。为使它们能在单细胞分辨率数据上运行，仅作了数值等价或对其有利的修改：jsPCA 的稠密图运算改为等价的稀疏运算；BANKSY 的分辨率搜索由固定步长改为二分，以得到指定的区域数。
+
+每种方法在 4 号鼠上比较默认参数和若干候选配置，以大区 ARI 与细分区 NMI 之和的切片均值选定一组，下文称为“调参”配置：BANKSY 取 $\lambda=0.95$、几何近邻数 50；RASP 取平滑近邻数 400、$\beta=0$；jsPCA 取 30 维；SpatialLeiden 取空间层权重 4、空间近邻数 30。其中 RASP 的选定值位于搜索范围的边界。LMSD 在开发数据上比较过的变体多于对比方法，所以开发数据上的分数不作为比较依据。对照组同时报告默认和调参配置；SpatialLeiden 计算量较大，在确认组只运行调参配置。
+
+\subsection{评价指标与判定标准}
+
+大区层面，区域数取该切片中占比不低于 0.5\% 的大区数量，用调整兰德指数（ARI）\cite{hubert}度量；细分区层面，区域数统一为 25，用归一化互信息（NMI）度量。未归属任何分区的细胞不参与计分。另报告同质性、完整性，以及 10 个最近细胞中至少 6 个标签不同的细胞所占比例（PAS），后者反映区域的空间零散程度。
+
+比较以切片为单位配对，报告差值的中位数和 LMSD 较高的切片数。确认组的判定标准事先给定：若细分区 NMI 的中位差不低于 $+0.02$，且 16 张切片中至少 13 张更高，则判为更优；若细分区 NMI 的中位差不低于 $-0.02$，且大区 ARI 的中位差不低于 $-0.03$，则判为不差于对方。资源方面，若总时间和峰值内存均不超过调参后 BANKSY 的三分之一，则判为资源占用明显更低。同一动物的切片相互不独立，因此不作显著性检验。
+
+\subsection{运行环境与计时}
+
+全部实验在一台个人计算机上完成（20 线程，24.8 GB 内存，运行时可用内存约 10 GB），不使用 GPU，每个方法限用 8 线程。计时逐个进行，区域数为 25。总时间从表达矩阵载入内存后算起，内存为进程峰值。单次运行超过 30 分钟，或系统可用内存低于 1.2 GB 时中止，并不再测试该方法更大的规模。规模实验由 3 号鼠整张切片组成嵌套子集。LMSD 逐切片读取；对比方法没有逐切片接口，按其教程将各切片错开坐标后合并输入。LMSD 每个规模重复 3 次，对比方法单切片重复 1--3 次，联合分析运行 1 次，报告中位数。
+
+\section{实验结果}
+
+\subsection{分区精度}
+
+\begin{table}[t]
+\centering\small
+\caption{各方法的分区精度（切片中位数）。NMI 为细分区层面，ARI 为大区层面。“--”表示未运行。}\label{tab:acc}
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{2}{c}{2、3 号鼠（18 张）} & \multicolumn{2}{c}{1 号鼠（8 张）} & \multicolumn{2}{c}{艾伦小鼠（8 张）}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+方法 & NMI & ARI & NMI & ARI & NMI & ARI\\
+\midrule
+\tabin{tables/accuracy.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+LMSD 的细分区精度处于调参后各方法的前列，大区精度低于 BANKSY（表~\ref{tab:acc}）。在三组数据上，LMSD 的细分区 NMI 中位数为 0.666--0.685，跨动物、跨实验室和跨基因面板保持稳定。
+
+\begin{table}[t]
+\centering\small
+\caption{LMSD 与对比方法的逐切片配对差（LMSD 减对方的中位数），括号内为 LMSD 较高的切片数。}\label{tab:paired}
+\resizebox{\linewidth}{!}{\begin{tabular}{lcccc}
+\toprule
+ & \multicolumn{2}{c}{对照组（2、3 号鼠）} & \multicolumn{2}{c}{确认组（1 号鼠、艾伦小鼠）}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+对比方法 & 细分区 NMI & 大区 ARI & 细分区 NMI & 大区 ARI\\
+\midrule
+\tabin{tables/paired.tex}
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig_accuracy.pdf}
+\caption{LMSD 与调参后对比方法的逐切片差值。每个点为一张切片，大于 0 表示 LMSD 较高，黑色短线为中位数。}
+\label{fig:acc}
+\end{figure}
+
+配对比较给出了更细的差别（表~\ref{tab:paired}、图~\ref{fig:acc}）。按照预定标准，确认组的结果如下。相对 jsPCA，LMSD 更优。相对 RASP 和 SpatialLeiden，LMSD 不差于对方，但未达到更优的标准；其中对 RASP 的 NMI 中位差为 0.0197，略低于 0.02 的界限。相对 BANKSY，细分区 NMI 高 0.013，大区 ARI 低 0.039，超出允许的 0.03，因此不能判为不差于 BANKSY。
+
+LMSD 与 SpatialLeiden 的高低随数据改变。在对照组，SpatialLeiden 的细分区 NMI 更高（18 张中 14 张）；在确认组，1 号鼠两者接近，艾伦小鼠上 LMSD 高 0.029。大区 ARI 则在三组数据上都是 LMSD 较高。参数选择对这些比较影响很大：RASP 的默认平滑范围面向较低分辨率的数据，调参后细分区 NMI 由 0.31 升至 0.65；BANKSY 的默认配置也比调参配置低 0.05--0.08。只与默认参数比较会明显高估新方法的优势。
+
+\begin{table}[t]
+\centering\small
+\caption{34 张切片上的补充指标（中位数，对比方法为调参配置）。前三列为大区层面，ARI、AMI 为细分区层面；PAS 越低，区域在空间上越连贯。}\label{tab:ext}
+\begin{tabular}{lccccccc}
+\toprule
+方法 & NMI & 同质性 & 完整性 & ARI & AMI & PAS（大区） & PAS（细分区）\\
+\midrule
+\tabin{tables/extended.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+补充指标有助于解释大区 ARI 与其他指标的不一致（表~\ref{tab:ext}）。LMSD 的大区同质性最高，完整性略低于 BANKSY，说明它的区域较少跨越解剖边界，但会把一个大区分成几块。图~\ref{fig:maps} 中，LMSD 将大脑皮层分为数层，而 CCF 在大区层面把整个皮层记为一类；皮层细胞数量多，这种划分会使 ARI 明显下降。这些指标是在看到主要结果之后加入的，只用于解释，不改变前述判定。
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig_maps.pdf}
+\caption{两只确认动物的空间分区。每只动物选取大区数量最多的切片，选取时不参考任何方法的结果。各方法的颜色按与解剖大区的重叠作一对一匹配，仅便于阅读。}
+\label{fig:maps}
+\end{figure}
+
+\subsection{运行时间、内存与规模}
+
+\begin{table}[t]
+\centering\small
+\caption{总时间（秒）/ 峰值内存（GB），对比方法为调参配置。“未运行”表示该方法已在较小规模中止。}\label{tab:time}
+\resizebox{\linewidth}{!}{\begin{tabular}{llccccc}
+\toprule
+细胞数（万） & 输入 & LMSD & BANKSY & RASP & SpatialLeiden & jsPCA\\
+\midrule
+\tabin{tables/timing.tex}
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig_scale.pdf}
+\caption{总时间与峰值内存随细胞数的变化（对数坐标）。叉号表示该方法在对应规模因内存不足或超过 30 分钟而中止。}
+\label{fig:scale}
+\end{figure}
+
+在约 10 GB 可用内存的条件下，LMSD 是唯一完成全部规模的方法：157 万个细胞用时 213 秒，峰值内存 4.9 GB（表~\ref{tab:time}、图~\ref{fig:scale}）。细胞数从 14.7 万增至 156.7 万，为原来的 10.7 倍，LMSD 的时间为原来的 5.9 倍，内存为原来的 2.7 倍。对比方法中，BANKSY 在 11.6 万细胞、RASP 和 jsPCA 在 26.3 万细胞时因内存不足中止，SpatialLeiden 在 55.2 万细胞时超过 30 分钟。中止点取决于可用内存，在内存更大的机器上会后移。例如在内存较充裕时，BANKSY 能够完成同一张 11.6 万细胞的切片，峰值内存为 12.9 GB。
+
+单切片分析中，LMSD 的时间为 BANKSY 的 7\%--11\%，内存为其 22\%--27\%（两者均完成的 3 张切片），达到资源判定标准。RASP 是最快的对比方法：1.1 万和 3.2 万细胞时 LMSD 较快，5.4 万细胞以上则 RASP 较快，在 11.6 万细胞时为 16 秒对 25 秒，但 RASP 的内存为 LMSD 的 2.8 倍。SpatialLeiden 的内存与 LMSD 接近，时间为其 13--33 倍。可见 LMSD 的资源优势在小数据上表现为速度，在大数据上主要表现为内存和可运行的规模。
+
+\subsection{跨尺度地标图的作用}
+
+\begin{table}[t]
+\centering\small
+\caption{相同特征下不同划分方式的比较（2、3 号鼠 18 张切片）。时间为建图与一次 $K=25$ 划分之和，差值为地标图减对应方式。}\label{tab:head}
+\resizebox{\linewidth}{!}{\begin{tabular}{lcccccc}
+\toprule
+划分方式 & NMI & ARI & 时间中位数（秒） & 时间最大值（秒） & NMI 差 & ARI 差\\
+\midrule
+\tabin{tables/head.tex}
+\bottomrule
+\end{tabular}}
+\end{table}
+
+为单独考察地标图，固定 LMSD 的前三个模块，只更换划分方式（表~\ref{tab:head}）。全细胞近邻图使用相同的 Leiden 实现、分辨率搜索和随机种子。与它相比，地标图的细分区 NMI 没有差别，大区 ARI 的中位差为 $-0.032$，时间中位数由 9.4 秒降至 4.2 秒。高斯混合模型的精度低于地标图，时间约为其 10 倍；$k$ 均值最快，但细分区 NMI 低 0.058。因此在单切片上，地标图以大区层面的部分精度换取约一半的时间。
+
+%HEADSCALE%
+
+\subsection{消融实验}
+
+\begin{table}[t]
+\centering\small
+\caption{逐模块消融（18 张切片）。三个模块依次为空间协方差投影、多尺度平滑、去除未平滑特征；差值为完整版减变体。}\label{tab:chain}
+\resizebox{\linewidth}{!}{\begin{tabular}{lccccccc}
+\toprule
+配置 & 空间协方差 & 平滑 & 去除未平滑 & NMI & ARI & NMI 差 & ARI 差\\
+\midrule
+\tabin{tables/chain.tex}
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig_ablation.pdf}
+\caption{模块与设计选择的消融。每个点为一张切片，大于 0 表示完整版较好。蓝色为特征与图的构造，紫色为划分方式的替换。}
+\label{fig:abl}
+\end{figure}
+
+空间平滑是精度的主要来源：去掉后细分区 NMI 降低 0.317，大区 ARI 降低 0.269（表~\ref{tab:chain}、图~\ref{fig:abl}）。在平滑的基础上，从完整版中单独去掉空间协方差投影或“去除未平滑特征”这一处理，NMI 降低均不到 0.01；两者同时去掉则降低 0.024，18 张切片中 15 张方向一致。没有平滑时，仅改用空间协方差投影的收益也有限，说明投影方式不能代替邻域聚合。
+
+尺度的组合没有带来精度上的收益。把三个尺度的特征拼接后建立单一地标图，结果与跨尺度地标图基本相同；只用 64 步平滑时，细分区 NMI 反而高 0.010。多尺度设计的作用因此主要是不必事先选定单一尺度，而不是提高精度。
+
+\subsection{参数敏感性、随机性与测序深度}
+
+\begin{table}[t]
+\centering\small
+\caption{参数敏感性（4 号鼠 3 张切片的中位数，每次只改变一个参数）。$M$ 同时受 $\lfloor n/20\rfloor$ 限制，因此较小的切片上增大 $M$ 不改变结果。}\label{tab:sens}
+\begin{tabular}{llcc}
+\toprule
+参数 & 取值 & 细分区 NMI & 大区 ARI\\
+\midrule
+\tabin{tables/sensitivity.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+地标数和近邻数在所试范围内影响较小（表~\ref{tab:sens}）。投影维数和平滑范围则在两个层次之间产生取舍：增大维数或平滑步数会提高细分区 NMI，同时降低大区 ARI。默认值是两者之间的折中，并非任一指标的最优点。更换随机种子（18 张切片、每张 5 个种子）时，单张切片细分区 NMI 的标准差平均为 0.004，大区 ARI 为 0.018。消融中多数 ARI 差值与该波动相当，因此单个模块的作用主要依据 NMI 判断。
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig_depth.pdf}
+\caption{转录本随机抽样后的分区精度（2、3 号鼠 6 张切片的中位数）。}
+\label{fig:depth}
+\end{figure}
+
+将转录本随机保留 50\%、25\% 和 10\% 后，LMSD 的细分区 NMI 为 0.670、0.667 和 0.663，与完整数据的 0.667 几乎相同；每个细胞的计数中位数此时降至 27（图~\ref{fig:depth}）。BANKSY、RASP 和 SpatialLeiden 同样稳定，只有 jsPCA 明显下降。经过大范围平滑后，每个细胞的特征汇集了许多邻近细胞的信息，低计数噪声已被平均。对低深度的耐受是这类方法的共同特点，不是 LMSD 独有的优势。
+
+\subsection{区域数建议}
+
+对 3 号鼠全部 157 万个细胞，在 7 个候选区域数上各用 4 个种子重复划分，共用时 483 秒，平均每次划分约 17 秒，不需要重新建图。稳定性分数在 $K=10$ 时为 0.78，在 15--35 之间为 0.84--0.90，在搜索上限 40 处最高（0.94）。分数在上限处仍在升高，没有给出明确的峰值，因此稳定性只适合排除不稳定的取值，区域数仍应结合解剖层次确定。

@@ -17,4 +17,4 @@ for s in a.sections.split(","):
             try: r = subprocess.run([sys.executable, str(Path(__file__).with_name("official.py")), "--data", a.data, "--section", s, "--method", m, "--param", json.dumps(p), "--K", f"{K},25", "--out", str(o), "--platform", a.platform], capture_output=True, text=True, timeout=a.limit); msg = "" if r.returncode == 0 else r.stderr[-1500:]
             except subprocess.TimeoutExpired: msg = f"timeout {a.limit}s"
             if msg: fail.write_text(json.dumps(dict(section=s, method=m, param=p, seconds=round(time.time() - t), error=msg)))
-            print(tag, round(time.time() - t), "FAIL " + msg[-200:] if msg else "ok", flush=True)
+            print(tag, round(time.time() - t), "FAIL " + msg[-200:] if msg else "ok" if o.exists() else "NO OUTPUT (interrupted; will rerun)", flush=True)

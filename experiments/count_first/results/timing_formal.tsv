@@ -1,0 +1,108 @@
+section	method	param	rep	status	other_load_pct	free_gb_before	min_free_gb	wall_s	n	peak_gb	total_s	parts
+Zhuang-ABCA-1.141	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	1	ok	5.5	11.8	10.4	28.1	10555.0	1.531	17.97	"{""s_features"": 11.12, ""s_graph"": 0.89, ""s_cluster25"": 5.96}"
+Zhuang-ABCA-1.141	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	2	ok	26.6	10.9	9.6	31.9	10555.0	1.538	18.0	"{""s_features"": 13.75, ""s_graph"": 1.21, ""s_cluster25"": 3.04}"
+Zhuang-ABCA-1.141	banksy	{}	1	ok	11.3	11.8	10.4	21.5	10555.0	1.538	11.11	"{""s_features"": 5.77, ""s_graph"": 1.23, ""s_cluster25"": 4.11}"
+Zhuang-ABCA-1.141	banksy	{}	2	ok	34.1	11.0	9.5	28.7	10555.0	1.505	13.08	"{""s_features"": 8.22, ""s_graph"": 1.56, ""s_cluster25"": 3.3}"
+Zhuang-ABCA-1.141	jspca	"{""dims"": 30}"	1	ok	5.4	10.4	9.7	10.4	10555.0	0.671	5.72	"{""s_features"": 1.07, ""s_cluster25"": 4.62, ""s_refine"": 0.03}"
+Zhuang-ABCA-1.141	jspca	"{""dims"": 30}"	2	ok	7.0	10.5	10.0	10.6	10555.0	0.705	5.92	"{""s_features"": 1.14, ""s_cluster25"": 4.76, ""s_refine"": 0.02}"
+Zhuang-ABCA-1.141	jspca	"{""dims"": 30}"	3	ok	9.6	10.5	9.9	11.4	10555.0	0.672	6.22	"{""s_features"": 1.19, ""s_cluster25"": 5.01, ""s_refine"": 0.02}"
+Zhuang-ABCA-1.141	lmsd	{}	1	ok	9.7	10.3	9.9	5.4	10555.0	0.395	1.15	"{""s_features"": 0.41, ""s_graph"": 0.56, ""s_cluster25"": 0.18}"
+Zhuang-ABCA-1.141	lmsd	{}	2	ok	9.3	10.5	10.1	5.8	10555.0	0.417	1.23	"{""s_features"": 0.47, ""s_graph"": 0.58, ""s_cluster25"": 0.18}"
+Zhuang-ABCA-1.141	lmsd	{}	3	ok	17.3	10.5	10.1	6.6	10555.0	0.416	1.23	"{""s_features"": 0.46, ""s_graph"": 0.58, ""s_cluster25"": 0.19}"
+Zhuang-ABCA-1.141	rasp	"{""knn"": 400, ""beta"": 0}"	1	ok	7.4	10.3	9.7	13.4	10555.0	0.749	4.0	"{""s_features"": 3.11, ""s_cluster25"": 0.89}"
+Zhuang-ABCA-1.141	rasp	"{""knn"": 400, ""beta"": 0}"	2	ok	8.8	10.5	9.8	14.2	10555.0	0.91	4.18	"{""s_features"": 3.26, ""s_cluster25"": 0.92}"
+Zhuang-ABCA-1.141	rasp	"{""knn"": 400, ""beta"": 0}"	3	ok	9.2	10.5	9.8	14.4	10555.0	0.867	4.37	"{""s_features"": 3.38, ""s_cluster25"": 0.99}"
+Zhuang-ABCA-1.141	rasp	{}	1	ok	5.4	10.3	9.8	12.8	10555.0	0.542	3.27	"{""s_features"": 2.34, ""s_cluster25"": 0.93}"
+Zhuang-ABCA-1.141	rasp	{}	2	ok	8.1	10.5	10.1	13.4	10555.0	0.543	3.44	"{""s_features"": 2.47, ""s_cluster25"": 0.97}"
+Zhuang-ABCA-1.141	rasp	{}	3	ok	8.5	10.5	10.1	14.0	10555.0	0.542	3.63	"{""s_features"": 2.62, ""s_cluster25"": 1.01}"
+Zhuang-ABCA-1.141	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	1	ok	4.7	11.5	10.7	57.2	10555.0	0.887	40.2	"{""s_features"": 31.95, ""s_cluster25"": 8.25}"
+Zhuang-ABCA-1.141	spatialleiden	{}	1	ok	3.9	11.5	10.7	57.4	10555.0	0.859	51.33	"{""s_features"": 30.58, ""s_cluster25"": 20.75}"
+Zhuang-ABCA-3.004	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	1	stopped: memory	38.8	11.3	1.0	131.4				
+Zhuang-ABCA-3.004	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	2	stopped: memory	9.0	11.8	1.2	99.3				
+Zhuang-ABCA-3.004	banksy	{}	1	stopped: memory	5.5	11.8	1.0	58.8				
+Zhuang-ABCA-3.004	banksy	{}	2	stopped: memory	4.3	11.8	1.1	44.3				
+Zhuang-ABCA-3.004	jspca	"{""dims"": 30}"	1	ok	7.3	10.3	5.1	101.4	116179.0	5.765	95.07	"{""s_features"": 25.23, ""s_cluster25"": 69.62, ""s_refine"": 0.22}"
+Zhuang-ABCA-3.004	jspca	"{""dims"": 30}"	2	ok	10.1	10.7	5.3	100.0	116179.0	5.765	93.98	"{""s_features"": 23.32, ""s_cluster25"": 70.43, ""s_refine"": 0.23}"
+Zhuang-ABCA-3.004	jspca	"{""dims"": 30}"	3	ok	6.5	10.4	5.0	115.6	116179.0	5.765	109.34	"{""s_features"": 23.38, ""s_cluster25"": 85.62, ""s_refine"": 0.34}"
+Zhuang-ABCA-3.004	lmsd	{}	1	ok	6.1	10.1	8.1	31.3	116179.0	2.077	25.65	"{""s_features"": 2.97, ""s_graph"": 15.78, ""s_cluster25"": 6.9}"
+Zhuang-ABCA-3.004	lmsd	{}	2	ok	7.7	10.7	8.7	30.3	116179.0	2.08	24.44	"{""s_features"": 3.03, ""s_graph"": 15.14, ""s_cluster25"": 6.27}"
+Zhuang-ABCA-3.004	lmsd	{}	3	ok	8.6	10.3	8.3	31.3	116179.0	2.096	25.32	"{""s_features"": 3.03, ""s_graph"": 15.55, ""s_cluster25"": 6.74}"
+Zhuang-ABCA-3.004	rasp	"{""knn"": 400, ""beta"": 0}"	1	ok	7.3	10.1	4.8	27.3	116179.0	5.775	16.24	"{""s_features"": 13.16, ""s_cluster25"": 3.08}"
+Zhuang-ABCA-3.004	rasp	"{""knn"": 400, ""beta"": 0}"	2	ok	4.6	10.7	5.3	26.9	116179.0	5.908	16.13	"{""s_features"": 13.04, ""s_cluster25"": 3.09}"
+Zhuang-ABCA-3.004	rasp	"{""knn"": 400, ""beta"": 0}"	3	ok	15.0	10.1	4.9	27.7	116179.0	5.792	16.18	"{""s_features"": 13.15, ""s_cluster25"": 3.03}"
+Zhuang-ABCA-3.004	rasp	{}	1	ok	7.5	10.1	8.5	17.7	116179.0	1.763	6.52	"{""s_features"": 3.9, ""s_cluster25"": 2.62}"
+Zhuang-ABCA-3.004	rasp	{}	2	ok	6.7	10.7	9.1	16.9	116179.0	1.763	6.18	"{""s_features"": 3.66, ""s_cluster25"": 2.52}"
+Zhuang-ABCA-3.004	rasp	{}	3	ok	7.6	10.4	8.5	18.5	116179.0	1.763	6.95	"{""s_features"": 4.15, ""s_cluster25"": 2.8}"
+Zhuang-ABCA-3.004	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	1	ok	6.0	11.4	9.5	379.2	116179.0	2.043	372.07	"{""s_features"": 38.33, ""s_cluster25"": 333.74}"
+Zhuang-ABCA-3.004	spatialleiden	{}	1	ok	6.7	11.5	9.7	792.1	116179.0	1.715	784.99	"{""s_features"": 37.87, ""s_cluster25"": 747.12}"
+Zhuang-ABCA-3.016	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	1	ok	6.6	11.8	6.0	172.1	54498.0	6.178	161.04	"{""s_features"": 45.01, ""s_graph"": 13.16, ""s_cluster25"": 102.87}"
+Zhuang-ABCA-3.016	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	2	ok	6.0	11.9	6.3	87.9	54498.0	6.132	76.89	"{""s_features"": 47.63, ""s_graph"": 12.8, ""s_cluster25"": 16.46}"
+Zhuang-ABCA-3.016	banksy	{}	1	ok	7.6	11.7	6.3	108.3	54498.0	6.04	97.12	"{""s_features"": 19.83, ""s_graph"": 18.21, ""s_cluster25"": 59.08}"
+Zhuang-ABCA-3.016	banksy	{}	2	ok	23.6	10.7	4.9	100.6	54498.0	6.057	85.16	"{""s_features"": 29.25, ""s_graph"": 24.49, ""s_cluster25"": 31.42}"
+Zhuang-ABCA-3.016	jspca	"{""dims"": 30}"	1	ok	5.8	10.4	7.9	40.0	54498.0	2.821	34.16	"{""s_features"": 6.48, ""s_cluster25"": 27.58, ""s_refine"": 0.1}"
+Zhuang-ABCA-3.016	jspca	"{""dims"": 30}"	2	ok	7.5	10.7	8.3	37.5	54498.0	2.848	31.55	"{""s_features"": 5.5, ""s_cluster25"": 25.94, ""s_refine"": 0.11}"
+Zhuang-ABCA-3.016	jspca	"{""dims"": 30}"	3	ok	15.0	10.3	7.8	37.9	54498.0	2.847	31.86	"{""s_features"": 5.63, ""s_cluster25"": 26.13, ""s_refine"": 0.1}"
+Zhuang-ABCA-3.016	lmsd	{}	1	ok	6.0	10.4	8.9	17.9	54498.0	1.385	12.23	"{""s_features"": 1.48, ""s_graph"": 6.64, ""s_cluster25"": 4.11}"
+Zhuang-ABCA-3.016	lmsd	{}	2	ok	8.2	10.6	9.3	18.7	54498.0	1.457	12.75	"{""s_features"": 1.61, ""s_graph"": 6.82, ""s_cluster25"": 4.32}"
+Zhuang-ABCA-3.016	lmsd	{}	3	ok	6.5	10.5	8.9	18.5	54498.0	1.435	12.71	"{""s_features"": 1.49, ""s_graph"": 6.81, ""s_cluster25"": 4.41}"
+Zhuang-ABCA-3.016	rasp	"{""knn"": 400, ""beta"": 0}"	1	ok	6.9	10.4	7.7	19.1	54498.0	2.959	8.56	"{""s_features"": 7.04, ""s_cluster25"": 1.52}"
+Zhuang-ABCA-3.016	rasp	"{""knn"": 400, ""beta"": 0}"	2	ok	7.9	10.6	8.2	20.5	54498.0	2.825	8.77	"{""s_features"": 7.18, ""s_cluster25"": 1.59}"
+Zhuang-ABCA-3.016	rasp	"{""knn"": 400, ""beta"": 0}"	3	ok	8.8	10.3	7.7	20.3	54498.0	2.824	8.76	"{""s_features"": 7.08, ""s_cluster25"": 1.68}"
+Zhuang-ABCA-3.016	rasp	{}	1	ok	6.6	10.4	9.1	15.1	54498.0	1.044	4.51	"{""s_features"": 2.9, ""s_cluster25"": 1.61}"
+Zhuang-ABCA-3.016	rasp	{}	2	ok	7.7	10.6	9.2	16.0	54498.0	1.044	4.88	"{""s_features"": 3.16, ""s_cluster25"": 1.72}"
+Zhuang-ABCA-3.016	rasp	{}	3	ok	7.0	10.5	8.9	16.1	54498.0	1.045	4.84	"{""s_features"": 3.15, ""s_cluster25"": 1.69}"
+Zhuang-ABCA-3.016	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	1	ok	4.1	11.6	10.2	205.6	54498.0	1.382	198.47	"{""s_features"": 33.73, ""s_cluster25"": 164.74}"
+Zhuang-ABCA-3.016	spatialleiden	{}	1	ok	4.8	11.6	10.1	276.5	54498.0	1.219	269.42	"{""s_features"": 33.5, ""s_cluster25"": 235.92}"
+Zhuang-ABCA-4.001	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	1	ok	5.8	11.8	8.3	68.0	32267.0	3.832	56.7	"{""s_features"": 30.1, ""s_graph"": 5.07, ""s_cluster25"": 21.53}"
+Zhuang-ABCA-4.001	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	2	ok	27.0	10.8	7.3	78.9	32267.0	3.821	65.22	"{""s_features"": 37.97, ""s_graph"": 6.5, ""s_cluster25"": 20.75}"
+Zhuang-ABCA-4.001	banksy	{}	1	ok	6.3	11.8	8.3	50.0	32267.0	3.678	39.79	"{""s_features"": 12.53, ""s_graph"": 7.49, ""s_cluster25"": 19.77}"
+Zhuang-ABCA-4.001	banksy	{}	2	ok	28.7	10.9	7.4	61.8	32267.0	3.68	47.74	"{""s_features"": 18.03, ""s_graph"": 9.95, ""s_cluster25"": 19.76}"
+Zhuang-ABCA-4.001	jspca	"{""dims"": 30}"	1	ok	8.0	10.4	8.9	14.7	32267.0	1.725	9.98	"{""s_features"": 3.0, ""s_cluster25"": 6.92, ""s_refine"": 0.06}"
+Zhuang-ABCA-4.001	jspca	"{""dims"": 30}"	2	ok	9.4	10.6	9.0	15.9	32267.0	1.789	10.97	"{""s_features"": 3.41, ""s_cluster25"": 7.5, ""s_refine"": 0.06}"
+Zhuang-ABCA-4.001	jspca	"{""dims"": 30}"	3	ok	8.7	10.5	8.8	15.5	32267.0	1.781	10.5	"{""s_features"": 3.21, ""s_cluster25"": 7.23, ""s_refine"": 0.06}"
+Zhuang-ABCA-4.001	lmsd	{}	1	ok	5.7	10.4	9.8	9.4	32267.0	0.848	4.9	"{""s_features"": 0.88, ""s_graph"": 3.12, ""s_cluster25"": 0.9}"
+Zhuang-ABCA-4.001	lmsd	{}	2	ok	6.7	10.5	9.9	9.8	32267.0	0.727	5.25	"{""s_features"": 0.91, ""s_graph"": 3.27, ""s_cluster25"": 1.07}"
+Zhuang-ABCA-4.001	lmsd	{}	3	ok	7.9	10.6	9.9	10.0	32267.0	0.768	5.2	"{""s_features"": 0.95, ""s_graph"": 3.27, ""s_cluster25"": 0.98}"
+Zhuang-ABCA-4.001	rasp	"{""knn"": 400, ""beta"": 0}"	1	ok	6.2	10.3	8.6	17.1	32267.0	1.912	7.6	"{""s_features"": 5.09, ""s_cluster25"": 2.51}"
+Zhuang-ABCA-4.001	rasp	"{""knn"": 400, ""beta"": 0}"	2	ok	8.0	10.4	8.9	17.9	32267.0	1.914	7.7	"{""s_features"": 5.16, ""s_cluster25"": 2.54}"
+Zhuang-ABCA-4.001	rasp	"{""knn"": 400, ""beta"": 0}"	3	ok	10.0	10.4	8.8	17.9	32267.0	1.856	7.75	"{""s_features"": 5.17, ""s_cluster25"": 2.58}"
+Zhuang-ABCA-4.001	rasp	{}	1	ok	5.8	10.4	9.6	14.1	32267.0	0.777	3.77	"{""s_features"": 2.72, ""s_cluster25"": 1.05}"
+Zhuang-ABCA-4.001	rasp	{}	2	ok	11.6	10.5	9.7	15.2	32267.0	0.778	4.07	"{""s_features"": 2.95, ""s_cluster25"": 1.12}"
+Zhuang-ABCA-4.001	rasp	{}	3	ok	10.0	10.5	9.7	14.4	32267.0	0.778	4.07	"{""s_features"": 2.81, ""s_cluster25"": 1.26}"
+Zhuang-ABCA-4.001	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	1	ok	4.7	11.5	10.5	73.0	32267.0	1.114	67.06	"{""s_features"": 31.95, ""s_cluster25"": 35.11}"
+Zhuang-ABCA-4.001	spatialleiden	{}	1	ok	7.2	11.5	10.5	166.6	32267.0	1.018	160.6	"{""s_features"": 31.68, ""s_cluster25"": 128.92}"
+joint1000k	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	1	not run: failed at joint125k								
+joint1000k	jspca	"{""dims"": 30}"	1	not run: failed at joint250k								
+joint1000k	lmsd	{}	1	ok	29.7	7.9	5.1	180.5	1037023.0	3.83	173.3	"{""load"": 3.2, ""features"": 41.2, ""graph"": 102.1, ""cluster"": 30.0}"
+joint1000k	lmsd	{}	2	ok	28.0	7.8	5.4	157.2	1037023.0	3.83	150.7	"{""load"": 2.9, ""features"": 34.5, ""graph"": 90.8, ""cluster"": 25.4}"
+joint1000k	lmsd	{}	3	ok	9.4	10.6	6.8	124.4	1037023.0	3.83	119.9	"{""load"": 2.0, ""features"": 27.5, ""graph"": 72.4, ""cluster"": 20.0}"
+joint1000k	rasp	"{""knn"": 400, ""beta"": 0}"	1	not run: failed at joint250k								
+joint1000k	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	1	not run: failed at joint500k								
+joint125k	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	1	stopped: memory	6.4	11.7	0.8	113.9				
+joint125k	jspca	"{""dims"": 30}"	1	ok	18.1	11.1	4.9	122.9	146844.0	7.177	117.71	"{""s_features"": 76.5, ""s_cluster25"": 40.93, ""s_refine"": 0.28}"
+joint125k	lmsd	{}	1	ok	42.5	6.8	5.5	40.4	146844.0	1.83	36.0	"{""load"": 0.3, ""features"": 5.8, ""graph"": 24.1, ""cluster"": 6.1}"
+joint125k	lmsd	{}	2	ok	21.9	8.8	7.1	39.7	146844.0	1.83	36.4	"{""load"": 0.3, ""features"": 5.1, ""graph"": 24.2, ""cluster"": 7.1}"
+joint125k	lmsd	{}	3	ok	30.3	9.2	7.4	39.6	146844.0	1.83	36.1	"{""load"": 0.2, ""features"": 5.0, ""graph"": 24.7, ""cluster"": 6.4}"
+joint125k	rasp	"{""knn"": 400, ""beta"": 0}"	1	ok	7.7	10.6	3.9	30.9	146844.0	7.496	20.19	"{""s_features"": 15.29, ""s_cluster25"": 4.9}"
+joint125k	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	1	ok	4.8	11.5	9.2	537.0	146844.0	2.314	530.91	"{""s_features"": 40.19, ""s_cluster25"": 490.72}"
+joint2000k	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	1	not run: failed at joint1000k								
+joint2000k	jspca	"{""dims"": 30}"	1	not run: failed at joint1000k								
+joint2000k	lmsd	{}	1	ok	33.3	9.1	4.5	224.8	1566829.0	4.87	216.5	"{""load"": 4.9, ""features"": 53.3, ""graph"": 142.9, ""cluster"": 20.3}"
+joint2000k	lmsd	{}	2	ok	18.0	10.2	4.9	220.6	1566829.0	4.87	213.3	"{""load"": 4.4, ""features"": 53.4, ""graph"": 138.3, ""cluster"": 21.6}"
+joint2000k	lmsd	{}	3	ok	5.3	10.5	6.0	181.4	1566829.0	4.87	175.6	"{""load"": 3.6, ""features"": 39.0, ""graph"": 122.3, ""cluster"": 14.3}"
+joint2000k	rasp	"{""knn"": 400, ""beta"": 0}"	1	not run: failed at joint1000k								
+joint2000k	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	1	not run: failed at joint1000k								
+joint250k	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	1	not run: failed at joint125k								
+joint250k	jspca	"{""dims"": 30}"	1	stopped: memory	5.4	11.7	1.1	11.9				
+joint250k	lmsd	{}	1	ok	33.9	8.4	5.2	71.1	263040.0	2.26	67.3	"{""load"": 0.5, ""features"": 8.5, ""graph"": 42.1, ""cluster"": 16.7}"
+joint250k	lmsd	{}	2	ok	18.4	10.6	8.7	46.4	263040.0	2.26	43.4	"{""load"": 0.4, ""features"": 6.9, ""graph"": 27.8, ""cluster"": 8.7}"
+joint250k	lmsd	{}	3	ok	23.5	9.2	7.3	58.2	263040.0	2.24	54.6	"{""load"": 0.5, ""features"": 8.3, ""graph"": 34.2, ""cluster"": 12.1}"
+joint250k	rasp	"{""knn"": 400, ""beta"": 0}"	1	stopped: memory	6.6	10.9	0.6	32.5				
+joint250k	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	1	ok	5.6	11.5	8.0	926.9	263040.0	3.531	920.45	"{""s_features"": 49.56, ""s_cluster25"": 870.89}"
+joint500k	banksy	"{""lam"": 0.95, ""k_geom"": 50}"	1	not run: failed at joint125k								
+joint500k	jspca	"{""dims"": 30}"	1	not run: failed at joint250k								
+joint500k	lmsd	{}	1	ok	47.2	7.0	4.7	117.4	552064.0	2.78	111.3	"{""load"": 1.4, ""features"": 24.6, ""graph"": 70.1, ""cluster"": 16.6}"
+joint500k	lmsd	{}	2	ok	7.8	10.4	6.9	80.1	552064.0	2.8	76.4	"{""load"": 0.9, ""features"": 14.8, ""graph"": 47.6, ""cluster"": 14.0}"
+joint500k	lmsd	{}	3	ok	25.0	9.1	6.8	82.5	552064.0	2.79	78.5	"{""load"": 1.0, ""features"": 18.1, ""graph"": 50.7, ""cluster"": 9.7}"
+joint500k	rasp	"{""knn"": 400, ""beta"": 0}"	1	not run: failed at joint250k								
+joint500k	spatialleiden	"{""ratio"": 4, ""knn"": 30}"	1	stopped: time	4.7	11.6	6.4	1800.2				

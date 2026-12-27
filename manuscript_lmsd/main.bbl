@@ -1,0 +1,272 @@
+\begin{thebibliography}{28}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Chen et~al.(2015)Chen, Boettiger, Moffitt, Wang, and Zhuang]{merfish}
+Kok~Hao Chen, Alistair~N. Boettiger, Jeffrey~R. Moffitt, Siyuan Wang, and
+  Xiaowei Zhuang.
+\newblock {Spatially resolved, highly multiplexed RNA profiling in single
+  cells}.
+\newblock \emph{Science}, 348\penalty0 (6233):\penalty0 aaa6090, 2015.
+\newblock \doi{10.1126/science.aaa6090}.
+
+\bibitem[Zhang et~al.(2023)Zhang, Pan, Jung, Halpern, Eichhorn, Lei, Cohen,
+  Smith, Tasic, Yao, Zeng, and Zhuang]{zhang2023}
+Meng Zhang, Xingjie Pan, Won Jung, Aaron~R. Halpern, Stephen~W. Eichhorn,
+  Zhiyun Lei, Limor Cohen, Kimberly~A. Smith, Bosiljka Tasic, Zizhen Yao,
+  Hongkui Zeng, and Xiaowei Zhuang.
+\newblock {Molecularly defined and spatially resolved cell atlas of the whole
+  mouse brain}.
+\newblock \emph{Nature}, 624\penalty0 (7991):\penalty0 343--354, 2023.
+\newblock \doi{10.1038/s41586-023-06808-9}.
+
+\bibitem[Yao et~al.(2023)Yao, van Velthoven, Kunst, Zhang, McMillen, Lee, Jung,
+  Goldy, Abdelhak, Aitken, Baker, Baker, Barkan, Bertagnolli, Bhandiwad,
+  Bielstein, Bishwakarma, Campos, Carey, Casper, Chakka, Chakrabarty, Chavan,
+  Chen, Clark, Close, Crichton, Daniel, DiValentin, Dolbeare, Ellingwood,
+  Fiabane, Fliss, Gee, Gerstenberger, Glandon, Gloe, Gould, Gray, Guilford,
+  Guzman, Hirschstein, Ho, Hooper, Huang, Hupp, Jin, Kroll, Lathia, Leon, Li,
+  Long, Madigan, Malloy, Malone, Maltzer, Martin, McCue, McGinty, Mei, Melchor,
+  Meyerdierks, Mollenkopf, Moonsman, Nguyen, Otto, Pham, Rimorin, Ruiz,
+  Sanchez, Sawyer, Shapovalova, Shepard, Slaughterbeck, Sulc, Tieu, Torkelson,
+  Tung, Valera~Cuevas, Vance, Wadhwani, Ward, Levi, Farrell, Young, Staats,
+  Wang, Thompson, Mufti, Pagan, Kruse, Dee, Sunkin, Esposito, Hawrylycz,
+  Waters, Ng, Smith, Tasic, Zhuang, and Zeng]{yao2023}
+Zizhen Yao, Cindy T.~J. van Velthoven, Michael Kunst, Meng Zhang, Delissa
+  McMillen, Changkyu Lee, Won Jung, Jeff Goldy, Aliya Abdelhak, Matthew Aitken,
+  Katherine Baker, Pamela Baker, Eliza Barkan, Darren Bertagnolli, Ashwin
+  Bhandiwad, Cameron Bielstein, Prajal Bishwakarma, Jazmin Campos, Daniel
+  Carey, Tamara Casper, Anish~Bhaswanth Chakka, Rushil Chakrabarty, Sakshi
+  Chavan, Min Chen, Michael Clark, Jennie Close, Kirsten Crichton, Scott
+  Daniel, Peter DiValentin, Tim Dolbeare, Lauren Ellingwood, Elysha Fiabane,
+  Timothy Fliss, James Gee, James Gerstenberger, Alexandra Glandon, Jessica
+  Gloe, Joshua Gould, James Gray, Nathan Guilford, Junitta Guzman, Daniel
+  Hirschstein, Windy Ho, Marcus Hooper, Mike Huang, Madie Hupp, Kelly Jin,
+  Matthew Kroll, Kanan Lathia, Arielle Leon, Su~Li, Brian Long, Zach Madigan,
+  Jessica Malloy, Jocelin Malone, Zoe Maltzer, Naomi Martin, Rachel McCue, Ryan
+  McGinty, Nicholas Mei, Jose Melchor, Emma Meyerdierks, Tyler Mollenkopf,
+  Skyler Moonsman, Thuc~Nghi Nguyen, Sven Otto, Trangthanh Pham, Christine
+  Rimorin, Augustin Ruiz, Raymond Sanchez, Lane Sawyer, Nadiya Shapovalova,
+  Noah Shepard, Cliff Slaughterbeck, Josef Sulc, Michael Tieu, Amy Torkelson,
+  Herman Tung, Nasmil Valera~Cuevas, Shane Vance, Katherine Wadhwani, Katelyn
+  Ward, Boaz Levi, Colin Farrell, Rob Young, Brian Staats, Ming-Qiang~Michael
+  Wang, Carol~L. Thompson, Shoaib Mufti, Chelsea~M. Pagan, Lauren Kruse, Nick
+  Dee, Susan~M. Sunkin, Luke Esposito, Michael~J. Hawrylycz, Jack Waters, Lydia
+  Ng, Kimberly Smith, Bosiljka Tasic, Xiaowei Zhuang, and Hongkui Zeng.
+\newblock {A high-resolution transcriptomic and spatial atlas of cell types in
+  the whole mouse brain}.
+\newblock \emph{Nature}, 624\penalty0 (7991):\penalty0 317--332, 2023.
+\newblock \doi{10.1038/s41586-023-06812-z}.
+
+\bibitem[Zhao et~al.(2021)Zhao, Stone, Ren, Guenthoer, Smythe, Pulliam,
+  Williams, Uytingco, Taylor, Nghiem, Bielas, and Gottardo]{bayesspace}
+Edward Zhao, Matthew~R. Stone, Xing Ren, Jamie Guenthoer, Kimberly~S. Smythe,
+  Thomas Pulliam, Stephen~R. Williams, Cedric~R. Uytingco, Sarah E.~B. Taylor,
+  Paul Nghiem, Jason~H. Bielas, and Raphael Gottardo.
+\newblock {Spatial transcriptomics at subspot resolution with BayesSpace}.
+\newblock \emph{Nature Biotechnology}, 39\penalty0 (11):\penalty0 1375--1384,
+  2021.
+\newblock \doi{10.1038/s41587-021-00935-2}.
+
+\bibitem[Hu et~al.(2021)Hu, Li, Coleman, Schroeder, Ma, Irwin, Lee, Shinohara,
+  and Li]{spagcn}
+Jian Hu, Xiangjie Li, Kyle Coleman, Amelia Schroeder, Nan Ma, David~J. Irwin,
+  Edward~B. Lee, Russell~T. Shinohara, and Mingyao Li.
+\newblock {SpaGCN: Integrating gene expression, spatial location and histology
+  to identify spatial domains and spatially variable genes by graph
+  convolutional network}.
+\newblock \emph{Nature Methods}, 18\penalty0 (11):\penalty0 1342--1351, 2021.
+\newblock \doi{10.1038/s41592-021-01255-8}.
+
+\bibitem[Dong and Zhang(2022)]{stagate}
+Kangning Dong and Shihua Zhang.
+\newblock {Deciphering spatial domains from spatially resolved transcriptomics
+  with an adaptive graph attention auto-encoder}.
+\newblock \emph{Nature Communications}, 13\penalty0 (1):\penalty0 1739, 2022.
+\newblock \doi{10.1038/s41467-022-29439-6}.
+
+\bibitem[Long et~al.(2023)Long, Ang, Li, Chong, Sethi, Zhong, Xu, Ong,
+  Sachaphibulkij, Chen, Zeng, Fu, Wu, Lim, Liu, and Chen]{graphst}
+Yahui Long, Kok~Siong Ang, Mengwei Li, Kian Long~Kelvin Chong, Raman Sethi,
+  Chengwei Zhong, Hang Xu, Zhiwei Ong, Karishma Sachaphibulkij, Ao~Chen,
+  Li~Zeng, Huazhu Fu, Min Wu, Lina Hsiu~Kim Lim, Longqi Liu, and Jinmiao Chen.
+\newblock {Spatially informed clustering, integration, and deconvolution of
+  spatial transcriptomics with GraphST}.
+\newblock \emph{Nature Communications}, 14\penalty0 (1):\penalty0 1155, 2023.
+\newblock \doi{10.1038/s41467-023-36796-3}.
+
+\bibitem[Varrone et~al.(2024)Varrone, Tavernari, Santamaria-Martínez, Walsh,
+  and Ciriello]{cellcharter}
+Marco Varrone, Daniele Tavernari, Albert Santamaria-Martínez, Logan~A. Walsh,
+  and Giovanni Ciriello.
+\newblock {CellCharter reveals spatial cell niches associated with tissue
+  remodeling and cell plasticity}.
+\newblock \emph{Nature Genetics}, 56\penalty0 (1):\penalty0 74--84, 2024.
+\newblock \doi{10.1038/s41588-023-01588-4}.
+
+\bibitem[Du et~al.(2026)Du, Wang, Chen, Ou, Huang, Zhou, and Zheng]{stahd}
+Zhihua Du, Di~Wang, Qiyi Chen, Yuehua Ou, Xinlei Huang, Xiang Zhou, and Xubin
+  Zheng.
+\newblock {STAHD: a scalable and accurate method to detect spatial domains in
+  high-resolution spatial transcriptomics data}.
+\newblock \emph{Bioinformatics}, 42\penalty0 (1):\penalty0 btaf619, 2026.
+\newblock \doi{10.1093/bioinformatics/btaf619}.
+
+\bibitem[Yousefi et~al.(2026)Yousefi, Schaub, Khatri, Kaiser, Kuehl, Ly,
+  Puelles, Huber, Prinz, Krebs, Panzer, and Bonn]{scale}
+Behnam Yousefi, Darius~P Schaub, Robin Khatri, Nico Kaiser, Malte Kuehl, Cedric
+  Ly, Victor~G Puelles, Tobias~B Huber, Immo Prinz, Christian~F Krebs, Ulf
+  Panzer, and Stefan Bonn.
+\newblock {SCALE: unsupervised multiscale domain identification in spatial
+  omics data}.
+\newblock \emph{Nucleic Acids Research}, 54\penalty0 (1):\penalty0 gkaf1456,
+  2026.
+\newblock \doi{10.1093/nar/gkaf1456}.
+
+\bibitem[Yuan et~al.(2024)Yuan, Zhao, Lin, Zhao, Yao, Cui, Zhang, and
+  Zhao]{yuan2024}
+Zhiyuan Yuan, Fangyuan Zhao, Senlin Lin, Yu~Zhao, Jianhua Yao, Yan Cui,
+  Xiao-Yong Zhang, and Yi~Zhao.
+\newblock {Benchmarking spatial clustering methods with spatially resolved
+  transcriptomics data}.
+\newblock \emph{Nature Methods}, 21\penalty0 (4):\penalty0 712--722, 2024.
+\newblock \doi{10.1038/s41592-024-02215-8}.
+
+\bibitem[Singhal et~al.(2024)Singhal, Chou, Lee, Yue, Liu, Chock, Lin, Chang,
+  Teo, Aow, Lee, Chen, and Prabhakar]{banksy}
+Vipul Singhal, Nigel Chou, Joseph Lee, Yifei Yue, Jinyue Liu, Wan~Kee Chock,
+  Li~Lin, Yun-Ching Chang, Erica Mei~Ling Teo, Jonathan Aow, Hwee~Kuan Lee,
+  Kok~Hao Chen, and Shyam Prabhakar.
+\newblock {BANKSY unifies cell typing and tissue domain segmentation for
+  scalable spatial omics data analysis}.
+\newblock \emph{Nature Genetics}, 56\penalty0 (3):\penalty0 431--441, 2024.
+\newblock \doi{10.1038/s41588-024-01664-3}.
+
+\bibitem[Gingerich et~al.(2025)Gingerich, Goods, and Frost]{rasp}
+Ian~K. Gingerich, Brittany~A. Goods, and Hildreth~Robert Frost.
+\newblock {Randomized Spatial PCA (RASP): A computationally efficient method
+  for dimensionality reduction of high-resolution spatial transcriptomics
+  data}.
+\newblock \emph{PLOS Computational Biology}, 21\penalty0 (12):\penalty0
+  e1013759, 2025.
+\newblock \doi{10.1371/journal.pcbi.1013759}.
+
+\bibitem[Assali et~al.(2026)Assali, Escande, Picard, and Villoutreix]{jspca}
+Ines Assali, Paul Escande, Franck Picard, and Paul Villoutreix.
+\newblock {jsPCA: fast, scalable, and interpretable identification of spatial
+  domains and variable genes across multi-slice and multi-sample spatial
+  transcriptomics data}.
+\newblock \emph{Bioinformatics Advances}, 6\penalty0 (1):\penalty0 vbag206,
+  2026.
+\newblock \doi{10.1093/bioadv/vbag206}.
+
+\bibitem[Müller-Bötticher et~al.(2025)Müller-Bötticher, Sahay, Eils, and
+  Ishaque]{spatialleiden}
+Niklas Müller-Bötticher, Shashwat Sahay, Roland Eils, and Naveed Ishaque.
+\newblock {SpatialLeiden: spatially aware Leiden clustering}.
+\newblock \emph{Genome Biology}, 26\penalty0 (1):\penalty0 24, 2025.
+\newblock \doi{10.1186/s13059-025-03489-7}.
+
+\bibitem[Yuan(2024)]{mender}
+Zhiyuan Yuan.
+\newblock {MENDER: fast and scalable tissue structure identification in spatial
+  omics data}.
+\newblock \emph{Nature Communications}, 15\penalty0 (1):\penalty0 207, 2024.
+\newblock \doi{10.1038/s41467-023-44367-9}.
+
+\bibitem[Du and Kiryu(2026)]{mmcov}
+Bairui Du and Hisanori Kiryu.
+\newblock {Multi-scale microenvironment covariance for unsupervised spatial
+  domain identification}.
+\newblock \emph{bioRxiv}, 2026.
+\newblock \doi{10.64898/2026.10.20.760373}.
+
+\bibitem[Wartenberg(1985)]{wartenberg}
+Daniel Wartenberg.
+\newblock {Multivariate Spatial Correlation: A Method for Exploratory
+  Geographical Analysis}.
+\newblock \emph{Geographical Analysis}, 17\penalty0 (4):\penalty0 263--283,
+  1985.
+\newblock \doi{10.1111/j.1538-4632.1985.tb00849.x}.
+
+\bibitem[Dray et~al.(2008)Dray, Saïd, and Débias]{multispati}
+Stéphane Dray, Sonia Saïd, and Françis Débias.
+\newblock {Spatial ordination of vegetation data using a generalization of
+  Wartenberg's multivariate spatial correlation}.
+\newblock \emph{Journal of Vegetation Science}, 19\penalty0 (1):\penalty0
+  45--56, 2008.
+\newblock \doi{10.3170/2007-8-18312}.
+
+\bibitem[Jombart et~al.(2008)Jombart, Devillard, Dufour, and Pontier]{spca}
+T~Jombart, S~Devillard, A-B Dufour, and D~Pontier.
+\newblock {Revealing cryptic spatial patterns in genetic variability by a new
+  multivariate method}.
+\newblock \emph{Heredity}, 101\penalty0 (1):\penalty0 92--103, 2008.
+\newblock \doi{10.1038/hdy.2008.34}.
+
+\bibitem[Traag et~al.(2019)Traag, Waltman, and van Eck]{leiden}
+V.~A. Traag, L.~Waltman, and N.~J. van Eck.
+\newblock {From Louvain to Leiden: guaranteeing well-connected communities}.
+\newblock \emph{Scientific Reports}, 9\penalty0 (1):\penalty0 5233, 2019.
+\newblock \doi{10.1038/s41598-019-41695-z}.
+
+\bibitem[Chen and Cai(2011)]{chencai}
+Xinlei Chen and Deng Cai.
+\newblock {Large Scale Spectral Clustering with Landmark-Based Representation}.
+\newblock \emph{Proceedings of the AAAI Conference on Artificial Intelligence},
+  25\penalty0 (1):\penalty0 313--318, 2011.
+\newblock \doi{10.1609/aaai.v25i1.7900}.
+
+\bibitem[Cai and Chen(2015)]{caichen}
+Deng Cai and Xinlei Chen.
+\newblock {Large Scale Spectral Clustering Via Landmark-Based Sparse
+  Representation}.
+\newblock \emph{IEEE Transactions on Cybernetics}, 45\penalty0 (8):\penalty0
+  1669--1680, 2015.
+\newblock \doi{10.1109/TCYB.2014.2358564}.
+
+\bibitem[Huang et~al.(2020)Huang, Wang, Wu, Lai, and Kwoh]{uspec}
+Dong Huang, Chang-Dong Wang, Jian-Sheng Wu, Jian-Huang Lai, and Chee-Keong
+  Kwoh.
+\newblock {Ultra-Scalable Spectral Clustering and Ensemble Clustering}.
+\newblock \emph{IEEE Transactions on Knowledge and Data Engineering},
+  32\penalty0 (6):\penalty0 1212--1226, 2020.
+\newblock \doi{10.1109/TKDE.2019.2903410}.
+
+\bibitem[Sculley(2010)]{sculley}
+D.~Sculley.
+\newblock {Web-scale k-means clustering}.
+\newblock \emph{Proceedings of the 19th international conference on World wide
+  web}, pages 1177--1178, 2010.
+\newblock \doi{10.1145/1772690.1772862}.
+
+\bibitem[Reichardt and Bornholdt(2006)]{reichardt}
+Jörg Reichardt and Stefan Bornholdt.
+\newblock {Statistical mechanics of community detection}.
+\newblock \emph{Physical Review E}, 74\penalty0 (1):\penalty0 016110, 2006.
+\newblock \doi{10.1103/PhysRevE.74.016110}.
+
+\bibitem[Wang et~al.(2020)Wang, Ding, Li, Royall, Feng, Lesnar, Graddis,
+  Naeemi, Facer, Ho, Dolbeare, Blanchard, Dee, Wakeman, Hirokawa, Szafer,
+  Sunkin, Oh, Bernard, Phillips, Hawrylycz, Koch, Zeng, Harris, and Ng]{ccf}
+Quanxin Wang, Song-Lin Ding, Yang Li, Josh Royall, David Feng, Phil Lesnar,
+  Nile Graddis, Maitham Naeemi, Benjamin Facer, Anh Ho, Tim Dolbeare, Brandon
+  Blanchard, Nick Dee, Wayne Wakeman, Karla~E. Hirokawa, Aaron Szafer, Susan~M.
+  Sunkin, Seung~Wook Oh, Amy Bernard, John~W. Phillips, Michael Hawrylycz,
+  Christof Koch, Hongkui Zeng, Julie~A. Harris, and Lydia Ng.
+\newblock {The Allen Mouse Brain Common Coordinate Framework: A 3D Reference
+  Atlas}.
+\newblock \emph{Cell}, 181\penalty0 (4):\penalty0 936--953.e20, 2020.
+\newblock \doi{10.1016/j.cell.2020.04.007}.
+
+\bibitem[Hubert and Arabie(1985)]{hubert}
+Lawrence Hubert and Phipps Arabie.
+\newblock {Comparing partitions}.
+\newblock \emph{Journal of Classification}, 2\penalty0 (1):\penalty0 193--218,
+  1985.
+\newblock \doi{10.1007/BF01908075}.
+
+\end{thebibliography}
