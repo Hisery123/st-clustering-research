@@ -47,3 +47,5 @@ token.json
 # System files
 .DS_Store
 Thumbs.db
+manuscript_lmsd/*.aux
+manuscript_lmsd/*.out
